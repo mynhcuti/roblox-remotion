@@ -1,0 +1,108 @@
+{
+  "slug": "flood-6",
+  "targetSeconds": 90,
+  "voiceProfiles": {
+    "huss": {
+      "voice": "am_fenrir",
+      "pitchFactor": 1.14
+    },
+    "mimi": {
+      "voice": "af_heart",
+      "pitchFactor": 1.06
+    },
+    "ethan": {
+      "voice": "bm_george",
+      "pitchFactor": 1.16
+    },
+    "ryan": {
+      "voice": "am_michael",
+      "pitchFactor": 1.08
+    }
+  },
+  "beats": [
+    {
+      "id": "6-0",
+      "targetSec": 0.4,
+      "speaker": "mimi",
+      "text": "I'm coming down!"
+    },
+    {
+      "id": "6-1",
+      "targetSec": 4,
+      "speaker": "huss",
+      "text": "No! Look at the water by the wall!"
+    },
+    {
+      "id": "6-2",
+      "targetSec": 10,
+      "speaker": "narrator",
+      "text": "A metal bin hit the corner and vanished underneath the ledge."
+    },
+    {
+      "id": "6-3",
+      "targetSec": 17,
+      "speaker": "ryan",
+      "text": "The boat's turning around. They can't see us behind the gym."
+    },
+    {
+      "id": "6-4",
+      "targetSec": 24,
+      "speaker": "ethan",
+      "text": "I'll get up on the stairwell. I've got the orange cover from the book."
+    },
+    {
+      "id": "6-5",
+      "targetSec": 31,
+      "speaker": "huss",
+      "text": "Ryan! The flag! Can you get the rope off the pole?"
+    },
+    {
+      "id": "6-6",
+      "targetSec": 38,
+      "speaker": "ryan",
+      "text": "Yeah. But the ring's gone."
+    },
+    {
+      "id": "6-7",
+      "targetSec": 43,
+      "speaker": "mimi",
+      "text": "There's another one on the stairs. I walked right past it."
+    },
+    {
+      "id": "6-8",
+      "targetSec": 50,
+      "speaker": "narrator",
+      "text": "Mimi ran. Ryan pulled the line until the flag dropped into his arms."
+    },
+    {
+      "id": "6-9",
+      "targetSec": 57,
+      "speaker": "ryan",
+      "text": "I've got two ends. Which one do I tie?"
+    },
+    {
+      "id": "6-10",
+      "targetSec": 63,
+      "speaker": "huss",
+      "text": "Both. Make a big loop. Like the handles on the raft."
+    },
+    {
+      "id": "6-11",
+      "targetSec": 70,
+      "speaker": "mimi",
+      "text": "Got it! Now what?"
+    },
+    {
+      "id": "6-12",
+      "targetSec": 75,
+      "speaker": "huss",
+      "text": "Throw it past me. Let the water bring it back."
+    },
+    {
+      "id": "6-13",
+      "targetSec": 81,
+      "speaker": "narrator",
+      "text": "This time, when the ring hit the water, Huss could see a way home."
+    }
+  ]
+}

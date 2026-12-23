@@ -1,0 +1,68 @@
+{
+  "maps": [
+    {
+      "id": "map:city-of-japan",
+      "slug": "city-of-japan",
+      "name": "City Of Japan",
+      "sourceFile": "map/City Of Japan.rbxlx",
+      "glbPath": "assets/maps/city-of-japan/map.glb",
+      "skyMode": "sunset",
+      "totalParts": 9620,
+      "stageParts": 1981,
+      "origin": [
+        72.61,
+        0.1,
+        4
+      ],
+      "glbSizeKb": 1953.7
+    },
+    {
+      "id": "map:highriseapartment-voidassets",
+      "slug": "highriseapartment-voidassets",
+      "name": "HighriseApartment - VoidAssets",
+      "sourceFile": "map/HighriseApartment - VoidAssets.rbxm",
+      "glbPath": "assets/maps/highriseapartment-voidassets/map.glb",
+      "skyMode": "night",
+      "totalParts": 314,
+      "stageParts": 304,
+      "origin": [
+        -829.71,
+        174.6,
+        -516.44
+      ],
+      "glbSizeKb": 302.9
+    },
+    {
+      "id": "map:map-sell-tds",
+      "slug": "map-sell-tds",
+      "name": "map sell tds",
+      "sourceFile": "map/map sell tds.rbxl",
+      "glbPath": "assets/maps/map-sell-tds/map.glb",
+      "skyMode": "day",
+      "totalParts": 2763,
+      "stageParts": 2762,
+      "origin": [
+        -42.77,
+        100.14,
+        -58.59
+      ],
+      "glbSizeKb": 2721.7
+    },
+    {
+      "id": "map:vietnam-jungle",
+      "slug": "vietnam-jungle",
+      "name": "Vietnam jungle",
+      "sourceFile": "map/Vietnam jungle.rbxl",
+      "glbPath": "assets/maps/vietnam-jungle/map.glb",
+      "skyMode": "mist_dusk",
+      "totalParts": 50323,
+      "stageParts": 5500,
+      "origin": [
+        61.17,
+        11.93,
+        -924.93
+      ],
+      "glbSizeKb": 5416.8
+    }
+  ]
+}

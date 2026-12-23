@@ -1,0 +1,1767 @@
+{
+  "title": "Everyone Plays Snow Ball While I Practice Basketball",
+  "slug": "snowball-town",
+  "series": "In This Town",
+  "idea": "In this town, everyone plays snow ball every day—even at a snow birthday for the mayor's goldfish—except Huss, who practices basketball alone every single day (with real huss-huss-huss.mp3 audio!), destroys the entire town 67-0 in the annual basketball match, and causes everyone (even Grandma!) to quit snow ball games and practice basketball nonstop.",
+  "genre": "absurd_law",
+  "targetSeconds": 73,
+  "ttsPreset": "viral_shorts",
+  "captionStyle": "energetic",
+  "voice": "am_adam",
+  "baseSpeed": 1.25,
+  "pitchSpeedFactor": 1.35,
+  "voiceProfiles": {
+    "protagonist": {
+      "voice": "am_adam",
+      "baseSpeed": 1.24,
+      "pitchFactor": 1.35
+    },
+    "narrator": {
+      "voice": "am_adam",
+      "baseSpeed": 1.25,
+      "pitchFactor": 1.35
+    },
+    "kevin": {
+      "voice": "am_puck",
+      "baseSpeed": 1.22,
+      "pitchFactor": 1.24
+    },
+    "mimi": {
+      "voice": "af_bella",
+      "baseSpeed": 1.18,
+      "pitchFactor": 1.18
+    },
+    "grandma": {
+      "voice": "af_sarah",
+      "baseSpeed": 1.12,
+      "pitchFactor": 1.06
+    }
+  },
+  "bgmFile": "song/TEMPOREX - Numbers-(147k).mp3",
+  "needsReview": false,
+  "reviewReason": null,
+  "roles": [
+    {
+      "id": "protagonist",
+      "label": "Huss (Cầu thủ bóng rổ)"
+    },
+    {
+      "id": "kevin",
+      "label": "Kevin (Vua ném tuyết sân xóm)"
+    },
+    {
+      "id": "mimi",
+      "label": "Mimi (Bạn cùng phố)"
+    },
+    {
+      "id": "grandma",
+      "label": "Bà ngoại"
+    },
+    {
+      "id": "mayor",
+      "label": "Thị trưởng Builderman"
+    },
+    {
+      "id": "crowd",
+      "label": "Ryan (Hàng xóm)"
+    }
+  ],
+  "castAssignments": {
+    "protagonist": {
+      "kind": "huss"
+    },
+    "kevin": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797220234375-c21ea4",
+      "robloxId": "140056807520672",
+      "name": "Ethan",
+      "glbPath": "assets/imported-avatars/mf-craft-1797220234375-c21ea4/model.glb"
+    },
+    "mimi": {
+      "kind": "imported",
+      "jobId": "mf-1797184548297-642594",
+      "robloxId": "8175275955",
+      "name": "Mimi",
+      "glbPath": "assets/imported-avatars/mf-1797184548297-642594/model.glb"
+    },
+    "grandma": {
+      "kind": "imported",
+      "jobId": "mf-1797174028796-757f18",
+      "robloxId": "2586423979",
+      "name": "russiangirl",
+      "glbPath": "assets/imported-avatars/mf-1797174028796-757f18/model.glb"
+    },
+    "mayor": {
+      "kind": "imported",
+      "jobId": "mf-1797169488473-894c75",
+      "robloxId": "156",
+      "name": "builderman",
+      "glbPath": "assets/imported-avatars/mf-1797169488473-894c75/model.glb"
+    },
+    "crowd": {
+      "kind": "imported",
+      "jobId": "mf-1797173633195-e6a9e9",
+      "robloxId": "1430602030",
+      "name": "Ryan",
+      "glbPath": "assets/imported-avatars/mf-1797173633195-e6a9e9/model.glb"
+    }
+  },
+  "beats": [
+    {
+      "id": "b01_hook",
+      "scene": "hook",
+      "speaker": "protagonist",
+      "text": "In this town, everyone plays snow ball except for me!",
+      "sfx": "pop",
+      "pauseAfterSec": 0.05
+    },
+    {
+      "id": "b02_huss_sfx_1",
+      "scene": "hook",
+      "speaker": "protagonist",
+      "text": "",
+      "audioClip": "public/sfx/huss-huss-huss.mp3",
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "b03_goldfish_party",
+      "scene": "world",
+      "speaker": "protagonist",
+      "text": "You see, every day a snow area pops up somewhere—even a snow birthday for the mayor's goldfish! Lose one game and another starts!",
+      "sfx": "chime",
+      "pauseAfterSec": 0.15
+    },
+    {
+      "id": "b04_no_practice",
+      "scene": "world",
+      "speaker": "protagonist",
+      "text": "Nobody here ever practices basketball—why would they? There is always a snow ball game going on!",
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "b05_kevin_snow",
+      "scene": "world",
+      "speaker": "protagonist",
+      "text": "My friend Kevin goes to play every day at my neighbor's snow area, and he wins every single snow game.",
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "b06_kevin_brag",
+      "scene": "world",
+      "speaker": "kevin",
+      "text": "Another snow win! Who needs basketball drills when snow ball runs all day?!",
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "b07_mimi_grandma",
+      "scene": "world",
+      "speaker": "protagonist",
+      "text": "Mimi goes to every snow game, and even my grandma goes playing on Saturdays—but not me!",
+      "pauseAfterSec": 0.05
+    },
+    {
+      "id": "b08_huss_sfx_2",
+      "scene": "stakes",
+      "speaker": "protagonist",
+      "text": "",
+      "audioClip": "public/sfx/huss-huss-huss.mp3",
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "b09_secret_grind",
+      "scene": "stakes",
+      "speaker": "protagonist",
+      "text": "While they had cold hands throwing snow, I spent all year on the empty court drilling crossovers and threes with my eyes locked on the rim!",
+      "sfx": "thud",
+      "pauseAfterSec": 0.18
+    },
+    {
+      "id": "b10_kevin_mock_court",
+      "scene": "stakes",
+      "speaker": "kevin",
+      "text": "Still shooting hoops alone, rookie? Watch our snow reflexes crush you on the court!",
+      "sfx": "tick",
+      "pauseAfterSec": 0.18
+    },
+    {
+      "id": "b11_match_tipoff",
+      "scene": "climax",
+      "speaker": "protagonist",
+      "text": "Then came the town basketball match! The starting bell rang, and Kevin lunged for the steal!",
+      "sfx": "warn_beep",
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "b12_ankle_breaker",
+      "scene": "climax",
+      "speaker": "protagonist",
+      "text": "One crossover snapped Kevin right off his feet—and I drained a deep three in one breath!",
+      "sfx": "pop",
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "b13_mimi_shock",
+      "scene": "climax",
+      "speaker": "mimi",
+      "text": "Wait—he did not even touch the rim! How is he moving that fast?!",
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "b14_dunk_67_0",
+      "scene": "climax",
+      "speaker": "protagonist",
+      "text": "Layup, step-back three, tomahawk dunk—I destroyed everyone sixty-seven to zero!",
+      "sfx": "boom",
+      "pauseAfterSec": 0.2
+    },
+    {
+      "id": "b15_kevin_stunned",
+      "scene": "climax",
+      "speaker": "kevin",
+      "text": "Sixty-seven to zero?! We did not even score one basket?!",
+      "pauseAfterSec": 0.22
+    },
+    {
+      "id": "b16_next_morning",
+      "scene": "twist",
+      "speaker": "protagonist",
+      "text": "The next morning, I walked past the snow area—and froze in my tracks.",
+      "pauseAfterSec": 0.18
+    },
+    {
+      "id": "b17_no_more_games",
+      "scene": "twist",
+      "speaker": "protagonist",
+      "text": "Every snow ball game stopped! Instead, Kevin was running dribble drills and Mimi was charting shooting arcs!",
+      "sfx": "chime",
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "b18_even_grandma",
+      "scene": "finale",
+      "speaker": "protagonist",
+      "text": "And now everyone practices, no more games—even Grandma practices too!",
+      "pauseAfterSec": 0.05
+    },
+    {
+      "id": "b19_huss_sfx_3",
+      "scene": "finale",
+      "speaker": "protagonist",
+      "text": "",
+      "audioClip": "public/sfx/huss-huss-huss.mp3",
+      "sfx": "finale_swell",
+      "pauseAfterSec": 0.22
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01_hook_snow_crossfire",
+      "startSec": 0,
+      "endSec": 2.33,
+      "location": "snow_goldfish_party",
+      "cameraType": "wide_push",
+      "boardTitle": "POP-UP SNOW ZONE #247",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.05,
+            0.6
+          ],
+          "moveTo": [
+            0,
+            0.05,
+            1.5
+          ],
+          "facing": 0,
+          "pose": "walk",
+          "prop": "ball",
+          "face": "smug"
+        },
+        {
+          "role": "kevin",
+          "spot": [
+            -3.6,
+            0.05,
+            -2
+          ],
+          "lookAt": "mimi",
+          "pose": "point",
+          "clipId": "snowball_pitch",
+          "prop": "snowball",
+          "face": "happy"
+        },
+        {
+          "role": "mimi",
+          "spot": [
+            3.6,
+            0.05,
+            -2
+          ],
+          "lookAt": "kevin",
+          "pose": "jump_cheer",
+          "prop": "snowball",
+          "face": "happy"
+        }
+      ],
+      "snowballThrows": [
+        {
+          "from": [
+            -3.2,
+            2.8,
+            -2
+          ],
+          "to": [
+            3.2,
+            2.8,
+            -2
+          ],
+          "atSec": 0.45,
+          "flightSec": 0.5,
+          "arcHeight": 0.9
+        },
+        {
+          "from": [
+            3.2,
+            2.8,
+            -2
+          ],
+          "to": [
+            -3.2,
+            2.6,
+            -2
+          ],
+          "atSec": 1.1,
+          "flightSec": 0.5,
+          "arcHeight": 0.85
+        }
+      ]
+    },
+    {
+      "id": "s02a_huss_dribble_sfx1",
+      "startSec": 2.33,
+      "endSec": 3.41,
+      "location": "basketball_practice_court",
+      "cameraType": "medium_34",
+      "boardTitle": "SOLO HOOP GRIND",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.05,
+            0.2
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "pose": "lean_forward",
+          "clipId": "basketball_dribble",
+          "face": "focused"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "dribble",
+          "spot": [
+            0,
+            0.05,
+            0.2
+          ],
+          "hz": 2.2
+        }
+      ]
+    },
+    {
+      "id": "s02b_huss_swish_sfx1",
+      "startSec": 3.41,
+      "endSec": 4.67,
+      "location": "basketball_practice_court",
+      "cameraType": "wide_push",
+      "boardTitle": "SOLO HOOP GRIND",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.05,
+            -0.4
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "pose": "point",
+          "clipId": "basketball_jumpshot",
+          "face": "smug"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "shot",
+          "from": [
+            0,
+            4.45,
+            -0.6
+          ],
+          "releaseSec": 0.28,
+          "flightSec": 0.48,
+          "arcHeight": 2
+        }
+      ]
+    },
+    {
+      "id": "s03a_goldfish_crown_cu",
+      "startSec": 4.67,
+      "endSec": 6.71,
+      "location": "snow_goldfish_party",
+      "cameraType": "reveal_close",
+      "boardTitle": "GOLDFISH B-DAY PARTY!",
+      "focusRole": "mayor",
+      "actors": [
+        {
+          "role": "mayor",
+          "spot": [
+            -2.6,
+            0.05,
+            -3.4
+          ],
+          "lookAt": [
+            0,
+            2.6,
+            -4.2
+          ],
+          "pose": "wave",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "id": "s03b_goldfish_snow_party",
+      "startSec": 6.71,
+      "endSec": 8.75,
+      "location": "snow_goldfish_party",
+      "cameraType": "two_shot",
+      "boardTitle": "GOLDFISH B-DAY PARTY!",
+      "focusRole": "mayor",
+      "actors": [
+        {
+          "role": "mayor",
+          "spot": [
+            -2.8,
+            0.05,
+            -3.2
+          ],
+          "lookAt": [
+            0,
+            2.6,
+            -4.2
+          ],
+          "pose": "jump_cheer",
+          "face": "happy"
+        },
+        {
+          "role": "crowd",
+          "spot": [
+            2.8,
+            0.05,
+            -3.2
+          ],
+          "lookAt": [
+            0,
+            2.6,
+            -4.2
+          ],
+          "pose": "wave",
+          "prop": "snowball",
+          "face": "happy"
+        }
+      ],
+      "snowballThrows": [
+        {
+          "from": [
+            2.5,
+            2.8,
+            -3
+          ],
+          "to": [
+            -2.5,
+            3.1,
+            -3
+          ],
+          "atSec": 0.3,
+          "flightSec": 0.48,
+          "arcHeight": 1.1
+        }
+      ]
+    },
+    {
+      "id": "s03c_huss_watches_deadpan",
+      "startSec": 8.75,
+      "endSec": 10.67,
+      "location": "snow_goldfish_party",
+      "cameraType": "medium_34",
+      "boardTitle": "GOLDFISH B-DAY PARTY!",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2,
+            0.05,
+            -0.4
+          ],
+          "lookAt": [
+            0,
+            2.6,
+            -4.2
+          ],
+          "pose": "glance_turn",
+          "prop": "ball",
+          "face": "deadpan"
+        },
+        {
+          "role": "mayor",
+          "spot": [
+            2.2,
+            0.05,
+            -2.6
+          ],
+          "lookAt": "protagonist",
+          "pose": "wave",
+          "prop": "snowball",
+          "face": "happy"
+        }
+      ]
+    },
+    {
+      "id": "s04a_sloppy_snow_game",
+      "startSec": 10.67,
+      "endSec": 13.08,
+      "location": "snow_goldfish_party",
+      "cameraType": "two_shot",
+      "boardTitle": "ZERO HOOP PRACTICE",
+      "focusRole": "crowd",
+      "actors": [
+        {
+          "role": "crowd",
+          "spot": [
+            -2.4,
+            0.05,
+            -1.6
+          ],
+          "lookAt": "mimi",
+          "pose": "talk",
+          "clipId": "snowball_pitch",
+          "prop": "snowball",
+          "face": "happy"
+        },
+        {
+          "role": "mimi",
+          "spot": [
+            2.4,
+            0.05,
+            -1.6
+          ],
+          "lookAt": "crowd",
+          "pose": "hesitate",
+          "poseTimeline": [
+            {
+              "atSec": 0.55,
+              "pose": "shocked"
+            }
+          ],
+          "face": "happy",
+          "faceTimeline": [
+            {
+              "atSec": 0.55,
+              "face": "shocked"
+            }
+          ]
+        }
+      ],
+      "snowballThrows": [
+        {
+          "from": [
+            -2,
+            2.7,
+            -1.6
+          ],
+          "to": [
+            2.1,
+            2.8,
+            -1.6
+          ],
+          "atSec": 0.4,
+          "flightSec": 0.42,
+          "arcHeight": 0.8
+        }
+      ]
+    },
+    {
+      "id": "s04b_huss_shrugs_with_ball",
+      "startSec": 13.08,
+      "endSec": 15.3,
+      "location": "basketball_practice_court",
+      "cameraType": "speaker_mcu",
+      "boardTitle": "EMPTY COURT ALL YEAR",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.05,
+            0.4
+          ],
+          "facing": 0.1,
+          "pose": "shrug",
+          "poseTimeline": [
+            {
+              "atSec": 0.8,
+              "pose": "talk"
+            }
+          ],
+          "prop": "ball",
+          "face": "deadpan"
+        }
+      ]
+    },
+    {
+      "id": "s05a_kevin_snow_win",
+      "startSec": 15.3,
+      "endSec": 17.8,
+      "location": "snow_goldfish_party",
+      "cameraType": "two_shot",
+      "boardTitle": "NEIGHBOR SNOW YARD",
+      "focusRole": "kevin",
+      "actors": [
+        {
+          "role": "kevin",
+          "spot": [
+            -2.2,
+            0.05,
+            -1.2
+          ],
+          "lookAt": "crowd",
+          "pose": "point",
+          "clipId": "snowball_pitch",
+          "prop": "snowball",
+          "face": "smug"
+        },
+        {
+          "role": "crowd",
+          "spot": [
+            2.4,
+            0.05,
+            -1.4
+          ],
+          "lookAt": "kevin",
+          "pose": "knocked_down",
+          "clipId": "knockback_fall",
+          "face": "shocked"
+        }
+      ],
+      "snowballThrows": [
+        {
+          "from": [
+            -1.8,
+            2.8,
+            -1.2
+          ],
+          "to": [
+            2.2,
+            2.7,
+            -1.4
+          ],
+          "atSec": 0.4,
+          "flightSec": 0.36,
+          "arcHeight": 0.45
+        }
+      ]
+    },
+    {
+      "id": "s05b_ryan_snowed_cu",
+      "startSec": 17.8,
+      "endSec": 19.93,
+      "location": "snow_goldfish_party",
+      "cameraType": "secondary_mcu",
+      "boardTitle": "NEIGHBOR SNOW YARD",
+      "focusRole": "crowd",
+      "actors": [
+        {
+          "role": "crowd",
+          "spot": [
+            2.4,
+            0.05,
+            -1.4
+          ],
+          "facing": -0.35,
+          "pose": "knocked_down",
+          "face": "wince"
+        }
+      ]
+    },
+    {
+      "id": "s06_kevin_brags_snow",
+      "startSec": 19.93,
+      "endSec": 23.57,
+      "location": "snow_goldfish_party",
+      "cameraType": "secondary_mcu",
+      "boardTitle": "KEVIN SNOW STREAK: 99",
+      "focusRole": "kevin",
+      "actors": [
+        {
+          "role": "kevin",
+          "spot": [
+            0,
+            0.05,
+            -0.8
+          ],
+          "facing": 0.1,
+          "pose": "jump_cheer",
+          "clipId": "victory_jump",
+          "prop": "snowball",
+          "face": "smug"
+        }
+      ]
+    },
+    {
+      "id": "s07a_mimi_grandma_snow",
+      "startSec": 23.57,
+      "endSec": 25.97,
+      "location": "snow_goldfish_party",
+      "cameraType": "two_shot",
+      "boardTitle": "SATURDAY SNOW GAMES",
+      "focusRole": "grandma",
+      "actors": [
+        {
+          "role": "mimi",
+          "spot": [
+            -2.4,
+            0.05,
+            -1.4
+          ],
+          "lookAt": "grandma",
+          "pose": "wave",
+          "prop": "snowball",
+          "face": "happy"
+        },
+        {
+          "role": "grandma",
+          "spot": [
+            2.4,
+            0.05,
+            -1.4
+          ],
+          "lookAt": "mimi",
+          "hairTint": "#e2e8f0",
+          "scale": 0.94,
+          "pose": "point",
+          "clipId": "snowball_pitch",
+          "prop": "snowball",
+          "face": "happy"
+        }
+      ],
+      "snowballThrows": [
+        {
+          "from": [
+            2,
+            2.5,
+            -1.4
+          ],
+          "to": [
+            -2,
+            2.6,
+            -1.4
+          ],
+          "atSec": 0.4,
+          "flightSec": 0.44,
+          "arcHeight": 0.75
+        }
+      ]
+    },
+    {
+      "id": "s07b_huss_walks_to_court",
+      "startSec": 25.97,
+      "endSec": 27.93,
+      "location": "village_lane",
+      "cameraType": "player_follow",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.08,
+            3.8
+          ],
+          "moveTo": [
+            0,
+            0.08,
+            0.4
+          ],
+          "facing": 0,
+          "pose": "walk",
+          "prop": "ball",
+          "face": "smug"
+        }
+      ]
+    },
+    {
+      "id": "s08a_huss_cone_weave_sfx2",
+      "startSec": 27.93,
+      "endSec": 29.05,
+      "location": "basketball_practice_court",
+      "cameraType": "follow_track",
+      "boardTitle": "DAWN CROSSOVER DRILLS",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.4,
+            0.05,
+            0.8
+          ],
+          "moveTo": [
+            0.2,
+            0.05,
+            -2.2
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "pose": "run",
+          "clipId": "basketball_dribble",
+          "face": "focused"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "dribble",
+          "spot": [
+            -2.4,
+            0.05,
+            0.8
+          ],
+          "moveTo": [
+            0.2,
+            0.05,
+            -2.2
+          ],
+          "hz": 2.5
+        }
+      ]
+    },
+    {
+      "id": "s08b_huss_dawn_dunk_sfx2",
+      "startSec": 29.05,
+      "endSec": 30.27,
+      "location": "basketball_practice_court",
+      "cameraType": "wide_push",
+      "boardTitle": "DAWN DUNK DRILLS",
+      "focusRole": "protagonist",
+      "speedLines": true,
+      "speedLinesColor": "#fb923c",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.05,
+            -4.4
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "pose": "jump_cheer",
+          "clipId": "basketball_dunk",
+          "face": "focused"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "dunk",
+          "from": [
+            0,
+            5.6,
+            -4.9
+          ],
+          "releaseSec": 0.38,
+          "flightSec": 0.2,
+          "arcHeight": 0.45
+        }
+      ]
+    },
+    {
+      "id": "s09a_solo_3pt_grind",
+      "startSec": 30.27,
+      "endSec": 33.72,
+      "location": "basketball_practice_court",
+      "cameraType": "medium_34",
+      "boardTitle": "DAY 365 — SOLO GRIND",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.8,
+            0.05,
+            -0.4
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "pose": "point",
+          "clipId": "basketball_jumpshot",
+          "face": "focused"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "shot",
+          "from": [
+            -1.6,
+            4.45,
+            -0.6
+          ],
+          "releaseSec": 0.36,
+          "flightSec": 0.55,
+          "arcHeight": 2.15
+        }
+      ]
+    },
+    {
+      "id": "s09b_huss_locked_eyes_cu",
+      "startSec": 33.72,
+      "endSec": 36.67,
+      "location": "basketball_practice_court",
+      "cameraType": "reveal_close",
+      "boardTitle": "DAY 365 — SOLO GRIND",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.2,
+            0.05,
+            0.2
+          ],
+          "facing": 0.2,
+          "pose": "lean_forward",
+          "prop": "ball",
+          "face": "focused",
+          "faceTimeline": [
+            {
+              "atSec": 0.85,
+              "face": "smug"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10a_kevin_mocks_on_court",
+      "startSec": 36.67,
+      "endSec": 38.79,
+      "location": "basketball_match_court",
+      "cameraType": "over_shoulder",
+      "boardTitle": "CHAMPIONSHIP: 00 — 00",
+      "focusRole": "kevin",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2,
+            0.05,
+            0.8
+          ],
+          "lookAt": "kevin",
+          "pose": "idle",
+          "prop": "ball",
+          "face": "smug"
+        },
+        {
+          "role": "kevin",
+          "spot": [
+            2,
+            0.05,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "pose": "mock_laugh",
+          "face": "smug"
+        }
+      ]
+    },
+    {
+      "id": "s10b_huss_calm_smile_cu",
+      "startSec": 38.79,
+      "endSec": 40.47,
+      "location": "basketball_match_court",
+      "cameraType": "speaker_mcu",
+      "boardTitle": "CHAMPIONSHIP: 00 — 00",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2,
+            0.05,
+            0.8
+          ],
+          "lookAt": [
+            2,
+            2.8,
+            -2
+          ],
+          "pose": "lean_forward",
+          "clipId": "basketball_dribble",
+          "face": "smug"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "dribble",
+          "spot": [
+            -2,
+            0.05,
+            0.8
+          ],
+          "hz": 1.9
+        }
+      ]
+    },
+    {
+      "id": "s11_tipoff_kevin_lunges",
+      "startSec": 40.47,
+      "endSec": 44.57,
+      "location": "basketball_match_court",
+      "cameraType": "two_shot",
+      "boardTitle": "TIP-OFF: 00 — 00",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.9,
+            0.05,
+            0.2
+          ],
+          "lookAt": "kevin",
+          "pose": "lean_forward",
+          "clipId": "basketball_dribble",
+          "face": "focused"
+        },
+        {
+          "role": "kevin",
+          "spot": [
+            1.9,
+            0.05,
+            -1.8
+          ],
+          "lookAt": "protagonist",
+          "pose": "point",
+          "face": "angry"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "dribble",
+          "spot": [
+            -1.9,
+            0.05,
+            0.2
+          ],
+          "hz": 2.4
+        }
+      ]
+    },
+    {
+      "id": "s12a_ankle_breaker_crossover",
+      "startSec": 44.57,
+      "endSec": 46.42,
+      "location": "basketball_match_court",
+      "cameraType": "combat_impact_zoom",
+      "boardTitle": "ANKLE BREAKER!",
+      "focusRole": "protagonist",
+      "speedLines": true,
+      "speedLinesColor": "#fb923c",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.6,
+            0.05,
+            -0.2
+          ],
+          "moveTo": [
+            1.4,
+            0.05,
+            -0.8
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "pose": "run",
+          "clipId": "basketball_dribble",
+          "face": "smug"
+        },
+        {
+          "role": "kevin",
+          "spot": [
+            -2.4,
+            0.05,
+            -3.4
+          ],
+          "lookAt": "protagonist",
+          "pose": "knocked_down",
+          "clipId": "knockback_fall",
+          "face": "shocked"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "dribble",
+          "spot": [
+            -1.6,
+            0.05,
+            -0.2
+          ],
+          "moveTo": [
+            1.4,
+            0.05,
+            -0.8
+          ],
+          "hz": 2.8
+        }
+      ]
+    },
+    {
+      "id": "s12b_deep_three_rainbow",
+      "startSec": 46.42,
+      "endSec": 48.43,
+      "location": "basketball_match_court",
+      "cameraType": "wide_push",
+      "boardTitle": "SCORE: 24 — 00",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            1.2,
+            0.05,
+            -0.6
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "pose": "point",
+          "clipId": "basketball_jumpshot",
+          "face": "smug"
+        },
+        {
+          "role": "kevin",
+          "spot": [
+            -2.8,
+            0.05,
+            -3.4
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "pose": "knocked_down",
+          "face": "gasp"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "shot",
+          "from": [
+            1.1,
+            4.45,
+            -0.8
+          ],
+          "releaseSec": 0.34,
+          "flightSec": 0.56,
+          "arcHeight": 2.3
+        }
+      ]
+    },
+    {
+      "id": "s13a_mimi_courtside_gasp",
+      "startSec": 48.43,
+      "endSec": 50.22,
+      "location": "basketball_match_court",
+      "cameraType": "secondary_mcu",
+      "boardTitle": "SCORE: 45 — 00",
+      "focusRole": "mimi",
+      "actors": [
+        {
+          "role": "mimi",
+          "spot": [
+            3.2,
+            0.05,
+            -2.2
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "pose": "shocked",
+          "face": "gasp"
+        }
+      ]
+    },
+    {
+      "id": "s13b_stepback_three_barrage",
+      "startSec": 50.22,
+      "endSec": 51.73,
+      "location": "basketball_match_court",
+      "cameraType": "medium_34",
+      "boardTitle": "SCORE: 58 — 00",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.6,
+            0.05,
+            -0.4
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "pose": "point",
+          "clipId": "basketball_jumpshot",
+          "face": "focused"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "shot",
+          "from": [
+            -1.4,
+            4.45,
+            -0.6
+          ],
+          "releaseSec": 0.3,
+          "flightSec": 0.5,
+          "arcHeight": 2.1
+        }
+      ]
+    },
+    {
+      "id": "s14a_tomahawk_poster_dunk",
+      "startSec": 51.73,
+      "endSec": 53.85,
+      "location": "basketball_match_court",
+      "cameraType": "dramatic_low",
+      "boardTitle": "SCORE: 65 — 00",
+      "focusRole": "protagonist",
+      "speedLines": true,
+      "speedLinesColor": "#facc15",
+      "cameraShake": 1.1,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.05,
+            -4.3
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "pose": "jump_cheer",
+          "clipId": "basketball_dunk",
+          "face": "angry"
+        },
+        {
+          "role": "crowd",
+          "spot": [
+            3.4,
+            0.05,
+            -3.2
+          ],
+          "lookAt": "protagonist",
+          "pose": "cower",
+          "face": "scared"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "dunk",
+          "from": [
+            0,
+            5.65,
+            -4.85
+          ],
+          "releaseSec": 0.38,
+          "flightSec": 0.2,
+          "arcHeight": 0.45
+        }
+      ]
+    },
+    {
+      "id": "s14b_final_scoreboard_67_0",
+      "startSec": 53.85,
+      "endSec": 55.8,
+      "location": "basketball_match_court",
+      "cameraType": "wide_push",
+      "boardTitle": "FINAL: 67 — 00",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.05,
+            0.4
+          ],
+          "facing": 0,
+          "pose": "jump_cheer",
+          "clipId": "victory_jump",
+          "prop": "trophy",
+          "face": "happy"
+        },
+        {
+          "role": "kevin",
+          "spot": [
+            -3.4,
+            0.05,
+            -2.8
+          ],
+          "facing": 0.4,
+          "pose": "knocked_down",
+          "face": "wince"
+        },
+        {
+          "role": "crowd",
+          "spot": [
+            3.4,
+            0.05,
+            -2.8
+          ],
+          "facing": -0.4,
+          "pose": "knocked_down",
+          "face": "shocked"
+        }
+      ]
+    },
+    {
+      "id": "s15_kevin_stunned_zero",
+      "startSec": 55.8,
+      "endSec": 58.57,
+      "location": "basketball_match_court",
+      "cameraType": "secondary_mcu",
+      "boardTitle": "FINAL: 67 — 00",
+      "focusRole": "kevin",
+      "actors": [
+        {
+          "role": "kevin",
+          "spot": [
+            -1.9,
+            0.05,
+            -1.6
+          ],
+          "lookAt": "protagonist",
+          "pose": "shocked",
+          "face": "shocked",
+          "faceTimeline": [
+            {
+              "atSec": 0.9,
+              "face": "scared"
+            }
+          ]
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            2,
+            0.05,
+            -0.8
+          ],
+          "lookAt": "kevin",
+          "pose": "idle",
+          "prop": "trophy",
+          "face": "smug"
+        }
+      ]
+    },
+    {
+      "id": "s16a_empty_snow_zone",
+      "startSec": 58.57,
+      "endSec": 60.36,
+      "location": "snow_goldfish_party",
+      "cameraType": "player_follow",
+      "boardTitle": "SNOW ZONE CLOSED",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.05,
+            3.2
+          ],
+          "moveTo": [
+            0,
+            0.05,
+            0.6
+          ],
+          "facing": 0,
+          "pose": "walk",
+          "poseTimeline": [
+            {
+              "atSec": 1,
+              "pose": "hesitate"
+            }
+          ],
+          "prop": "ball",
+          "face": "happy",
+          "faceTimeline": [
+            {
+              "atSec": 1,
+              "face": "shocked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s16b_huss_froze_cu",
+      "startSec": 60.36,
+      "endSec": 61.77,
+      "location": "basketball_bootcamp_dawn",
+      "cameraType": "speaker_mcu",
+      "boardTitle": "NO MORE SNOW — HOOP DRILLS!",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.05,
+            0.8
+          ],
+          "facing": 0.1,
+          "pose": "shocked",
+          "prop": "ball",
+          "face": "gasp"
+        }
+      ]
+    },
+    {
+      "id": "s17a_kevin_dribble_bootcamp",
+      "startSec": 61.77,
+      "endSec": 64.3,
+      "location": "basketball_bootcamp_dawn",
+      "cameraType": "wide_push",
+      "boardTitle": "NO MORE SNOW — HOOP DRILLS!",
+      "focusRole": "kevin",
+      "actors": [
+        {
+          "role": "kevin",
+          "spot": [
+            -2.8,
+            0.05,
+            -0.8
+          ],
+          "moveTo": [
+            -0.4,
+            0.05,
+            -1.6
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "pose": "run",
+          "clipId": "basketball_dribble",
+          "face": "focused"
+        },
+        {
+          "role": "mimi",
+          "spot": [
+            3.2,
+            0.05,
+            -2.8
+          ],
+          "lookAt": [
+            3.2,
+            2,
+            -4.2
+          ],
+          "pose": "point",
+          "prop": "chalkboard",
+          "face": "focused"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "dribble",
+          "spot": [
+            -2.8,
+            0.05,
+            -0.8
+          ],
+          "moveTo": [
+            -0.4,
+            0.05,
+            -1.6
+          ],
+          "hz": 2.5
+        }
+      ],
+      "props": [
+        {
+          "kind": "chalkboard_sign",
+          "position": [
+            3.2,
+            0,
+            -4.4
+          ],
+          "label": "ARC 48 DEG"
+        }
+      ]
+    },
+    {
+      "id": "s17b_mimi_arc_chart_cu",
+      "startSec": 64.3,
+      "endSec": 66.63,
+      "location": "basketball_bootcamp_dawn",
+      "cameraType": "secondary_mcu",
+      "boardTitle": "SHOOTING ARC LAB",
+      "focusRole": "mimi",
+      "actors": [
+        {
+          "role": "mimi",
+          "spot": [
+            3.2,
+            0.05,
+            -2.8
+          ],
+          "facing": -0.25,
+          "pose": "point",
+          "prop": "chalkboard",
+          "face": "focused"
+        }
+      ],
+      "props": [
+        {
+          "kind": "chalkboard_sign",
+          "position": [
+            3.2,
+            0,
+            -4.4
+          ],
+          "label": "ARC 48 DEG"
+        }
+      ]
+    },
+    {
+      "id": "s18_grandma_dribble_bootcamp",
+      "startSec": 66.63,
+      "endSec": 70.13,
+      "location": "basketball_bootcamp_dawn",
+      "cameraType": "two_shot",
+      "boardTitle": "GRANDMA HOOP SQUAD",
+      "focusRole": "grandma",
+      "actors": [
+        {
+          "role": "grandma",
+          "spot": [
+            2.2,
+            0.05,
+            -0.6
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "hairTint": "#e2e8f0",
+          "scale": 0.94,
+          "pose": "lean_forward",
+          "clipId": "basketball_dribble",
+          "face": "focused"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.2,
+            0.05,
+            -0.2
+          ],
+          "lookAt": "grandma",
+          "pose": "shocked",
+          "face": "shocked"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "dribble",
+          "spot": [
+            2.2,
+            0.05,
+            -0.6
+          ],
+          "hz": 2.3
+        }
+      ]
+    },
+    {
+      "id": "s19a_grandma_3pt_swish_sfx3",
+      "startSec": 70.13,
+      "endSec": 71.76,
+      "location": "basketball_bootcamp_dawn",
+      "cameraType": "wide_push",
+      "boardTitle": "GRANDMA 3-PT DRILL!",
+      "focusRole": "grandma",
+      "actors": [
+        {
+          "role": "grandma",
+          "spot": [
+            1.8,
+            0.05,
+            -0.8
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "hairTint": "#e2e8f0",
+          "scale": 0.94,
+          "pose": "point",
+          "clipId": "basketball_jumpshot",
+          "face": "smug"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.2,
+            0.05,
+            0.2
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "pose": "shocked",
+          "face": "gasp"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "shot",
+          "from": [
+            1.7,
+            4.3,
+            -1
+          ],
+          "releaseSec": 0.26,
+          "flightSec": 0.48,
+          "arcHeight": 2.05
+        }
+      ]
+    },
+    {
+      "id": "s19b_finale_huss_facepalm",
+      "startSec": 71.76,
+      "endSec": 73.15,
+      "location": "basketball_bootcamp_dawn",
+      "cameraType": "finale_pullback",
+      "boardTitle": "NO MORE GAMES — PRACTICE ONLY!",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.2,
+            0.05,
+            0.4
+          ],
+          "facing": 0,
+          "pose": "shrug",
+          "poseTimeline": [
+            {
+              "atSec": 0.45,
+              "pose": "facepalm"
+            }
+          ],
+          "face": "deadpan"
+        },
+        {
+          "role": "grandma",
+          "spot": [
+            1.8,
+            0.05,
+            -0.8
+          ],
+          "lookAt": [
+            0,
+            5.45,
+            -5.85
+          ],
+          "hairTint": "#e2e8f0",
+          "scale": 0.94,
+          "pose": "jump_cheer",
+          "clipId": "basketball_dribble",
+          "face": "happy"
+        }
+      ],
+      "basketballPlays": [
+        {
+          "kind": "dribble",
+          "spot": [
+            1.8,
+            0.05,
+            -0.8
+          ],
+          "hz": 2.4
+        }
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "Everyone Plays Snowball While I Practice Basketball (67-0!) | In This Town",
+    "description": "In this town, everyone plays snowball every day—even at a snow birthday for the mayor's goldfish—except Huss, who practices basketball and wins 67-0!",
+    "hashtags": [
+      "#shorts",
+      "#roblox",
+      "#inthistown",
+      "#robloxshorts",
+      "#basketball",
+      "#funny"
+    ]
+  }
+}

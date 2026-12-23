@@ -1,0 +1,142 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 12.132,
+  "durationInFrames": 364,
+  "preset": "natural",
+  "voice": "am_adam",
+  "baseSpeed": 0.98,
+  "pitchSpeedFactor": 1.1,
+  "timingMode": "estimated_char_weighted",
+  "timingNote": "Caption cue timings are estimated proportionally by character weight within each beat, not speech-forced word alignment.",
+  "beatTimings": [
+    {
+      "id": "count_123",
+      "scene": "hook",
+      "speaker": "ethan",
+      "text": "One... two... three...",
+      "startFrame": 27,
+      "endFrame": 63,
+      "startSec": 0.9,
+      "endSec": 2.109
+    },
+    {
+      "id": "count_four",
+      "scene": "hook",
+      "speaker": "ethan",
+      "text": "FOUR.",
+      "startFrame": 77,
+      "endFrame": 93,
+      "startSec": 2.559,
+      "endSec": 3.091
+    },
+    {
+      "id": "reaction_hold",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "",
+      "startFrame": 97,
+      "endFrame": 156,
+      "startSec": 3.241,
+      "endSec": 5.191
+    },
+    {
+      "id": "rule_setup",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Every house on this street has four windows.",
+      "startFrame": 156,
+      "endFrame": 219,
+      "startSec": 5.191,
+      "endSec": 7.288
+    },
+    {
+      "id": "ethan_doubt",
+      "scene": "stakes",
+      "speaker": "ethan",
+      "text": "Wait... why is THAT one on?",
+      "startFrame": 234,
+      "endFrame": 269,
+      "startSec": 7.788,
+      "endSec": 8.982
+    },
+    {
+      "id": "ending_hold",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "",
+      "startFrame": 283,
+      "endFrame": 338,
+      "startSec": 9.432,
+      "endSec": 11.282
+    }
+  ],
+  "captions": [
+    {
+      "text": "One... two...",
+      "startFrame": 27,
+      "endFrame": 49,
+      "highlight": false
+    },
+    {
+      "text": "three...",
+      "startFrame": 49,
+      "endFrame": 63,
+      "highlight": false
+    },
+    {
+      "text": "FOUR.",
+      "startFrame": 77,
+      "endFrame": 93,
+      "highlight": true
+    },
+    {
+      "text": "Every house",
+      "startFrame": 156,
+      "endFrame": 173,
+      "highlight": false
+    },
+    {
+      "text": "on this street",
+      "startFrame": 173,
+      "endFrame": 193,
+      "highlight": false
+    },
+    {
+      "text": "has four",
+      "startFrame": 193,
+      "endFrame": 205,
+      "highlight": false
+    },
+    {
+      "text": "windows.",
+      "startFrame": 205,
+      "endFrame": 219,
+      "highlight": false
+    },
+    {
+      "text": "Wait... why",
+      "startFrame": 234,
+      "endFrame": 250,
+      "highlight": false
+    },
+    {
+      "text": "is",
+      "startFrame": 250,
+      "endFrame": 253,
+      "highlight": false
+    },
+    {
+      "text": "THAT",
+      "startFrame": 253,
+      "endFrame": 260,
+      "highlight": true
+    },
+    {
+      "text": "one on?",
+      "startFrame": 260,
+      "endFrame": 269,
+      "highlight": false
+    }
+  ]
+}

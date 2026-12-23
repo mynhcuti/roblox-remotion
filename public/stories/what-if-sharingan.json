@@ -1,0 +1,2465 @@
+{
+  "title": "What If You Had the Sharingan?",
+  "slug": "what-if-sharingan",
+  "series": "In This Town",
+  "idea": "What if you woke up tomorrow with the Sharingan? A canon-accurate Naruto breakdown of the Uchiha bloodline from Kaguya and Indra, Tobirama's brain-chakra awakening, 3-Tomoe abilities, Mangekyo blindness, and Eternal Mangekyo—demonstrated through Sasuke, Shisui, Obito, and Madara.",
+  "genre": "rules_horror",
+  "targetSeconds": 86,
+  "ttsPreset": "viral_shorts",
+  "captionStyle": "energetic",
+  "voice": "am_adam",
+  "baseSpeed": 1.25,
+  "pitchSpeedFactor": 1.36,
+  "voiceProfiles": {
+    "narrator": {
+      "voice": "am_adam",
+      "baseSpeed": 1.25,
+      "pitchFactor": 1.36
+    },
+    "protagonist": {
+      "voice": "am_adam",
+      "baseSpeed": 1.25,
+      "pitchFactor": 1.4
+    },
+    "sasuke": {
+      "voice": "am_michael",
+      "baseSpeed": 1.14,
+      "pitchFactor": 1.04
+    },
+    "shisui": {
+      "voice": "am_puck",
+      "baseSpeed": 1.18,
+      "pitchFactor": 1.12
+    },
+    "obito": {
+      "voice": "am_fenrir",
+      "baseSpeed": 1.12,
+      "pitchFactor": 0.94
+    },
+    "madara": {
+      "voice": "am_onyx",
+      "baseSpeed": 1.08,
+      "pitchFactor": 0.86
+    },
+    "itachi": {
+      "voice": "am_onyx",
+      "baseSpeed": 1.12,
+      "pitchFactor": 0.96
+    }
+  },
+  "bgmFile": null,
+  "needsReview": false,
+  "reviewReason": null,
+  "roles": [
+    {
+      "id": "protagonist",
+      "label": "Huss (Bạn — Người thức tỉnh Sharingan)"
+    },
+    {
+      "id": "sasuke",
+      "label": "Sasuke Uchiha"
+    },
+    {
+      "id": "shisui",
+      "label": "Shisui Uchiha"
+    },
+    {
+      "id": "obito",
+      "label": "Obito Uchiha"
+    },
+    {
+      "id": "madara",
+      "label": "Madara Uchiha"
+    },
+    {
+      "id": "itachi",
+      "label": "Itachi Uchiha (Khách mời)"
+    },
+    {
+      "id": "classmate",
+      "label": "Avery (Bạn cùng lớp)"
+    }
+  ],
+  "castAssignments": {
+    "protagonist": {
+      "kind": "huss"
+    },
+    "sasuke": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797482999919-7f9642",
+      "robloxId": "134946399929328",
+      "name": "Sasuke Uchiha",
+      "glbPath": "assets/imported-avatars/mf-craft-1797482999919-7f9642/model.glb"
+    },
+    "shisui": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797483019802-5a899b",
+      "robloxId": "84280800081783",
+      "name": "Shisui Uchiha",
+      "glbPath": "assets/imported-avatars/mf-craft-1797483019802-5a899b/model.glb"
+    },
+    "obito": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797483007060-ab5fda",
+      "robloxId": "111323174326921",
+      "name": "Obito Uchiha",
+      "glbPath": "assets/imported-avatars/mf-craft-1797483007060-ab5fda/model.glb"
+    },
+    "madara": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797483013962-235768",
+      "robloxId": "136076646621259",
+      "name": "Madara Uchiha",
+      "glbPath": "assets/imported-avatars/mf-craft-1797483013962-235768/model.glb"
+    },
+    "itachi": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797220935590-5c639a",
+      "robloxId": "100810185150710",
+      "name": "Itachi",
+      "glbPath": "assets/imported-avatars/mf-craft-1797220935590-5c639a/model.glb"
+    },
+    "classmate": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797265791602-54782e",
+      "robloxId": "63690008",
+      "name": "NPC 17 - Avery",
+      "glbPath": "assets/imported-avatars/mf-craft-1797265791602-54782e/model.glb"
+    }
+  },
+  "beats": [
+    {
+      "id": "beat_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "What if you woke up tomorrow with the SHARINGAN—the deadliest eyes in Naruto?!",
+      "location": "village_lane_night",
+      "sfx": "vine_boom",
+      "sfxDelaySec": 1,
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "beat_2",
+      "scene": "stakes",
+      "speaker": "protagonist",
+      "text": "Wait—I can read every punch in slow motion, or I lose my sight forever?!",
+      "location": "village_lane_night",
+      "sfx": "heartbeat",
+      "sfxDelaySec": 1.1,
+      "pauseAfterSec": 0.18
+    },
+    {
+      "id": "beat_3",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "It began with Kaguya Otsutsuki's Rinne Sharingan, passed to Indra, and became the Uchiha Clan's kekkei genkai.",
+      "location": "map:city-of-japan:sunset",
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "beat_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "As the Second Hokage explained, Uchiha love deeper than anyone—so extreme grief floods special brain chakra straight into their optic nerves.",
+      "location": "map:city-of-japan:night",
+      "sfx": "horror_riser",
+      "sfxDelaySec": 0.4,
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "beat_5",
+      "scene": "world",
+      "speaker": "protagonist",
+      "text": "At three Tomoe, I see chakra colors, predict every muscle twitch, cast Genjutsu, and just copied his whole exam from his pencil!",
+      "location": "classroom",
+      "sfx": "chime",
+      "sfxDelaySec": 2.2,
+      "pauseAfterSec": 0.18
+    },
+    {
+      "id": "beat_6",
+      "scene": "stakes",
+      "speaker": "itachi",
+      "text": "Awakening the Mangekyo Sharingan costs the person closest to you—and EVERY use drags you toward permanent blindness.",
+      "location": "mist_forest",
+      "sfx": "heartbeat",
+      "sfxDelaySec": 2,
+      "pauseAfterSec": 0.22
+    },
+    {
+      "id": "beat_7",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Take SASUKE Uchiha. After learning the tragic truth about his brother Itachi, his eyes unlocked inextinguishable black flames.",
+      "location": "map:city-of-japan:night",
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "beat_8",
+      "scene": "climax",
+      "speaker": "sasuke",
+      "text": "My left eye ignites Amaterasu, my right eye shapes Kagutsuchi—and Itachi's eyes gave me the Eternal Mangekyo.",
+      "location": "mist_forest",
+      "sfx": "vine_boom",
+      "sfxDelaySec": 0.6,
+      "pauseAfterSec": 0.22
+    },
+    {
+      "id": "beat_9",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Next is SHISUI of the Body Flicker—wielder of Kotoamatsukami, the deadliest Genjutsu in Uchiha history.",
+      "location": "mist_forest",
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "beat_10",
+      "scene": "climax",
+      "speaker": "shisui",
+      "text": "I can rewrite your entire mind—and you will swear it was your OWN choice.",
+      "location": "mist_forest",
+      "sfx": "chime",
+      "sfxDelaySec": 1.4,
+      "pauseAfterSec": 0.22
+    },
+    {
+      "id": "beat_11",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Then OBITO Uchiha—whose eyes evolved the instant Rin fell, unlocking the space-time jutsu Kamui.",
+      "location": "village_lane_night",
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "beat_12",
+      "scene": "climax",
+      "speaker": "obito",
+      "text": "My right eye slips my body into another dimension for five full minutes—nothing can touch me.",
+      "location": "map:city-of-japan:night",
+      "sfx": "bolt_lock",
+      "sfxDelaySec": 1.1,
+      "pauseAfterSec": 0.22
+    },
+    {
+      "id": "beat_13",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "And finally, MADARA Uchiha—the first ever to claim Eternal Mangekyo using his brother Izuna's eyes.",
+      "location": "map:city-of-japan:sunset",
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "beat_14",
+      "scene": "climax",
+      "speaker": "madara",
+      "text": "With these eyes, I bent the Nine-Tails to my will, sliced mountains with Perfect Susanoo, and awakened the Rinnegan.",
+      "location": "town_alert",
+      "sfx": "vine_boom",
+      "sfxDelaySec": 1.7,
+      "pauseAfterSec": 0.24
+    },
+    {
+      "id": "beat_15",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Three Tomoe makes you unstoppable in real life—but chasing Mangekyo without a brother leaves only darkness.",
+      "location": "classroom",
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "beat_16",
+      "scene": "twist",
+      "speaker": "protagonist",
+      "text": "Wait… everything is fading black!",
+      "location": "house_hallway",
+      "sfx": "horror_riser",
+      "sfxDelaySec": 0.1,
+      "pauseAfterSec": 0.28
+    },
+    {
+      "id": "beat_17",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Which Uchiha's Sharingan would you risk going BLIND for?",
+      "location": "map:city-of-japan:night",
+      "sfx": "vine_boom",
+      "sfxDelaySec": 1.4,
+      "pauseAfterSec": 0.45
+    }
+  ],
+  "youtube": {
+    "title": "What If You Woke Up With the Sharingan? (Sasuke, Shisui, Obito, Madara) | Roblox Naruto",
+    "description": "Canon Naruto breakdown of the Sharingan's origin from Kaguya & Indra, Tobirama's brain chakra awakening, 3-Tomoe abilities, Mangekyo blindness, and Eternal Mangekyo—featuring Sasuke, Shisui, Obito, and Madara! Which Uchiha's eye would you pick? #naruto #sharingan #roblox #shorts",
+    "hashtags": [
+      "#shorts",
+      "#roblox",
+      "#naruto",
+      "#sharingan",
+      "#uchiha",
+      "#anime"
+    ]
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "startSec": 0,
+      "endSec": 1.71,
+      "location": "village_lane_night",
+      "cameraType": "wide_push",
+      "focusRole": "protagonist",
+      "flicker": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.08,
+            3.8
+          ],
+          "moveTo": [
+            0,
+            0.08,
+            1.4
+          ],
+          "pose": "walk",
+          "face": "focused",
+          "eyeStyle": "sharingan_3"
+        }
+      ],
+      "props": [
+        {
+          "kind": "street_lamp",
+          "position": [
+            -2.8,
+            0,
+            -0.5
+          ],
+          "color": "#ef4444"
+        }
+      ],
+      "note": "Hook 0–1.8s: Huss bước giữa phố đêm, đèn đỏ lóe sáng"
+    },
+    {
+      "id": "shot_02",
+      "startSec": 1.71,
+      "endSec": 3.42,
+      "location": "village_lane_night",
+      "cameraType": "speaker_mcu",
+      "focusRole": "protagonist",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.08,
+            1.4
+          ],
+          "pose": "shocked",
+          "face": "shocked",
+          "eyeStyle": "sharingan_3"
+        }
+      ],
+      "props": [
+        {
+          "kind": "street_lamp",
+          "position": [
+            -2.8,
+            0,
+            -0.5
+          ],
+          "color": "#ef4444"
+        }
+      ],
+      "note": "Cận mặt #1: Đôi mắt Sharingan bừng sáng lần đầu"
+    },
+    {
+      "id": "shot_03",
+      "startSec": 3.42,
+      "endSec": 5.12,
+      "location": "village_lane_night",
+      "cameraType": "combat_clash",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.75,
+            0.08,
+            0.4
+          ],
+          "clipId": "combat_parry_clash",
+          "clipSpeed": 0.72,
+          "face": "focused",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "sasuke"
+        },
+        {
+          "role": "sasuke",
+          "spot": [
+            1.75,
+            0.08,
+            0.2
+          ],
+          "clipId": "combat_jab_cross_hook",
+          "clipSpeed": 0.48,
+          "face": "angry",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Huss cảm nhận mọi chuyển động chậm lại rõ mồn một",
+      "speedLines": true,
+      "speedLinesColor": "#ef4444",
+      "dutchTiltDeg": -9,
+      "combatFx": [
+        {
+          "kind": "hit_sparks",
+          "atSec": 0.25,
+          "durationSec": 0.6,
+          "position": [
+            0,
+            3.2,
+            0.3
+          ],
+          "scale": 1.35,
+          "color": "#ef4444"
+        },
+        {
+          "kind": "shockwave_ring",
+          "atSec": 0.28,
+          "durationSec": 0.75,
+          "position": [
+            -0.2,
+            3.2,
+            0.35
+          ],
+          "rotation": [
+            0.2,
+            0.4,
+            0
+          ],
+          "scale": 1.15,
+          "color": "#ef4444",
+          "mode": "expand"
+        }
+      ]
+    },
+    {
+      "id": "shot_04",
+      "startSec": 5.12,
+      "endSec": 6.82,
+      "location": "village_lane_night",
+      "cameraType": "combat_impact_zoom",
+      "focusRole": "protagonist",
+      "flicker": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.7,
+            0.08,
+            0.4
+          ],
+          "clipId": "combat_uppercut_launch",
+          "clipSpeed": 1.05,
+          "face": "angry",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "sasuke"
+        },
+        {
+          "role": "sasuke",
+          "spot": [
+            1.8,
+            0.08,
+            0.2
+          ],
+          "clipId": "combat_stagger_hit",
+          "face": "shocked",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Mắt bắt đầu nóng rát — báo hiệu cái giá trước giây thứ 7",
+      "speedLines": true,
+      "speedLinesColor": "#38bdf8",
+      "combatFx": [
+        {
+          "kind": "slash_arc",
+          "atSec": 0.42,
+          "durationSec": 0.65,
+          "position": [
+            0,
+            3.5,
+            0.3
+          ],
+          "rotation": [
+            0.1,
+            0.2,
+            1.35
+          ],
+          "scale": 1.25,
+          "color": "#ef4444"
+        },
+        {
+          "kind": "hit_sparks",
+          "atSec": 0.5,
+          "durationSec": 0.6,
+          "position": [
+            0.25,
+            3.7,
+            0.3
+          ],
+          "scale": 1.5,
+          "color": "#facc15"
+        }
+      ]
+    },
+    {
+      "id": "shot_05",
+      "startSec": 6.82,
+      "endSec": 8.55,
+      "location": "map:city-of-japan:sunset",
+      "cameraType": "crane_reveal",
+      "focusRole": "madara",
+      "actors": [
+        {
+          "role": "madara",
+          "spot": [
+            0,
+            0.05,
+            -2.5
+          ],
+          "pose": "hero_stand",
+          "face": "focused",
+          "eyeStyle": "mangekyo_madara"
+        },
+        {
+          "role": "itachi",
+          "spot": [
+            -3.6,
+            0.05,
+            -1
+          ],
+          "pose": "idle",
+          "face": "deadpan",
+          "lookAt": "madara",
+          "eyeStyle": "mangekyo_itachi"
+        },
+        {
+          "role": "sasuke",
+          "spot": [
+            3.6,
+            0.05,
+            -1
+          ],
+          "pose": "idle",
+          "face": "focused",
+          "lookAt": "madara",
+          "eyeStyle": "sharingan_3"
+        }
+      ],
+      "note": "Nguồn gốc huyết thống gia tộc Uchiha trên phố cổ Nhật Bản"
+    },
+    {
+      "id": "shot_06",
+      "startSec": 8.55,
+      "endSec": 10.29,
+      "location": "map:city-of-japan:sunset",
+      "cameraType": "two_shot",
+      "focusRole": "itachi",
+      "actors": [
+        {
+          "role": "itachi",
+          "spot": [
+            -2,
+            0.05,
+            0.6
+          ],
+          "pose": "hero_stand",
+          "face": "focused",
+          "lookAt": "sasuke",
+          "eyeStyle": "mangekyo_itachi"
+        },
+        {
+          "role": "sasuke",
+          "spot": [
+            2,
+            0.05,
+            0.6
+          ],
+          "pose": "idle",
+          "face": "focused",
+          "lookAt": "itachi",
+          "eyeStyle": "sharingan_3"
+        }
+      ],
+      "note": "Dòng máu truyền từ Kaguya -> Indra -> gia tộc Uchiha"
+    },
+    {
+      "id": "shot_07",
+      "startSec": 10.29,
+      "endSec": 12.02,
+      "location": "map:city-of-japan:sunset",
+      "cameraType": "over_shoulder",
+      "focusRole": "madara",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2,
+            0.05,
+            2.2
+          ],
+          "pose": "hesitate",
+          "face": "focused",
+          "lookAt": "madara",
+          "eyeStyle": "sharingan_3"
+        },
+        {
+          "role": "madara",
+          "spot": [
+            1.8,
+            0.05,
+            -1.6
+          ],
+          "pose": "hero_stand",
+          "face": "smug",
+          "lookAt": "protagonist",
+          "eyeStyle": "mangekyo_madara"
+        }
+      ],
+      "note": "Huss chứng kiến sức mạnh huyết kế giới hạn Uchiha"
+    },
+    {
+      "id": "shot_08",
+      "startSec": 12.02,
+      "endSec": 14.17,
+      "location": "map:city-of-japan:night",
+      "cameraType": "wide_push",
+      "focusRole": "sasuke",
+      "actors": [
+        {
+          "role": "sasuke",
+          "spot": [
+            -2,
+            0.05,
+            1.2
+          ],
+          "pose": "sad",
+          "face": "sad",
+          "lookAt": "itachi",
+          "eyeStyle": "sharingan_3"
+        },
+        {
+          "role": "itachi",
+          "spot": [
+            2,
+            0.05,
+            -1.2
+          ],
+          "pose": "idle",
+          "face": "deadpan",
+          "lookAt": "sasuke",
+          "eyeStyle": "mangekyo_itachi"
+        }
+      ],
+      "note": "Người Uchiha yêu thương sâu sắc hơn bất kỳ ai"
+    },
+    {
+      "id": "shot_09",
+      "startSec": 14.17,
+      "endSec": 16.31,
+      "location": "map:city-of-japan:night",
+      "cameraType": "dramatic_low",
+      "focusRole": "sasuke",
+      "flicker": true,
+      "actors": [
+        {
+          "role": "sasuke",
+          "spot": [
+            0,
+            0.05,
+            0.8
+          ],
+          "pose": "kneel_inspect",
+          "face": "scared",
+          "eyeStyle": "sharingan_3"
+        }
+      ],
+      "note": "Nỗi đau mất mát cực độ kích hoạt chakra đặc biệt từ não"
+    },
+    {
+      "id": "shot_10",
+      "startSec": 16.31,
+      "endSec": 18.46,
+      "location": "map:city-of-japan:night",
+      "cameraType": "speaker_mcu",
+      "focusRole": "sasuke",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "sasuke",
+          "spot": [
+            0,
+            0.05,
+            0.8
+          ],
+          "pose": "shocked",
+          "face": "angry",
+          "eyeStyle": "sharingan_3"
+        }
+      ],
+      "note": "Cận mặt #2: Luồng chakra tràn vào thần kinh thị giác mở Sharingan"
+    },
+    {
+      "id": "shot_11",
+      "startSec": 18.46,
+      "endSec": 20.44,
+      "location": "classroom",
+      "cameraType": "desk_two_shot",
+      "boardTitle": "EXAM: 100%",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.2,
+            0,
+            1.65
+          ],
+          "pose": "sit_desk",
+          "face": "focused",
+          "seated": true,
+          "lookAt": "classmate",
+          "eyeStyle": "sharingan_3"
+        },
+        {
+          "role": "classmate",
+          "spot": [
+            2.2,
+            0,
+            1.65
+          ],
+          "pose": "sit_desk",
+          "face": "focused",
+          "seated": true,
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "3 Tomoe: Nhìn thấy dòng chảy chakra & đọc cơ bắp"
+    },
+    {
+      "id": "shot_12",
+      "startSec": 20.44,
+      "endSec": 22.41,
+      "location": "classroom",
+      "cameraType": "over_shoulder",
+      "boardTitle": "EXAM: 100%",
+      "focusRole": "classmate",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.2,
+            0,
+            1.65
+          ],
+          "pose": "lean_forward",
+          "face": "smug",
+          "seated": true,
+          "lookAt": "classmate",
+          "eyeStyle": "sharingan_3"
+        },
+        {
+          "role": "classmate",
+          "spot": [
+            2.2,
+            0,
+            1.65
+          ],
+          "pose": "sit_desk",
+          "face": "focused",
+          "seated": true
+        }
+      ],
+      "note": "Huss sao chép nguyên động tác bút trong phòng thi"
+    },
+    {
+      "id": "shot_13",
+      "startSec": 22.41,
+      "endSec": 24.39,
+      "location": "classroom",
+      "cameraType": "medium_34",
+      "boardTitle": "EXAM: 100%",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.2,
+            0,
+            1.65
+          ],
+          "pose": "sit_desk",
+          "face": "happy",
+          "seated": true,
+          "lookAt": "classmate",
+          "eyeStyle": "sharingan_3"
+        },
+        {
+          "role": "classmate",
+          "spot": [
+            2.2,
+            0,
+            1.65
+          ],
+          "pose": "shocked",
+          "face": "shocked",
+          "seated": true,
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Bạn học sốc vì Huss hoàn thành bài thi trong tích tắc"
+    },
+    {
+      "id": "shot_14",
+      "startSec": 24.39,
+      "endSec": 26.55,
+      "location": "mist_forest",
+      "cameraType": "combat_clash",
+      "focusRole": "itachi",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2,
+            0.08,
+            0.6
+          ],
+          "clipId": "combat_stance",
+          "face": "shocked",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "itachi"
+        },
+        {
+          "role": "itachi",
+          "spot": [
+            2,
+            0.08,
+            -0.4
+          ],
+          "pose": "point",
+          "face": "focused",
+          "eyeStyle": "mangekyo_itachi",
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Mangekyō đòi hỏi chứng kiến mất mát người thân nhất",
+      "dutchTiltDeg": -6,
+      "combatFx": [
+        {
+          "kind": "moon_backdrop",
+          "atSec": 0,
+          "durationSec": 3,
+          "position": [
+            0.5,
+            9.2,
+            -22
+          ],
+          "scale": 1.45,
+          "color": "#dc2626"
+        },
+        {
+          "kind": "shockwave_ring",
+          "atSec": 0.4,
+          "durationSec": 1.4,
+          "position": [
+            -2,
+            3.6,
+            0.6
+          ],
+          "rotation": [
+            0.1,
+            0.3,
+            0
+          ],
+          "scale": 1.35,
+          "color": "#dc2626",
+          "mode": "tighten"
+        }
+      ]
+    },
+    {
+      "id": "shot_15",
+      "startSec": 26.55,
+      "endSec": 28.71,
+      "location": "mist_forest",
+      "cameraType": "combat_impact_zoom",
+      "focusRole": "protagonist",
+      "flicker": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.8,
+            0.08,
+            0.6
+          ],
+          "clipId": "combat_stagger_hit",
+          "face": "scared",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "itachi"
+        },
+        {
+          "role": "itachi",
+          "spot": [
+            2,
+            0.08,
+            -0.4
+          ],
+          "pose": "hero_stand",
+          "face": "deadpan",
+          "eyeStyle": "mangekyo_itachi",
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Mỗi lần kích hoạt đẩy người dùng tiến gần mù vĩnh viễn",
+      "speedLines": true,
+      "speedLinesColor": "#dc2626",
+      "combatFx": [
+        {
+          "kind": "void_backdrop",
+          "atSec": 0,
+          "durationSec": 3,
+          "position": [
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "kind": "moon_backdrop",
+          "atSec": 0,
+          "durationSec": 3,
+          "position": [
+            0,
+            8.5,
+            -20
+          ],
+          "scale": 1.35,
+          "color": "#dc2626"
+        },
+        {
+          "kind": "shockwave_ring",
+          "atSec": 0.2,
+          "durationSec": 1.2,
+          "position": [
+            -1.8,
+            3.4,
+            0.6
+          ],
+          "rotation": [
+            0.2,
+            0.2,
+            0
+          ],
+          "scale": 1.6,
+          "color": "#dc2626",
+          "mode": "expand"
+        }
+      ],
+      "combatImpacts": [
+        {
+          "style": "crimson",
+          "atSec": 0.22,
+          "durationSec": 0.24
+        }
+      ]
+    },
+    {
+      "id": "shot_16",
+      "startSec": 28.71,
+      "endSec": 30.87,
+      "location": "mist_forest",
+      "cameraType": "reveal_close",
+      "focusRole": "protagonist",
+      "flicker": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.08,
+            1.2
+          ],
+          "pose": "shocked",
+          "face": "shocked",
+          "eyeStyle": "sharingan_3"
+        }
+      ],
+      "note": "Cận mặt #3: Ánh sáng mờ dần — cái giá của Mangekyō"
+    },
+    {
+      "id": "shot_17",
+      "startSec": 30.87,
+      "endSec": 32.96,
+      "location": "map:city-of-japan:night",
+      "cameraType": "medium_34",
+      "focusRole": "sasuke",
+      "actors": [
+        {
+          "role": "sasuke",
+          "spot": [
+            -2,
+            0.05,
+            1.2
+          ],
+          "pose": "walk",
+          "moveTo": [
+            -1.8,
+            0.05,
+            0.2
+          ],
+          "face": "angry",
+          "lookAt": "itachi",
+          "eyeStyle": "mangekyo_sasuke"
+        },
+        {
+          "role": "itachi",
+          "spot": [
+            2,
+            0.05,
+            -1
+          ],
+          "pose": "idle",
+          "face": "sad",
+          "lookAt": "sasuke",
+          "eyeStyle": "mangekyo_itachi"
+        }
+      ],
+      "note": "Ví dụ 1: Sasuke Uchiha đối mặt sự thật về anh trai Itachi"
+    },
+    {
+      "id": "shot_18",
+      "startSec": 32.96,
+      "endSec": 35.05,
+      "location": "map:city-of-japan:night",
+      "cameraType": "over_shoulder",
+      "focusRole": "itachi",
+      "actors": [
+        {
+          "role": "sasuke",
+          "spot": [
+            -1.8,
+            0.05,
+            0.2
+          ],
+          "pose": "shocked",
+          "face": "shocked",
+          "lookAt": "itachi",
+          "eyeStyle": "mangekyo_sasuke"
+        },
+        {
+          "role": "itachi",
+          "spot": [
+            2,
+            0.05,
+            -1
+          ],
+          "pose": "point",
+          "face": "sad",
+          "lookAt": "sasuke",
+          "eyeStyle": "mangekyo_itachi"
+        }
+      ],
+      "note": "Khoảnh khắc Itachi thức tỉnh sự thật trong Sasuke"
+    },
+    {
+      "id": "shot_19",
+      "startSec": 35.05,
+      "endSec": 37.14,
+      "location": "mist_forest",
+      "cameraType": "combat_orbit_slowmo",
+      "focusRole": "sasuke",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "sasuke",
+          "spot": [
+            0,
+            0.08,
+            0.4
+          ],
+          "clipId": "combat_sword_flurry",
+          "clipSpeed": 1.2,
+          "face": "angry",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson"
+        }
+      ],
+      "note": "Ngọn lửa đen bất diệt Amaterasu bùng cháy quanh Sasuke",
+      "speedLines": true,
+      "speedLinesColor": "#dc2626",
+      "combatFx": [
+        {
+          "kind": "void_backdrop",
+          "atSec": 0,
+          "durationSec": 3,
+          "position": [
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "kind": "multi_slash",
+          "atSec": 0.12,
+          "durationSec": 1.8,
+          "position": [
+            0,
+            3.1,
+            0.4
+          ],
+          "scale": 1.45,
+          "color": "#dc2626"
+        },
+        {
+          "kind": "ground_crater",
+          "atSec": 0.55,
+          "durationSec": 1.5,
+          "position": [
+            0,
+            0.08,
+            0.4
+          ],
+          "scale": 1.1,
+          "color": "#dc2626"
+        }
+      ]
+    },
+    {
+      "id": "shot_20",
+      "startSec": 37.14,
+      "endSec": 39.64,
+      "location": "mist_forest",
+      "cameraType": "speaker_mcu",
+      "focusRole": "sasuke",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "sasuke",
+          "spot": [
+            0,
+            0.08,
+            0.8
+          ],
+          "pose": "talk",
+          "face": "angry",
+          "eyeStyle": "mangekyo_sasuke"
+        }
+      ],
+      "note": "Cận mặt #4: Sasuke — Mắt trái Amaterasu, mắt phải Kagutsuchi"
+    },
+    {
+      "id": "shot_21",
+      "startSec": 39.64,
+      "endSec": 42.14,
+      "location": "mist_forest",
+      "cameraType": "combat_clash",
+      "focusRole": "sasuke",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "sasuke",
+          "spot": [
+            -1.75,
+            0.08,
+            0.6
+          ],
+          "clipId": "combat_sky_slash",
+          "clipSpeed": 1.15,
+          "face": "angry",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson",
+          "lookAt": "itachi"
+        },
+        {
+          "role": "itachi",
+          "spot": [
+            2.05,
+            0.08,
+            -0.3
+          ],
+          "clipId": "combat_parry_clash",
+          "face": "focused",
+          "eyeStyle": "mangekyo_itachi",
+          "prop": "katana",
+          "lookAt": "sasuke"
+        }
+      ],
+      "note": "Đôi mắt của Itachi mang lại Eternal Mangekyō cho Sasuke",
+      "speedLines": true,
+      "speedLinesColor": "#ef4444",
+      "cameraShake": 0.65,
+      "combatFx": [
+        {
+          "kind": "slash_arc",
+          "atSec": 0.72,
+          "durationSec": 0.75,
+          "position": [
+            0.1,
+            3.2,
+            0.2
+          ],
+          "rotation": [
+            0.15,
+            0.2,
+            1.45
+          ],
+          "scale": 1.65,
+          "color": "#dc2626"
+        },
+        {
+          "kind": "hit_sparks",
+          "atSec": 0.8,
+          "durationSec": 0.7,
+          "position": [
+            0.2,
+            3.2,
+            0.2
+          ],
+          "scale": 1.8,
+          "color": "#ef4444"
+        },
+        {
+          "kind": "shockwave_ring",
+          "atSec": 0.82,
+          "durationSec": 0.9,
+          "position": [
+            0.2,
+            3.1,
+            0.2
+          ],
+          "rotation": [
+            0.2,
+            0.4,
+            0
+          ],
+          "scale": 1.5,
+          "color": "#dc2626",
+          "mode": "expand"
+        }
+      ],
+      "combatImpacts": [
+        {
+          "style": "crimson",
+          "atSec": 0.8,
+          "durationSec": 0.24
+        }
+      ]
+    },
+    {
+      "id": "shot_22",
+      "startSec": 42.14,
+      "endSec": 44.64,
+      "location": "mist_forest",
+      "cameraType": "crane_reveal",
+      "focusRole": "sasuke",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "sasuke",
+          "spot": [
+            0,
+            0.08,
+            0.6
+          ],
+          "clipId": "combat_stance",
+          "face": "focused",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson"
+        }
+      ],
+      "note": "Toàn cảnh Sasuke hoàn thiện Eternal Mangekyō Sharingan",
+      "combatFx": [
+        {
+          "kind": "ground_crater",
+          "atSec": 0,
+          "durationSec": 2.5,
+          "position": [
+            0,
+            0.08,
+            0.6
+          ],
+          "scale": 1.25,
+          "color": "#dc2626"
+        },
+        {
+          "kind": "dust_puff",
+          "atSec": 0.1,
+          "durationSec": 1.6,
+          "position": [
+            0,
+            0.08,
+            0.6
+          ],
+          "scale": 1.4
+        }
+      ]
+    },
+    {
+      "id": "shot_23",
+      "startSec": 44.64,
+      "endSec": 46.49,
+      "location": "mist_forest",
+      "cameraType": "combat_overhead",
+      "focusRole": "shisui",
+      "actors": [
+        {
+          "role": "shisui",
+          "spot": [
+            -4.2,
+            0.08,
+            2
+          ],
+          "moveTo": [
+            -1.2,
+            0.08,
+            0.1
+          ],
+          "clipId": "combat_flash_step",
+          "clipSpeed": 1.25,
+          "face": "focused",
+          "eyeStyle": "mangekyo_shisui",
+          "prop": "katana",
+          "lookAt": "itachi"
+        },
+        {
+          "role": "itachi",
+          "spot": [
+            2.4,
+            0.08,
+            -0.4
+          ],
+          "clipId": "combat_stance",
+          "face": "focused",
+          "eyeStyle": "mangekyo_itachi",
+          "lookAt": "shisui"
+        }
+      ],
+      "note": "Ví dụ 2: Thuấn Thân Shisui lao qua rừng sương mù",
+      "speedLines": true,
+      "speedLinesColor": "#22c55e",
+      "combatFx": [
+        {
+          "kind": "dash_trail",
+          "atSec": 0.08,
+          "durationSec": 1.1,
+          "position": [
+            -2.7,
+            0.08,
+            1
+          ],
+          "rotation": [
+            0,
+            1.15,
+            0
+          ],
+          "scale": 1.35,
+          "color": "#22c55e"
+        },
+        {
+          "kind": "dust_puff",
+          "atSec": 0.05,
+          "durationSec": 1,
+          "position": [
+            -4.1,
+            0.08,
+            2
+          ],
+          "scale": 1.35
+        }
+      ]
+    },
+    {
+      "id": "shot_24",
+      "startSec": 46.49,
+      "endSec": 48.33,
+      "location": "mist_forest",
+      "cameraType": "two_shot",
+      "focusRole": "shisui",
+      "actors": [
+        {
+          "role": "shisui",
+          "spot": [
+            -1.8,
+            0.08,
+            0.4
+          ],
+          "pose": "hero_stand",
+          "face": "focused",
+          "lookAt": "itachi",
+          "eyeStyle": "mangekyo_shisui"
+        },
+        {
+          "role": "itachi",
+          "spot": [
+            2,
+            0.08,
+            0.2
+          ],
+          "pose": "idle",
+          "face": "focused",
+          "lookAt": "shisui",
+          "eyeStyle": "mangekyo_itachi"
+        }
+      ],
+      "note": "Shisui sở hữu ảo thuật Kotoamatsukami đáng sợ nhất lịch sử"
+    },
+    {
+      "id": "shot_25",
+      "startSec": 48.33,
+      "endSec": 50.18,
+      "location": "mist_forest",
+      "cameraType": "combat_clash",
+      "focusRole": "shisui",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.8,
+            0.08,
+            1.4
+          ],
+          "clipId": "combat_stagger_hit",
+          "face": "shocked",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "shisui"
+        },
+        {
+          "role": "shisui",
+          "spot": [
+            1.8,
+            0.08,
+            -0.4
+          ],
+          "clipId": "combat_sword_flurry",
+          "clipSpeed": 1.1,
+          "face": "focused",
+          "eyeStyle": "mangekyo_shisui",
+          "prop": "katana",
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Góc qua vai Huss nhìn Shisui chuẩn bị tung Kotoamatsukami",
+      "speedLines": true,
+      "speedLinesColor": "#ef4444",
+      "combatFx": [
+        {
+          "kind": "shockwave_ring",
+          "atSec": 0.25,
+          "durationSec": 1.3,
+          "position": [
+            -1.8,
+            4,
+            1.4
+          ],
+          "rotation": [
+            0.1,
+            0.3,
+            0
+          ],
+          "scale": 1.3,
+          "color": "#ef4444",
+          "mode": "tighten"
+        },
+        {
+          "kind": "multi_slash",
+          "atSec": 0.15,
+          "durationSec": 1.3,
+          "position": [
+            0.4,
+            3.1,
+            0.4
+          ],
+          "scale": 1.15,
+          "color": "#22c55e"
+        }
+      ],
+      "combatImpacts": [
+        {
+          "style": "bw",
+          "atSec": 0.72,
+          "durationSec": 0.24
+        }
+      ]
+    },
+    {
+      "id": "shot_26",
+      "startSec": 50.18,
+      "endSec": 52.23,
+      "location": "mist_forest",
+      "cameraType": "secondary_mcu",
+      "focusRole": "shisui",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "shisui",
+          "spot": [
+            0,
+            0.08,
+            0.4
+          ],
+          "pose": "talk",
+          "face": "focused",
+          "eyeStyle": "mangekyo_shisui"
+        }
+      ],
+      "note": "Cận mặt #5: Shisui — Viết lại hoàn toàn ý chí đối thủ"
+    },
+    {
+      "id": "shot_27",
+      "startSec": 52.23,
+      "endSec": 54.28,
+      "location": "mist_forest",
+      "cameraType": "medium_34",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2,
+            0.08,
+            1
+          ],
+          "pose": "shocked",
+          "face": "deadpan",
+          "lookAt": "shisui",
+          "eyeStyle": "sharingan_3"
+        },
+        {
+          "role": "shisui",
+          "spot": [
+            2,
+            0.08,
+            0.2
+          ],
+          "pose": "hero_stand",
+          "face": "focused",
+          "lookAt": "protagonist",
+          "eyeStyle": "mangekyo_shisui"
+        }
+      ],
+      "note": "Nạn nhân tin rằng đó là quyết định của chính mình"
+    },
+    {
+      "id": "shot_28",
+      "startSec": 54.28,
+      "endSec": 55.96,
+      "location": "village_lane_night",
+      "cameraType": "wide_push",
+      "focusRole": "obito",
+      "flicker": true,
+      "actors": [
+        {
+          "role": "obito",
+          "spot": [
+            0,
+            0.08,
+            3.4
+          ],
+          "moveTo": [
+            0,
+            0.08,
+            0.6
+          ],
+          "pose": "walk",
+          "face": "deadpan",
+          "eyeStyle": "mangekyo_obito"
+        }
+      ],
+      "props": [
+        {
+          "kind": "street_lamp",
+          "position": [
+            -2.8,
+            0,
+            -0.5
+          ],
+          "color": "#ef4444"
+        }
+      ],
+      "note": "Ví dụ 3: Obito Uchiha đeo mặt nạ bước ra từ màn đêm"
+    },
+    {
+      "id": "shot_29",
+      "startSec": 55.96,
+      "endSec": 57.63,
+      "location": "village_lane_night",
+      "cameraType": "combat_orbit_slowmo",
+      "focusRole": "obito",
+      "actors": [
+        {
+          "role": "obito",
+          "spot": [
+            0,
+            0.08,
+            0.6
+          ],
+          "clipId": "combat_stance",
+          "face": "angry",
+          "eyeStyle": "mangekyo_obito"
+        }
+      ],
+      "note": "Thức tỉnh Mangekyō ngay khoảnh khắc chứng kiến Rin ngã xuống",
+      "combatFx": [
+        {
+          "kind": "shockwave_ring",
+          "atSec": 0.1,
+          "durationSec": 1.4,
+          "position": [
+            0,
+            4.1,
+            1
+          ],
+          "rotation": [
+            0.05,
+            0,
+            0
+          ],
+          "scale": 1.25,
+          "color": "#a855f7",
+          "mode": "tighten"
+        },
+        {
+          "kind": "shockwave_ring",
+          "atSec": 0.4,
+          "durationSec": 1.1,
+          "position": [
+            0,
+            4.1,
+            1
+          ],
+          "rotation": [
+            0.05,
+            0,
+            0
+          ],
+          "scale": 0.95,
+          "color": "#ef4444",
+          "mode": "tighten"
+        }
+      ]
+    },
+    {
+      "id": "shot_30",
+      "startSec": 57.63,
+      "endSec": 59.31,
+      "location": "map:city-of-japan:night",
+      "cameraType": "two_shot",
+      "focusRole": "obito",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2,
+            0.05,
+            1.2
+          ],
+          "pose": "point",
+          "face": "angry",
+          "lookAt": "obito",
+          "eyeStyle": "sharingan_3"
+        },
+        {
+          "role": "obito",
+          "spot": [
+            2,
+            0.05,
+            0.6
+          ],
+          "pose": "hero_stand",
+          "face": "focused",
+          "lookAt": "protagonist",
+          "eyeStyle": "mangekyo_obito"
+        }
+      ],
+      "note": "Không thời gian nhẫn thuật Kamui"
+    },
+    {
+      "id": "shot_31",
+      "startSec": 59.31,
+      "endSec": 61.12,
+      "location": "map:city-of-japan:night",
+      "cameraType": "secondary_mcu",
+      "focusRole": "obito",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "obito",
+          "spot": [
+            0,
+            0.05,
+            0.6
+          ],
+          "pose": "talk",
+          "face": "angry",
+          "eyeStyle": "mangekyo_obito"
+        }
+      ],
+      "note": "Cận mặt #6: Obito — Đưa cơ thể vào chiều không gian riêng 5 phút"
+    },
+    {
+      "id": "shot_32",
+      "startSec": 61.12,
+      "endSec": 62.93,
+      "location": "map:city-of-japan:night",
+      "cameraType": "combat_clash",
+      "focusRole": "obito",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.75,
+            0.05,
+            0.8
+          ],
+          "clipId": "combat_uppercut_launch",
+          "clipSpeed": 1.1,
+          "face": "angry",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "obito"
+        },
+        {
+          "role": "obito",
+          "spot": [
+            1.75,
+            0.05,
+            0.4
+          ],
+          "clipId": "combat_stance",
+          "face": "deadpan",
+          "eyeStyle": "mangekyo_obito",
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Mọi đòn đánh xuyên thẳng qua người Obito không chạm nổi",
+      "speedLines": true,
+      "speedLinesColor": "#a855f7",
+      "combatFx": [
+        {
+          "kind": "slash_arc",
+          "atSec": 0.35,
+          "durationSec": 0.6,
+          "position": [
+            0.2,
+            3.4,
+            0.6
+          ],
+          "rotation": [
+            0.2,
+            0.1,
+            1.2
+          ],
+          "scale": 1.2,
+          "color": "#38bdf8"
+        },
+        {
+          "kind": "shockwave_ring",
+          "atSec": 0.2,
+          "durationSec": 1.4,
+          "position": [
+            1.75,
+            3.3,
+            0.5
+          ],
+          "rotation": [
+            0.1,
+            -0.5,
+            0
+          ],
+          "scale": 1.5,
+          "color": "#a855f7",
+          "mode": "tighten"
+        }
+      ]
+    },
+    {
+      "id": "shot_33",
+      "startSec": 62.93,
+      "endSec": 64.74,
+      "location": "map:city-of-japan:night",
+      "cameraType": "combat_impact_zoom",
+      "focusRole": "obito",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.85,
+            0.05,
+            0.8
+          ],
+          "clipId": "combat_stagger_hit",
+          "face": "shocked",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "obito"
+        },
+        {
+          "role": "obito",
+          "spot": [
+            1.75,
+            0.05,
+            0.4
+          ],
+          "clipId": "combat_roundhouse_kick",
+          "clipSpeed": 1.1,
+          "face": "angry",
+          "eyeStyle": "mangekyo_obito",
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Huss kinh ngạc trước năng lực bất khả xâm phạm Kamui",
+      "speedLines": true,
+      "speedLinesColor": "#ef4444",
+      "cameraShake": 0.85,
+      "combatFx": [
+        {
+          "kind": "slash_arc",
+          "atSec": 0.65,
+          "durationSec": 0.65,
+          "position": [
+            0.1,
+            3.6,
+            0.6
+          ],
+          "rotation": [
+            1.45,
+            0.1,
+            0
+          ],
+          "scale": 1.45,
+          "color": "#ef4444"
+        },
+        {
+          "kind": "hit_sparks",
+          "atSec": 0.72,
+          "durationSec": 0.65,
+          "position": [
+            -0.4,
+            3.5,
+            0.7
+          ],
+          "scale": 1.7,
+          "color": "#a855f7"
+        }
+      ],
+      "combatImpacts": [
+        {
+          "style": "crimson",
+          "atSec": 0.74,
+          "durationSec": 0.22
+        }
+      ]
+    },
+    {
+      "id": "shot_34",
+      "startSec": 64.74,
+      "endSec": 66.47,
+      "location": "map:city-of-japan:sunset",
+      "cameraType": "crane_reveal",
+      "focusRole": "madara",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "madara",
+          "spot": [
+            0,
+            0.05,
+            0.2
+          ],
+          "pose": "hero_stand",
+          "face": "smug",
+          "eyeStyle": "mangekyo_madara"
+        }
+      ],
+      "note": "Ví dụ 4: Huyền thoại Madara Uchiha với quạt Gunbai sau lưng"
+    },
+    {
+      "id": "shot_35",
+      "startSec": 66.47,
+      "endSec": 68.2,
+      "location": "map:city-of-japan:sunset",
+      "cameraType": "combat_orbit_slowmo",
+      "focusRole": "madara",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "madara",
+          "spot": [
+            0,
+            0.05,
+            0.2
+          ],
+          "clipId": "combat_sky_slash",
+          "clipSpeed": 0.62,
+          "face": "angry",
+          "eyeStyle": "mangekyo_madara",
+          "prop": "katana_crimson"
+        }
+      ],
+      "note": "Người đầu tiên trong lịch sử đạt Eternal Mangekyō từ mắt Izuna",
+      "speedLines": true,
+      "speedLinesColor": "#38bdf8",
+      "combatFx": [
+        {
+          "kind": "void_backdrop",
+          "atSec": 0,
+          "durationSec": 3,
+          "position": [
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "kind": "shockwave_ring",
+          "atSec": 0.12,
+          "durationSec": 1.35,
+          "position": [
+            0,
+            3.5,
+            0.2
+          ],
+          "rotation": [
+            0.2,
+            0.3,
+            0
+          ],
+          "scale": 1.8,
+          "color": "#38bdf8",
+          "mode": "tighten"
+        },
+        {
+          "kind": "slash_arc",
+          "atSec": 1,
+          "durationSec": 0.9,
+          "position": [
+            0,
+            3.6,
+            0.4
+          ],
+          "rotation": [
+            0.1,
+            0,
+            1.55
+          ],
+          "scale": 2.1,
+          "color": "#38bdf8"
+        }
+      ]
+    },
+    {
+      "id": "shot_36",
+      "startSec": 68.2,
+      "endSec": 69.93,
+      "location": "town_alert",
+      "cameraType": "combat_aerial_dive",
+      "focusRole": "madara",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "madara",
+          "spot": [
+            0.2,
+            0.2,
+            -4.8
+          ],
+          "clipId": "combat_aerial_dive",
+          "face": "angry",
+          "eyeStyle": "mangekyo_madara",
+          "prop": "katana_crimson",
+          "lookAt": "protagonist"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            -3.2,
+            0.2,
+            -2.4
+          ],
+          "clipId": "combat_parry_clash",
+          "face": "scared",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "madara"
+        }
+      ],
+      "note": "Bầu trời chuyển báo động đỏ trước uy áp Madara",
+      "combatFx": [
+        {
+          "kind": "slash_arc",
+          "atSec": 0.5,
+          "durationSec": 0.75,
+          "position": [
+            -0.8,
+            2.8,
+            -3.8
+          ],
+          "rotation": [
+            0.2,
+            0.3,
+            1.5
+          ],
+          "scale": 1.85,
+          "color": "#38bdf8"
+        },
+        {
+          "kind": "dust_puff",
+          "atSec": 0.65,
+          "durationSec": 1,
+          "position": [
+            0.2,
+            0.2,
+            -4.8
+          ],
+          "scale": 1.6
+        }
+      ]
+    },
+    {
+      "id": "shot_37",
+      "startSec": 69.93,
+      "endSec": 72.04,
+      "location": "town_alert",
+      "cameraType": "secondary_mcu",
+      "focusRole": "madara",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "madara",
+          "spot": [
+            0,
+            0.2,
+            -4.8
+          ],
+          "pose": "talk",
+          "face": "angry",
+          "eyeStyle": "mangekyo_madara"
+        }
+      ],
+      "note": "Cận mặt #7: Madara — Khống chế Cửu Vĩ, Perfect Susanoo & Rinnegan"
+    },
+    {
+      "id": "shot_38",
+      "startSec": 72.04,
+      "endSec": 74.14,
+      "location": "town_alert",
+      "cameraType": "combat_impact_zoom",
+      "focusRole": "madara",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "madara",
+          "spot": [
+            1.5,
+            0.2,
+            -4.8
+          ],
+          "clipId": "combat_ground_slam",
+          "clipSpeed": 1.15,
+          "face": "angry",
+          "eyeStyle": "mangekyo_madara",
+          "prop": "katana_crimson",
+          "lookAt": "protagonist"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.9,
+            0.2,
+            -4.2
+          ],
+          "clipId": "combat_ragdoll_launch",
+          "face": "shocked",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "madara"
+        }
+      ],
+      "note": "Uy lực chém đôi dãy núi của Perfect Susanoo",
+      "speedLines": true,
+      "speedLinesColor": "#fde047",
+      "cameraShake": 1.5,
+      "combatFx": [
+        {
+          "kind": "shockwave_ring",
+          "atSec": 0.65,
+          "durationSec": 1.2,
+          "position": [
+            0.2,
+            2.6,
+            -4.5
+          ],
+          "rotation": [
+            0.25,
+            0.2,
+            0
+          ],
+          "scale": 2.2,
+          "color": "#38bdf8",
+          "mode": "expand"
+        },
+        {
+          "kind": "hit_sparks",
+          "atSec": 0.68,
+          "durationSec": 0.9,
+          "position": [
+            0,
+            2.8,
+            -4.5
+          ],
+          "scale": 2.3,
+          "color": "#facc15"
+        },
+        {
+          "kind": "ground_crater",
+          "atSec": 0.72,
+          "durationSec": 1.8,
+          "position": [
+            0.4,
+            0.2,
+            -4.6
+          ],
+          "scale": 1.5,
+          "color": "#38bdf8"
+        }
+      ],
+      "combatImpacts": [
+        {
+          "style": "gold",
+          "atSec": 0.7,
+          "durationSec": 0.28
+        }
+      ]
+    },
+    {
+      "id": "shot_39",
+      "startSec": 74.14,
+      "endSec": 76.25,
+      "location": "town_alert",
+      "cameraType": "two_shot",
+      "focusRole": "madara",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.2,
+            0.2,
+            -4.4
+          ],
+          "pose": "shocked",
+          "face": "shocked",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "madara"
+        },
+        {
+          "role": "madara",
+          "spot": [
+            2.2,
+            0.2,
+            -5
+          ],
+          "pose": "hero_stand",
+          "face": "angry",
+          "eyeStyle": "rinnegan",
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Huss chết lặng trước sức mạnh ngang thần thánh của Madara",
+      "combatFx": [
+        {
+          "kind": "shockwave_ring",
+          "atSec": 0.2,
+          "durationSec": 1.6,
+          "position": [
+            2.2,
+            3.6,
+            -4.8
+          ],
+          "rotation": [
+            0.05,
+            0.3,
+            0
+          ],
+          "scale": 1.8,
+          "color": "#a855f7",
+          "mode": "expand"
+        },
+        {
+          "kind": "ground_crater",
+          "atSec": 0,
+          "durationSec": 2.2,
+          "position": [
+            0.2,
+            0.2,
+            -4.8
+          ],
+          "scale": 1.35,
+          "color": "#a855f7"
+        }
+      ]
+    },
+    {
+      "id": "shot_40",
+      "startSec": 76.25,
+      "endSec": 78.88,
+      "location": "classroom",
+      "cameraType": "desk_two_shot",
+      "boardTitle": "3-TOMOE: MAX",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.2,
+            0,
+            1.65
+          ],
+          "pose": "sit_desk",
+          "face": "happy",
+          "seated": true,
+          "lookAt": "classmate",
+          "eyeStyle": "sharingan_3"
+        },
+        {
+          "role": "classmate",
+          "spot": [
+            2.2,
+            0,
+            1.65
+          ],
+          "pose": "sit_desk",
+          "face": "shocked",
+          "seated": true,
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Ở đời thực: 3 Tomoe giúp bạn bất bại mọi kỳ thi & trận đấu"
+    },
+    {
+      "id": "shot_41",
+      "startSec": 78.88,
+      "endSec": 81.5,
+      "location": "classroom",
+      "cameraType": "medium_34",
+      "boardTitle": "3-TOMOE: MAX",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.2,
+            0,
+            1.65
+          ],
+          "pose": "wave",
+          "face": "smug",
+          "seated": true,
+          "lookAt": "classmate",
+          "eyeStyle": "sharingan_3"
+        },
+        {
+          "role": "classmate",
+          "spot": [
+            2.2,
+            0,
+            1.65
+          ],
+          "pose": "sit_desk",
+          "face": "shocked",
+          "seated": true,
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Huss tự tin — nhưng vẫn muốn thử giới hạn Mangekyō"
+    },
+    {
+      "id": "shot_42",
+      "startSec": 81.5,
+      "endSec": 82.32,
+      "location": "house_hallway",
+      "cameraType": "dramatic_low",
+      "focusRole": "protagonist",
+      "flicker": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0,
+            0.6
+          ],
+          "pose": "cower",
+          "face": "scared",
+          "eyeStyle": "sharingan_3"
+        }
+      ],
+      "note": "Thử ép Mangekyō không có mắt anh em — bóng tối ập tới!"
+    },
+    {
+      "id": "shot_43",
+      "startSec": 82.32,
+      "endSec": 83.14,
+      "location": "house_hallway",
+      "cameraType": "reveal_close",
+      "focusRole": "protagonist",
+      "flicker": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0,
+            0.6
+          ],
+          "pose": "shocked",
+          "face": "shocked",
+          "eyeStyle": "sharingan_3"
+        }
+      ],
+      "note": "Cận mặt #8: Huss hoảng loạn khi tầm nhìn tối sầm lại"
+    },
+    {
+      "id": "shot_44",
+      "startSec": 83.14,
+      "endSec": 84.74,
+      "location": "map:city-of-japan:sunset",
+      "cameraType": "wide_push",
+      "focusRole": "madara",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "sasuke",
+          "spot": [
+            -1.85,
+            0.05,
+            0.6
+          ],
+          "pose": "power_stance",
+          "face": "angry",
+          "eyeStyle": "mangekyo_sasuke",
+          "facing": 0.14
+        },
+        {
+          "role": "madara",
+          "spot": [
+            1.85,
+            0.05,
+            0.6
+          ],
+          "pose": "hero_stand",
+          "face": "angry",
+          "eyeStyle": "mangekyo_madara",
+          "facing": -0.14
+        },
+        {
+          "role": "shisui",
+          "spot": [
+            -0.05,
+            0.05,
+            -2.5
+          ],
+          "pose": "hero_stand",
+          "face": "focused",
+          "eyeStyle": "mangekyo_shisui",
+          "facing": 0
+        },
+        {
+          "role": "obito",
+          "spot": [
+            2.85,
+            0.05,
+            -2.3
+          ],
+          "pose": "hero_stand",
+          "face": "angry",
+          "eyeStyle": "mangekyo_obito",
+          "facing": -0.18
+        }
+      ],
+      "note": "Cảnh kết huyền thoại: Đủ 4 Uchiha (Sasuke, Shisui, Obito, Madara) dàn hàng ngang"
+    },
+    {
+      "id": "shot_45",
+      "startSec": 84.74,
+      "endSec": 86.34,
+      "location": "map:city-of-japan:sunset",
+      "cameraType": "finale_pullback",
+      "focusRole": "protagonist",
+      "fx": "aura",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.05,
+            3.4
+          ],
+          "pose": "talk",
+          "face": "shocked",
+          "eyeStyle": "sharingan_3",
+          "facing": 0.04
+        },
+        {
+          "role": "sasuke",
+          "spot": [
+            -1.85,
+            0.05,
+            0.6
+          ],
+          "pose": "power_stance",
+          "face": "angry",
+          "eyeStyle": "mangekyo_sasuke",
+          "facing": 0.14
+        },
+        {
+          "role": "madara",
+          "spot": [
+            1.85,
+            0.05,
+            0.6
+          ],
+          "pose": "hero_stand",
+          "face": "angry",
+          "eyeStyle": "mangekyo_madara",
+          "facing": -0.14
+        },
+        {
+          "role": "shisui",
+          "spot": [
+            -0.05,
+            0.05,
+            -2.5
+          ],
+          "pose": "hero_stand",
+          "face": "focused",
+          "eyeStyle": "mangekyo_shisui",
+          "facing": 0
+        },
+        {
+          "role": "obito",
+          "spot": [
+            2.85,
+            0.05,
+            -2.3
+          ],
+          "pose": "hero_stand",
+          "face": "angry",
+          "eyeStyle": "mangekyo_obito",
+          "facing": -0.18
+        }
+      ],
+      "note": "Câu hỏi kết kéo comment: Bạn dám đánh đổi thị lực để lấy mắt của Uchiha nào?"
+    }
+  ]
+}

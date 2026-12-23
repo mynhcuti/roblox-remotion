@@ -1,0 +1,90 @@
+{
+  "slug": "flood-8",
+  "targetSeconds": 60,
+  "voiceProfiles": {
+    "huss": {
+      "voice": "am_fenrir",
+      "pitchFactor": 1.14
+    },
+    "mimi": {
+      "voice": "af_heart",
+      "pitchFactor": 1.06
+    },
+    "ethan": {
+      "voice": "bm_george",
+      "pitchFactor": 1.16
+    },
+    "ryan": {
+      "voice": "am_michael",
+      "pitchFactor": 1.08
+    }
+  },
+  "beats": [
+    {
+      "id": "8-0",
+      "targetSec": 0.6,
+      "speaker": "ryan",
+      "text": "Four! Tell them we've got all four!"
+    },
+    {
+      "id": "8-1",
+      "targetSec": 6,
+      "speaker": "ethan",
+      "text": "Hang on. I have to cross us off the list."
+    },
+    {
+      "id": "8-2",
+      "targetSec": 12,
+      "speaker": "mimi",
+      "text": "You know, I would have shared the ring."
+    },
+    {
+      "id": "8-3",
+      "targetSec": 17,
+      "speaker": "huss",
+      "text": "I thought you'd laugh."
+    },
+    {
+      "id": "8-4",
+      "targetSec": 21,
+      "speaker": "mimi",
+      "text": "I might have. Before today."
+    },
+    {
+      "id": "8-5",
+      "targetSec": 26,
+      "speaker": "narrator",
+      "text": "When the boat came alongside, the driver offered Huss a life jacket."
+    },
+    {
+      "id": "8-6",
+      "targetSec": 33,
+      "speaker": "huss",
+      "text": "Actually, could you check the straps for me?"
+    },
+    {
+      "id": "8-7",
+      "targetSec": 39,
+      "speaker": "narrator",
+      "text": "Two weeks later, on Saturday morning, Mimi met him at the shallow end of the town pool."
+    },
+    {
+      "id": "8-8",
+      "targetSec": 47,
+      "speaker": "mimi",
+      "text": "Ready?"
+    },
+    {
+      "id": "8-9",
+      "targetSec": 51,
+      "speaker": "huss",
+      "text": "No. Stay close."
+    },
+    {
+      "id": "8-10",
+      "targetSec": 56,
+      "speaker": "mimi",
+      "text": "Always."
+    }
+  ]
+}

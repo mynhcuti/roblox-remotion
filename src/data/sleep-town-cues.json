@@ -1,0 +1,747 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 43.449,
+  "durationInFrames": 1304,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, at nine PM sharp, EVERYBODY falls asleep except me.",
+      "startFrame": 5,
+      "endFrame": 96,
+      "startSec": 0.16,
+      "endSec": 3.188
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Workers freeze on the sidewalk. Police officers snore standing up. Total silence.",
+      "startFrame": 98,
+      "endFrame": 206,
+      "startSec": 3.263,
+      "endSec": 6.869
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Nobody ever told me WHY I stayed awake, only one rule: NEVER wake anyone up.",
+      "startFrame": 208,
+      "endFrame": 312,
+      "startSec": 6.944,
+      "endSec": 10.408
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "leo",
+      "text": "Wait, why is City Hall humming? Nobody is supposed to be awake!",
+      "startFrame": 314,
+      "endFrame": 390,
+      "startSec": 10.483,
+      "endSec": 13.007
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Every night at midnight, a glowing purple beam sweeps across the empty streets.",
+      "startFrame": 392,
+      "endFrame": 485,
+      "startSec": 13.082,
+      "endSec": 16.174
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Tonight, I followed the hum straight to a hidden steel hatch behind City Hall!",
+      "startFrame": 487,
+      "endFrame": 572,
+      "startSec": 16.249,
+      "endSec": 19.064
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "I pried it open and climbed down into a giant soundproof bunker!",
+      "startFrame": 574,
+      "endFrame": 655,
+      "startSec": 19.139,
+      "endSec": 21.843
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Sitting right on a royal bed was the MAYOR, wide awake, surrounded by ice cream!",
+      "startFrame": 658,
+      "endFrame": 758,
+      "startSec": 21.918,
+      "endSec": 25.263
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "mayor",
+      "text": "HEY! How are YOU awake?! I put the town to sleep so I get ALL the ice cream!",
+      "startFrame": 760,
+      "endFrame": 845,
+      "startSec": 25.338,
+      "endSec": 28.174
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Wait, THAT is why everyone sleeps?! Just so the Mayor can raid the freezer?!",
+      "startFrame": 847,
+      "endFrame": 932,
+      "startSec": 28.249,
+      "endSec": 31.067
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "leo",
+      "text": "Not on my watch, Mayor! Hey town, WAKE UP!",
+      "startFrame": 934,
+      "endFrame": 987,
+      "startSec": 31.142,
+      "endSec": 32.898
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "I slammed the master alarm, and EVERY alarm clock in town blasted at once!",
+      "startFrame": 989,
+      "endFrame": 1085,
+      "startSec": 32.973,
+      "endSec": 36.181
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "The whole town woke up, stormed the bunker, and busted him red-handed!",
+      "startFrame": 1088,
+      "endFrame": 1175,
+      "startSec": 36.256,
+      "endSec": 39.166
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Now the Mayor is locked up, and nobody goes to sleep until EVERYBODY gets a scoop!",
+      "startFrame": 1177,
+      "endFrame": 1277,
+      "startSec": 39.241,
+      "endSec": 42.574
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 23,
+      "highlight": false
+    },
+    {
+      "text": "at nine",
+      "startFrame": 23,
+      "endFrame": 33,
+      "highlight": false
+    },
+    {
+      "text": "PM",
+      "startFrame": 33,
+      "endFrame": 37,
+      "highlight": true
+    },
+    {
+      "text": "sharp,",
+      "startFrame": 37,
+      "endFrame": 47,
+      "highlight": false
+    },
+    {
+      "text": "EVERYBODY",
+      "startFrame": 47,
+      "endFrame": 62,
+      "highlight": true
+    },
+    {
+      "text": "falls asleep",
+      "startFrame": 62,
+      "endFrame": 80,
+      "highlight": false
+    },
+    {
+      "text": "except me.",
+      "startFrame": 80,
+      "endFrame": 96,
+      "highlight": false
+    },
+    {
+      "text": "Workers freeze",
+      "startFrame": 98,
+      "endFrame": 118,
+      "highlight": false
+    },
+    {
+      "text": "on the sidewalk.",
+      "startFrame": 118,
+      "endFrame": 140,
+      "highlight": false
+    },
+    {
+      "text": "Police officers",
+      "startFrame": 140,
+      "endFrame": 161,
+      "highlight": false
+    },
+    {
+      "text": "snore standing",
+      "startFrame": 161,
+      "endFrame": 181,
+      "highlight": false
+    },
+    {
+      "text": "up. Total",
+      "startFrame": 181,
+      "endFrame": 194,
+      "highlight": false
+    },
+    {
+      "text": "silence.",
+      "startFrame": 194,
+      "endFrame": 206,
+      "highlight": false
+    },
+    {
+      "text": "Nobody ever",
+      "startFrame": 208,
+      "endFrame": 225,
+      "highlight": false
+    },
+    {
+      "text": "told me",
+      "startFrame": 225,
+      "endFrame": 235,
+      "highlight": false
+    },
+    {
+      "text": "WHY",
+      "startFrame": 235,
+      "endFrame": 240,
+      "highlight": true
+    },
+    {
+      "text": "I stayed",
+      "startFrame": 240,
+      "endFrame": 252,
+      "highlight": false
+    },
+    {
+      "text": "awake, only",
+      "startFrame": 252,
+      "endFrame": 269,
+      "highlight": false
+    },
+    {
+      "text": "one rule:",
+      "startFrame": 269,
+      "endFrame": 282,
+      "highlight": false
+    },
+    {
+      "text": "NEVER",
+      "startFrame": 282,
+      "endFrame": 290,
+      "highlight": true
+    },
+    {
+      "text": "wake anyone",
+      "startFrame": 290,
+      "endFrame": 307,
+      "highlight": false
+    },
+    {
+      "text": "up.",
+      "startFrame": 307,
+      "endFrame": 312,
+      "highlight": false
+    },
+    {
+      "text": "Wait, why",
+      "startFrame": 314,
+      "endFrame": 326,
+      "highlight": false
+    },
+    {
+      "text": "is City Hall",
+      "startFrame": 326,
+      "endFrame": 341,
+      "highlight": false
+    },
+    {
+      "text": "humming? Nobody",
+      "startFrame": 341,
+      "endFrame": 361,
+      "highlight": false
+    },
+    {
+      "text": "is supposed to",
+      "startFrame": 361,
+      "endFrame": 379,
+      "highlight": false
+    },
+    {
+      "text": "be awake!",
+      "startFrame": 379,
+      "endFrame": 390,
+      "highlight": false
+    },
+    {
+      "text": "Every night",
+      "startFrame": 392,
+      "endFrame": 406,
+      "highlight": false
+    },
+    {
+      "text": "at midnight, a",
+      "startFrame": 406,
+      "endFrame": 423,
+      "highlight": false
+    },
+    {
+      "text": "glowing purple",
+      "startFrame": 423,
+      "endFrame": 441,
+      "highlight": false
+    },
+    {
+      "text": "beam sweeps",
+      "startFrame": 441,
+      "endFrame": 455,
+      "highlight": false
+    },
+    {
+      "text": "across the",
+      "startFrame": 455,
+      "endFrame": 467,
+      "highlight": false
+    },
+    {
+      "text": "empty streets.",
+      "startFrame": 467,
+      "endFrame": 485,
+      "highlight": false
+    },
+    {
+      "text": "Tonight, I",
+      "startFrame": 487,
+      "endFrame": 499,
+      "highlight": false
+    },
+    {
+      "text": "followed the",
+      "startFrame": 499,
+      "endFrame": 513,
+      "highlight": false
+    },
+    {
+      "text": "hum straight",
+      "startFrame": 513,
+      "endFrame": 528,
+      "highlight": false
+    },
+    {
+      "text": "to a hidden",
+      "startFrame": 528,
+      "endFrame": 539,
+      "highlight": false
+    },
+    {
+      "text": "steel hatch",
+      "startFrame": 539,
+      "endFrame": 552,
+      "highlight": false
+    },
+    {
+      "text": "behind City",
+      "startFrame": 552,
+      "endFrame": 565,
+      "highlight": false
+    },
+    {
+      "text": "Hall!",
+      "startFrame": 565,
+      "endFrame": 572,
+      "highlight": false
+    },
+    {
+      "text": "I pried",
+      "startFrame": 574,
+      "endFrame": 583,
+      "highlight": false
+    },
+    {
+      "text": "it open",
+      "startFrame": 583,
+      "endFrame": 593,
+      "highlight": false
+    },
+    {
+      "text": "and climbed down",
+      "startFrame": 593,
+      "endFrame": 614,
+      "highlight": false
+    },
+    {
+      "text": "into a",
+      "startFrame": 614,
+      "endFrame": 622,
+      "highlight": false
+    },
+    {
+      "text": "giant",
+      "startFrame": 622,
+      "endFrame": 629,
+      "highlight": false
+    },
+    {
+      "text": "soundproof",
+      "startFrame": 629,
+      "endFrame": 645,
+      "highlight": false
+    },
+    {
+      "text": "bunker!",
+      "startFrame": 645,
+      "endFrame": 655,
+      "highlight": false
+    },
+    {
+      "text": "Sitting right",
+      "startFrame": 658,
+      "endFrame": 676,
+      "highlight": false
+    },
+    {
+      "text": "on a royal",
+      "startFrame": 676,
+      "endFrame": 688,
+      "highlight": false
+    },
+    {
+      "text": "bed was",
+      "startFrame": 688,
+      "endFrame": 697,
+      "highlight": false
+    },
+    {
+      "text": "the",
+      "startFrame": 697,
+      "endFrame": 702,
+      "highlight": false
+    },
+    {
+      "text": "MAYOR,",
+      "startFrame": 702,
+      "endFrame": 711,
+      "highlight": true
+    },
+    {
+      "text": "wide awake,",
+      "startFrame": 711,
+      "endFrame": 726,
+      "highlight": false
+    },
+    {
+      "text": "surrounded by",
+      "startFrame": 726,
+      "endFrame": 744,
+      "highlight": false
+    },
+    {
+      "text": "ice cream!",
+      "startFrame": 744,
+      "endFrame": 758,
+      "highlight": false
+    },
+    {
+      "text": "HEY!",
+      "startFrame": 760,
+      "endFrame": 766,
+      "highlight": true
+    },
+    {
+      "text": "How are",
+      "startFrame": 766,
+      "endFrame": 775,
+      "highlight": false
+    },
+    {
+      "text": "YOU",
+      "startFrame": 775,
+      "endFrame": 779,
+      "highlight": true
+    },
+    {
+      "text": "awake?! I",
+      "startFrame": 779,
+      "endFrame": 790,
+      "highlight": false
+    },
+    {
+      "text": "put the",
+      "startFrame": 790,
+      "endFrame": 799,
+      "highlight": false
+    },
+    {
+      "text": "town to",
+      "startFrame": 799,
+      "endFrame": 808,
+      "highlight": false
+    },
+    {
+      "text": "sleep so",
+      "startFrame": 808,
+      "endFrame": 818,
+      "highlight": false
+    },
+    {
+      "text": "I get",
+      "startFrame": 818,
+      "endFrame": 824,
+      "highlight": false
+    },
+    {
+      "text": "ALL",
+      "startFrame": 824,
+      "endFrame": 828,
+      "highlight": true
+    },
+    {
+      "text": "the ice cream!",
+      "startFrame": 828,
+      "endFrame": 845,
+      "highlight": false
+    },
+    {
+      "text": "Wait,",
+      "startFrame": 847,
+      "endFrame": 854,
+      "highlight": false
+    },
+    {
+      "text": "THAT",
+      "startFrame": 854,
+      "endFrame": 860,
+      "highlight": true
+    },
+    {
+      "text": "is why everyone",
+      "startFrame": 860,
+      "endFrame": 877,
+      "highlight": false
+    },
+    {
+      "text": "sleeps?! Just",
+      "startFrame": 877,
+      "endFrame": 893,
+      "highlight": false
+    },
+    {
+      "text": "so the",
+      "startFrame": 893,
+      "endFrame": 900,
+      "highlight": false
+    },
+    {
+      "text": "Mayor can",
+      "startFrame": 900,
+      "endFrame": 911,
+      "highlight": false
+    },
+    {
+      "text": "raid the",
+      "startFrame": 911,
+      "endFrame": 920,
+      "highlight": false
+    },
+    {
+      "text": "freezer?!",
+      "startFrame": 920,
+      "endFrame": 932,
+      "highlight": false
+    },
+    {
+      "text": "Not on my",
+      "startFrame": 934,
+      "endFrame": 945,
+      "highlight": false
+    },
+    {
+      "text": "watch, Mayor!",
+      "startFrame": 945,
+      "endFrame": 964,
+      "highlight": false
+    },
+    {
+      "text": "Hey town,",
+      "startFrame": 964,
+      "endFrame": 976,
+      "highlight": false
+    },
+    {
+      "text": "WAKE",
+      "startFrame": 976,
+      "endFrame": 982,
+      "highlight": true
+    },
+    {
+      "text": "UP!",
+      "startFrame": 982,
+      "endFrame": 987,
+      "highlight": true
+    },
+    {
+      "text": "I slammed",
+      "startFrame": 989,
+      "endFrame": 1002,
+      "highlight": false
+    },
+    {
+      "text": "the master alarm,",
+      "startFrame": 1002,
+      "endFrame": 1025,
+      "highlight": false
+    },
+    {
+      "text": "and",
+      "startFrame": 1025,
+      "endFrame": 1030,
+      "highlight": false
+    },
+    {
+      "text": "EVERY",
+      "startFrame": 1030,
+      "endFrame": 1038,
+      "highlight": true
+    },
+    {
+      "text": "alarm clock",
+      "startFrame": 1038,
+      "endFrame": 1054,
+      "highlight": false
+    },
+    {
+      "text": "in town blasted",
+      "startFrame": 1054,
+      "endFrame": 1074,
+      "highlight": false
+    },
+    {
+      "text": "at once!",
+      "startFrame": 1074,
+      "endFrame": 1085,
+      "highlight": false
+    },
+    {
+      "text": "The whole town",
+      "startFrame": 1088,
+      "endFrame": 1105,
+      "highlight": false
+    },
+    {
+      "text": "woke up,",
+      "startFrame": 1105,
+      "endFrame": 1116,
+      "highlight": false
+    },
+    {
+      "text": "stormed the",
+      "startFrame": 1116,
+      "endFrame": 1131,
+      "highlight": false
+    },
+    {
+      "text": "bunker, and",
+      "startFrame": 1131,
+      "endFrame": 1145,
+      "highlight": false
+    },
+    {
+      "text": "busted him",
+      "startFrame": 1145,
+      "endFrame": 1159,
+      "highlight": false
+    },
+    {
+      "text": "red-handed!",
+      "startFrame": 1159,
+      "endFrame": 1175,
+      "highlight": false
+    },
+    {
+      "text": "Now the",
+      "startFrame": 1177,
+      "endFrame": 1186,
+      "highlight": false
+    },
+    {
+      "text": "Mayor is",
+      "startFrame": 1186,
+      "endFrame": 1197,
+      "highlight": false
+    },
+    {
+      "text": "locked up,",
+      "startFrame": 1197,
+      "endFrame": 1210,
+      "highlight": false
+    },
+    {
+      "text": "and nobody goes",
+      "startFrame": 1210,
+      "endFrame": 1229,
+      "highlight": false
+    },
+    {
+      "text": "to sleep until",
+      "startFrame": 1229,
+      "endFrame": 1247,
+      "highlight": false
+    },
+    {
+      "text": "EVERYBODY",
+      "startFrame": 1247,
+      "endFrame": 1261,
+      "highlight": true
+    },
+    {
+      "text": "gets a",
+      "startFrame": 1261,
+      "endFrame": 1268,
+      "highlight": false
+    },
+    {
+      "text": "scoop!",
+      "startFrame": 1268,
+      "endFrame": 1277,
+      "highlight": false
+    }
+  ]
+}

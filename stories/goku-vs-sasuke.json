@@ -1,0 +1,938 @@
+{
+  "title": "Goku vs Sasuke — 20s Anime Duel",
+  "slug": "goku-vs-sasuke",
+  "series": "Anime Battles",
+  "idea": "A 20-second high-octane anime martial arts & sword clash between Goku and Mangekyo Sharingan Sasuke transitioning from a mossy cobblestone dojo to a sunlit desert canyon.",
+  "genre": "absurd_law",
+  "targetSeconds": 23,
+  "ttsPreset": "viral_shorts",
+  "captionStyle": "viral_red",
+  "voice": "am_adam",
+  "baseSpeed": 1.24,
+  "pitchSpeedFactor": 1.28,
+  "voiceProfiles": {
+    "protagonist": {
+      "voice": "am_adam",
+      "baseSpeed": 1.26,
+      "pitchFactor": 1.28
+    },
+    "rival": {
+      "voice": "am_onyx",
+      "baseSpeed": 1.14,
+      "pitchFactor": 0.96
+    }
+  },
+  "bgmFile": null,
+  "needsReview": false,
+  "reviewReason": null,
+  "roles": [
+    {
+      "id": "protagonist",
+      "label": "Goku"
+    },
+    {
+      "id": "rival",
+      "label": "Sasuke Uchiha"
+    }
+  ],
+  "castAssignments": {
+    "protagonist": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797092904336-3a8179",
+      "robloxId": "74970727815200",
+      "name": "Goku",
+      "glbPath": "assets/imported-avatars/mf-craft-1797092904336-3a8179/model.glb"
+    },
+    "rival": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797482999919-7f9642",
+      "robloxId": "14221681868",
+      "name": "Sasuke Uchiha",
+      "glbPath": "assets/imported-avatars/mf-craft-1797482999919-7f9642/model.glb"
+    }
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "scene": "hook",
+      "speaker": "protagonist",
+      "text": "[calm] So that's the Mangekyo Sharingan? [pause:0.2] Let's see if your eyes can track THIS!",
+      "location": "biome_dojo",
+      "pauseAfterSec": 0.25
+    },
+    {
+      "id": "b2",
+      "scene": "world",
+      "speaker": "rival",
+      "text": "[cold] Too slow, Saiyan. I already read every single move.",
+      "location": "biome_dojo",
+      "sfx": "tick",
+      "sfxDelaySec": 0.1,
+      "pauseAfterSec": 0.25
+    },
+    {
+      "id": "b3",
+      "scene": "escalation",
+      "speaker": "protagonist",
+      "text": "[shouting] HYAAAH! Try blocking a three-hit combo!",
+      "location": "biome_dojo",
+      "sfx": "thud",
+      "sfxDelaySec": 0.4,
+      "pauseAfterSec": 0.35
+    },
+    {
+      "id": "b3_clash",
+      "scene": "escalation",
+      "speaker": "narrator",
+      "text": "",
+      "durationSec": 1.15,
+      "location": "biome_dojo",
+      "sfx": "boom",
+      "sfxDelaySec": 0.25,
+      "pauseAfterSec": 0.05
+    },
+    {
+      "id": "b4",
+      "scene": "escalation",
+      "speaker": "rival",
+      "text": "[emphasized] Crimson blade—AMATERASU KAGUTSUCHI!",
+      "location": "biome_dojo",
+      "sfx": "boom",
+      "sfxDelaySec": 0.75,
+      "pauseAfterSec": 0.35
+    },
+    {
+      "id": "b5",
+      "scene": "climax",
+      "speaker": "protagonist",
+      "text": "[shouting] Not bad! [pause:0.15] Let's take this to the canyon—FULL POWER!",
+      "location": "biome_desert",
+      "sfx": "alarm",
+      "sfxDelaySec": 0.85,
+      "pauseAfterSec": 0.25
+    },
+    {
+      "id": "b6",
+      "scene": "climax",
+      "speaker": "rival",
+      "text": "[shouting] CHIDORI SKY SLASH!",
+      "location": "biome_desert",
+      "sfx": "boom",
+      "sfxDelaySec": 0.35,
+      "pauseAfterSec": 0.35
+    },
+    {
+      "id": "b7",
+      "scene": "climax",
+      "speaker": "protagonist",
+      "text": "[shouting] DRAGON FIST IMPACT!",
+      "location": "biome_desert",
+      "sfx": "vine_boom",
+      "sfxDelaySec": 0.45,
+      "pauseAfterSec": 0.15
+    },
+    {
+      "id": "b7_crater",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "",
+      "durationSec": 1.25,
+      "location": "biome_desert",
+      "sfx": "thud",
+      "sfxDelaySec": 0.2,
+      "pauseAfterSec": 0.15
+    },
+    {
+      "id": "b8",
+      "scene": "finale",
+      "speaker": "rival",
+      "text": "[calm] Heh... [pause:0.25] ready for round two?",
+      "location": "biome_desert",
+      "sfx": "finale_swell",
+      "sfxDelaySec": 0.25,
+      "pauseAfterSec": 0.55
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot_01_dojo_standoff",
+      "startSec": 0,
+      "endSec": 1.85,
+      "location": "biome_dojo",
+      "cameraType": "cinematic_50mm",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2,
+            0.08,
+            -2
+          ],
+          "lookAt": "rival",
+          "clipId": "combat_stance",
+          "face": "focused"
+        },
+        {
+          "role": "rival",
+          "spot": [
+            2,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "clipId": "combat_stance",
+          "face": "deadpan",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson"
+        }
+      ],
+      "note": "Mở màn tại võ đường đá cuội rêu Poly Haven PBR — Goku và Sasuke vào thế thủ"
+    },
+    {
+      "id": "shot_02_goku_flash_dash",
+      "startSec": 1.85,
+      "endSec": 3.45,
+      "location": "biome_dojo",
+      "cameraType": "combat_overhead",
+      "focusRole": "protagonist",
+      "speedLines": true,
+      "speedLinesColor": "#38bdf8",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -3.8,
+            0.08,
+            -2
+          ],
+          "moveTo": [
+            -1.4,
+            0.08,
+            -2
+          ],
+          "lookAt": "rival",
+          "clipId": "combat_flash_step",
+          "face": "angry"
+        },
+        {
+          "role": "rival",
+          "spot": [
+            2.2,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "clipId": "combat_stance",
+          "face": "focused",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "dash_trail",
+          "position": [
+            -3.2,
+            1.5,
+            -2
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "color": "#38bdf8",
+          "scale": 1.35,
+          "atSec": 0.05,
+          "durationSec": 0.75
+        },
+        {
+          "kind": "dust_puff",
+          "position": [
+            -3.6,
+            0.1,
+            -2
+          ],
+          "color": "#e2e8f0",
+          "scale": 1.2,
+          "atSec": 0.08,
+          "durationSec": 0.7
+        }
+      ],
+      "note": "Góc đỉnh tactical: Goku bứt tốc Flash-Step để lại vệt xanh lam!"
+    },
+    {
+      "id": "shot_03_sasuke_mangekyo",
+      "startSec": 3.45,
+      "endSec": 5.15,
+      "location": "biome_dojo",
+      "cameraType": "secondary_mcu",
+      "focusRole": "rival",
+      "timeScale": 0.72,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.2,
+            0.08,
+            -2
+          ],
+          "lookAt": "rival",
+          "clipId": "combat_stance",
+          "face": "focused"
+        },
+        {
+          "role": "rival",
+          "spot": [
+            1.8,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "clipId": "combat_stance",
+          "face": "smug",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "shockwave_ring",
+          "position": [
+            1.8,
+            2.7,
+            -2
+          ],
+          "color": "#ef4444",
+          "scale": 1.15,
+          "mode": "tighten",
+          "atSec": 0.1,
+          "durationSec": 1.1
+        }
+      ],
+      "note": "Slow-mo 0.72x cận mặt Sasuke mở Mangekyo Sharingan đọc vị mọi đòn đánh"
+    },
+    {
+      "id": "shot_04_sasuke_parry_setup",
+      "startSec": 5.15,
+      "endSec": 6.68,
+      "location": "biome_dojo",
+      "cameraType": "combat_clash",
+      "focusRole": "rival",
+      "dutchTiltDeg": -8,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.8,
+            0.08,
+            -2
+          ],
+          "lookAt": "rival",
+          "clipId": "combat_jab_cross_hook",
+          "face": "angry"
+        },
+        {
+          "role": "rival",
+          "spot": [
+            1.8,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "clipId": "combat_parry_clash",
+          "face": "focused",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "hit_sparks",
+          "position": [
+            0,
+            2.3,
+            -2
+          ],
+          "color": "#fde047",
+          "scale": 1.35,
+          "atSec": 0.35,
+          "durationSec": 0.65
+        },
+        {
+          "kind": "slash_arc",
+          "position": [
+            0.1,
+            2.4,
+            -2
+          ],
+          "rotation": [
+            0.2,
+            0,
+            -0.5
+          ],
+          "color": "#ef4444",
+          "scale": 1.25,
+          "atSec": 0.4,
+          "durationSec": 0.55
+        }
+      ],
+      "note": "Sasuke gạt đòn Goku tóe tia lửa!"
+    },
+    {
+      "id": "shot_05_goku_3hit_combo",
+      "startSec": 6.68,
+      "endSec": 8.58,
+      "location": "biome_dojo",
+      "cameraType": "combat_clash",
+      "focusRole": "protagonist",
+      "dutchTiltDeg": 10,
+      "speedLines": true,
+      "speedLinesColor": "#facc15",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.75,
+            0.08,
+            -2
+          ],
+          "lookAt": "rival",
+          "clipId": "combat_jab_cross_hook",
+          "clipSpeed": 1.25,
+          "face": "angry"
+        },
+        {
+          "role": "rival",
+          "spot": [
+            1.75,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "clipId": "combat_parry_clash",
+          "face": "focused",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "hit_sparks",
+          "position": [
+            0,
+            2.4,
+            -2
+          ],
+          "color": "#facc15",
+          "scale": 1.5,
+          "atSec": 0.35,
+          "durationSec": 0.7
+        },
+        {
+          "kind": "shockwave_ring",
+          "position": [
+            0,
+            2.3,
+            -2
+          ],
+          "rotation": [
+            0,
+            1.5707963267948966,
+            0
+          ],
+          "color": "#fde047",
+          "scale": 1.35,
+          "mode": "expand",
+          "atSec": 0.45,
+          "durationSec": 0.7
+        }
+      ],
+      "note": "Goku tung liên hoàn 3 đấm tốc độ cao!"
+    },
+    {
+      "id": "shot_06_bw_clash_impact",
+      "startSec": 8.58,
+      "endSec": 9.93,
+      "location": "biome_dojo",
+      "cameraType": "combat_impact_zoom",
+      "focusRole": "protagonist",
+      "dutchTiltDeg": -12,
+      "cameraShake": 1.5,
+      "combatImpacts": [
+        {
+          "style": "bw",
+          "atSec": 0.38,
+          "durationSec": 0.22
+        }
+      ],
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.75,
+            0.08,
+            -2
+          ],
+          "lookAt": "rival",
+          "clipId": "combat_roundhouse_kick",
+          "face": "angry"
+        },
+        {
+          "role": "rival",
+          "spot": [
+            1.75,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "clipId": "combat_parry_clash",
+          "face": "gasp",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "shockwave_ring",
+          "position": [
+            0,
+            2.4,
+            -2
+          ],
+          "color": "#ffffff",
+          "scale": 1.7,
+          "mode": "expand",
+          "atSec": 0.32,
+          "durationSec": 0.75
+        },
+        {
+          "kind": "hit_sparks",
+          "position": [
+            0,
+            2.4,
+            -2
+          ],
+          "color": "#38bdf8",
+          "scale": 1.65,
+          "atSec": 0.32,
+          "durationSec": 0.7
+        }
+      ],
+      "note": "Nhịp va chạm không lời: Cú đá vòng cầu Goku chạm kiếm Sasuke nổ B&W Impact Frame!"
+    },
+    {
+      "id": "shot_07_amaterasu_flurry",
+      "startSec": 9.93,
+      "endSec": 12.48,
+      "location": "biome_dojo",
+      "cameraType": "combat_orbit_slowmo",
+      "focusRole": "rival",
+      "timeScale": 0.85,
+      "speedLines": true,
+      "speedLinesColor": "#ef4444",
+      "combatImpacts": [
+        {
+          "style": "crimson",
+          "atSec": 1.15,
+          "durationSec": 0.22
+        }
+      ],
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.85,
+            0.08,
+            -2
+          ],
+          "lookAt": "rival",
+          "clipId": "combat_stagger_hit",
+          "face": "wince"
+        },
+        {
+          "role": "rival",
+          "spot": [
+            1.85,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "clipId": "combat_sword_flurry",
+          "face": "angry",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "void_backdrop",
+          "position": [
+            0,
+            0,
+            -2
+          ],
+          "color": "#14040a",
+          "scale": 1,
+          "atSec": 0.05,
+          "durationSec": 2.3
+        },
+        {
+          "kind": "multi_slash",
+          "position": [
+            0,
+            2.3,
+            -2
+          ],
+          "color": "#ef4444",
+          "scale": 1.55,
+          "atSec": 0.45,
+          "durationSec": 1.4
+        },
+        {
+          "kind": "hit_sparks",
+          "position": [
+            -1.2,
+            2.2,
+            -2
+          ],
+          "color": "#dc2626",
+          "scale": 1.5,
+          "atSec": 0.9,
+          "durationSec": 0.8
+        }
+      ],
+      "note": "Sasuke chém liên hoàn Amaterasu Kagutsuchi kèm Crimson Impact Frame!"
+    },
+    {
+      "id": "shot_08_canyon_full_power",
+      "startSec": 12.48,
+      "endSec": 15.27,
+      "location": "biome_desert",
+      "cameraType": "dramatic_low",
+      "focusRole": "protagonist",
+      "fx": "aura",
+      "speedLines": true,
+      "speedLinesColor": "#facc15",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2,
+            0.08,
+            -2
+          ],
+          "lookAt": "rival",
+          "pose": "charge_up",
+          "face": "angry"
+        },
+        {
+          "role": "rival",
+          "spot": [
+            2.2,
+            0.08,
+            -2.4
+          ],
+          "lookAt": "protagonist",
+          "clipId": "combat_stance",
+          "face": "focused",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "shockwave_ring",
+          "position": [
+            -2,
+            1.4,
+            -2
+          ],
+          "color": "#facc15",
+          "scale": 1.6,
+          "mode": "expand",
+          "atSec": 0.65,
+          "durationSec": 1.2
+        },
+        {
+          "kind": "dust_puff",
+          "position": [
+            -2,
+            0.1,
+            -2
+          ],
+          "color": "#f59e0b",
+          "scale": 1.6,
+          "atSec": 0.55,
+          "durationSec": 1.3
+        }
+      ],
+      "note": "Đổi sang hẻm núi sa mạc PBR: Goku tụ lực Full Power bung hào quang vàng rực!"
+    },
+    {
+      "id": "shot_09_chidori_sky_slash",
+      "startSec": 15.27,
+      "endSec": 16.75,
+      "location": "biome_desert",
+      "cameraType": "combat_aerial_dive",
+      "focusRole": "rival",
+      "dutchTiltDeg": -11,
+      "speedLines": true,
+      "speedLinesColor": "#38bdf8",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.8,
+            0.08,
+            -2
+          ],
+          "lookAt": "rival",
+          "clipId": "combat_stance",
+          "face": "focused"
+        },
+        {
+          "role": "rival",
+          "spot": [
+            1.8,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "clipId": "combat_sky_slash",
+          "face": "angry",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "slash_arc",
+          "position": [
+            0.3,
+            3,
+            -2
+          ],
+          "rotation": [
+            0.25,
+            0.2,
+            0.65
+          ],
+          "color": "#38bdf8",
+          "scale": 1.85,
+          "atSec": 0.22,
+          "durationSec": 0.9
+        },
+        {
+          "kind": "multi_slash",
+          "position": [
+            0,
+            2.6,
+            -2
+          ],
+          "color": "#60a5fa",
+          "scale": 1.5,
+          "atSec": 0.32,
+          "durationSec": 0.85
+        }
+      ],
+      "note": "Sasuke lao từ trên không tung Chidori Sky Slash xé gió xanh lam!"
+    },
+    {
+      "id": "shot_10_dragon_fist_gold",
+      "startSec": 16.75,
+      "endSec": 18.02,
+      "location": "biome_desert",
+      "cameraType": "combat_impact_zoom",
+      "focusRole": "protagonist",
+      "dutchTiltDeg": 11,
+      "speedLines": true,
+      "speedLinesColor": "#facc15",
+      "cameraShake": 1.6,
+      "combatImpacts": [
+        {
+          "style": "gold",
+          "atSec": 0.42,
+          "durationSec": 0.24
+        }
+      ],
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.75,
+            0.08,
+            -2
+          ],
+          "lookAt": "rival",
+          "clipId": "combat_uppercut_launch",
+          "face": "angry"
+        },
+        {
+          "role": "rival",
+          "spot": [
+            1.75,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "clipId": "combat_stagger_hit",
+          "face": "gasp",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "shockwave_ring",
+          "position": [
+            0,
+            2.6,
+            -2
+          ],
+          "color": "#facc15",
+          "scale": 1.85,
+          "mode": "expand",
+          "atSec": 0.35,
+          "durationSec": 0.8
+        },
+        {
+          "kind": "hit_sparks",
+          "position": [
+            0.2,
+            2.7,
+            -2
+          ],
+          "color": "#fef08a",
+          "scale": 1.75,
+          "atSec": 0.35,
+          "durationSec": 0.75
+        }
+      ],
+      "note": "Goku tung cú đấm móc Dragon Fist nổ Gold Impact Frame rực cháy!"
+    },
+    {
+      "id": "shot_11_canyon_crater_slam",
+      "startSec": 18.02,
+      "endSec": 19.42,
+      "location": "biome_desert",
+      "cameraType": "combat_clash",
+      "focusRole": "protagonist",
+      "cameraShake": 1.8,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.4,
+            0.08,
+            -2
+          ],
+          "lookAt": "rival",
+          "clipId": "combat_ground_slam",
+          "face": "angry"
+        },
+        {
+          "role": "rival",
+          "spot": [
+            2.2,
+            0.08,
+            -2
+          ],
+          "moveTo": [
+            3.6,
+            0.08,
+            -2.2
+          ],
+          "lookAt": "protagonist",
+          "clipId": "combat_ragdoll_launch",
+          "face": "wince",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "ground_crater",
+          "position": [
+            0,
+            0.05,
+            -2
+          ],
+          "color": "#9a3412",
+          "scale": 1.65,
+          "atSec": 0.15,
+          "durationSec": 1.25
+        },
+        {
+          "kind": "shockwave_ring",
+          "position": [
+            0,
+            0.4,
+            -2
+          ],
+          "rotation": [
+            1.5707963267948966,
+            0,
+            0
+          ],
+          "color": "#f59e0b",
+          "scale": 2.1,
+          "mode": "expand",
+          "atSec": 0.18,
+          "durationSec": 1
+        }
+      ],
+      "note": "Goku đập nổ hố lớn giữa sa mạc hất văng Sasuke!"
+    },
+    {
+      "id": "shot_12_round_two_finale",
+      "startSec": 19.42,
+      "endSec": 22.6,
+      "location": "biome_desert",
+      "cameraType": "cinematic_50mm",
+      "focusRole": "rival",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2,
+            0.08,
+            -2
+          ],
+          "lookAt": "rival",
+          "clipId": "combat_stance",
+          "face": "smug"
+        },
+        {
+          "role": "rival",
+          "spot": [
+            2,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "clipId": "combat_stance",
+          "face": "smug",
+          "eyeStyle": "mangekyo_sasuke",
+          "prop": "katana_crimson"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "ground_crater",
+          "position": [
+            0,
+            0.05,
+            -2
+          ],
+          "color": "#9a3412",
+          "scale": 1.4,
+          "atSec": 0,
+          "durationSec": 3.5
+        }
+      ],
+      "note": "Cái kết ngầu lòi ống kính 50mm: Cả hai mỉm cười sẵn sàng cho Hiệp 2!"
+    }
+  ]
+}

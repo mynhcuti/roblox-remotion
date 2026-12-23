@@ -1,0 +1,16 @@
+{
+  "builtinCharacters": [
+    {
+      "id": "huss",
+      "name": "Huss",
+      "component": "src/components/HussCharacter.tsx",
+      "note": "The only built-in character in Roblox Factory. All other characters come from Model Factory imported Roblox avatars."
+    }
+  ],
+  "importedAvatarsDir": "public/assets/imported-avatars",
+  "skyboxes": [
+    "assets/skyboxes/skybox-day.png",
+    "assets/skyboxes/skybox-night.png",
+    "assets/skyboxes/skybox-sunset.png"
+  ]
+}

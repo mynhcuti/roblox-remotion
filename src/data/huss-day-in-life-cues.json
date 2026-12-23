@@ -1,0 +1,474 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 37.269,
+  "durationInFrames": 1119,
+  "preset": "natural",
+  "voice": "am_adam",
+  "baseSpeed": 1.15,
+  "pitchSpeedFactor": 1.1,
+  "timingMode": "estimated_char_weighted",
+  "timingNote": "Caption cue timings are estimated proportionally by character weight within each beat, not speech-forced word alignment.",
+  "beatTimings": [
+    {
+      "id": "morning_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Seven A.M. How does the happiest pink hoodie in Roblox start his day?",
+      "startFrame": 5,
+      "endFrame": 106,
+      "startSec": 0.16,
+      "endSec": 3.537
+    },
+    {
+      "id": "morning_huss",
+      "scene": "hook",
+      "speaker": "huss",
+      "text": "Huss! Huss! Huss!",
+      "startFrame": 113,
+      "endFrame": 182,
+      "startSec": 3.757,
+      "endSec": 6.057
+    },
+    {
+      "id": "morning_2",
+      "scene": "world",
+      "speaker": "mimi",
+      "text": "Whoa\u2014how do you already have full energy before coffee?!",
+      "startFrame": 192,
+      "endFrame": 270,
+      "startSec": 6.407,
+      "endSec": 8.989
+    },
+    {
+      "id": "noon_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "By noon, Huss strolled into Town Square and spotted a shiny golden coin.",
+      "startFrame": 277,
+      "endFrame": 377,
+      "startSec": 9.239,
+      "endSec": 12.551
+    },
+    {
+      "id": "noon_2",
+      "scene": "stakes",
+      "speaker": "ulquiorra",
+      "text": "Step aside, pinkie. That side of the street belongs to me.",
+      "startFrame": 384,
+      "endFrame": 491,
+      "startSec": 12.801,
+      "endSec": 16.369
+    },
+    {
+      "id": "noon_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "One cold shove sent Huss flying flat on his back in total shock!",
+      "startFrame": 502,
+      "endFrame": 591,
+      "startSec": 16.719,
+      "endSec": 19.716
+    },
+    {
+      "id": "sunset_1",
+      "scene": "climax",
+      "speaker": "goku",
+      "text": "Need backup, buddy? Show him what we practiced!",
+      "startFrame": 602,
+      "endFrame": 676,
+      "startSec": 20.066,
+      "endSec": 22.53
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Huss backflipped straight into sunset\u2014and unlocked full Pink Ros\u00e9 aura!",
+      "startFrame": 688,
+      "endFrame": 790,
+      "startSec": 22.95,
+      "endSec": 26.342
+    },
+    {
+      "id": "twist_huss",
+      "scene": "twist",
+      "speaker": "huss",
+      "text": "Huss! Huss! Huss!",
+      "startFrame": 799,
+      "endFrame": 868,
+      "startSec": 26.642,
+      "endSec": 28.943
+    },
+    {
+      "id": "finale_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "One gentle wave launched Ulquiorra across the block\u2014while Mimi cheered!",
+      "startFrame": 877,
+      "endFrame": 977,
+      "startSec": 29.223,
+      "endSec": 32.571
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Same pink hoodie, same smile. What should Huss do tomorrow? Comment below!",
+      "startFrame": 986,
+      "endFrame": 1088,
+      "startSec": 32.851,
+      "endSec": 36.269
+    }
+  ],
+  "captions": [
+    {
+      "text": "Seven",
+      "startFrame": 5,
+      "endFrame": 14,
+      "highlight": false
+    },
+    {
+      "text": "A.M.",
+      "startFrame": 14,
+      "endFrame": 21,
+      "highlight": true
+    },
+    {
+      "text": "How does",
+      "startFrame": 21,
+      "endFrame": 33,
+      "highlight": false
+    },
+    {
+      "text": "the happiest pink",
+      "startFrame": 33,
+      "endFrame": 60,
+      "highlight": false
+    },
+    {
+      "text": "hoodie in",
+      "startFrame": 60,
+      "endFrame": 74,
+      "highlight": false
+    },
+    {
+      "text": "Roblox start",
+      "startFrame": 74,
+      "endFrame": 94,
+      "highlight": false
+    },
+    {
+      "text": "his day?",
+      "startFrame": 94,
+      "endFrame": 106,
+      "highlight": false
+    },
+    {
+      "text": "Huss! Huss!",
+      "startFrame": 113,
+      "endFrame": 159,
+      "highlight": false
+    },
+    {
+      "text": "Huss!",
+      "startFrame": 159,
+      "endFrame": 182,
+      "highlight": false
+    },
+    {
+      "text": "Whoa how",
+      "startFrame": 192,
+      "endFrame": 204,
+      "highlight": false
+    },
+    {
+      "text": "do you",
+      "startFrame": 204,
+      "endFrame": 212,
+      "highlight": false
+    },
+    {
+      "text": "already have",
+      "startFrame": 212,
+      "endFrame": 230,
+      "highlight": false
+    },
+    {
+      "text": "full energy",
+      "startFrame": 230,
+      "endFrame": 247,
+      "highlight": false
+    },
+    {
+      "text": "before coffee?!",
+      "startFrame": 247,
+      "endFrame": 270,
+      "highlight": false
+    },
+    {
+      "text": "By noon,",
+      "startFrame": 277,
+      "endFrame": 289,
+      "highlight": false
+    },
+    {
+      "text": "Huss strolled",
+      "startFrame": 289,
+      "endFrame": 309,
+      "highlight": false
+    },
+    {
+      "text": "into Town",
+      "startFrame": 309,
+      "endFrame": 322,
+      "highlight": false
+    },
+    {
+      "text": "Square and",
+      "startFrame": 322,
+      "endFrame": 337,
+      "highlight": false
+    },
+    {
+      "text": "spotted a",
+      "startFrame": 337,
+      "endFrame": 350,
+      "highlight": false
+    },
+    {
+      "text": "shiny golden",
+      "startFrame": 350,
+      "endFrame": 368,
+      "highlight": false
+    },
+    {
+      "text": "coin.",
+      "startFrame": 368,
+      "endFrame": 377,
+      "highlight": false
+    },
+    {
+      "text": "Step aside,",
+      "startFrame": 384,
+      "endFrame": 406,
+      "highlight": false
+    },
+    {
+      "text": "pinkie. That",
+      "startFrame": 406,
+      "endFrame": 431,
+      "highlight": false
+    },
+    {
+      "text": "side of",
+      "startFrame": 431,
+      "endFrame": 444,
+      "highlight": false
+    },
+    {
+      "text": "the street",
+      "startFrame": 444,
+      "endFrame": 464,
+      "highlight": false
+    },
+    {
+      "text": "belongs to",
+      "startFrame": 464,
+      "endFrame": 484,
+      "highlight": false
+    },
+    {
+      "text": "me.",
+      "startFrame": 484,
+      "endFrame": 491,
+      "highlight": false
+    },
+    {
+      "text": "One cold",
+      "startFrame": 502,
+      "endFrame": 514,
+      "highlight": false
+    },
+    {
+      "text": "shove sent",
+      "startFrame": 514,
+      "endFrame": 529,
+      "highlight": false
+    },
+    {
+      "text": "Huss flying",
+      "startFrame": 529,
+      "endFrame": 547,
+      "highlight": false
+    },
+    {
+      "text": "flat on",
+      "startFrame": 547,
+      "endFrame": 557,
+      "highlight": false
+    },
+    {
+      "text": "his back in",
+      "startFrame": 557,
+      "endFrame": 572,
+      "highlight": false
+    },
+    {
+      "text": "total shock!",
+      "startFrame": 572,
+      "endFrame": 591,
+      "highlight": false
+    },
+    {
+      "text": "Need backup,",
+      "startFrame": 602,
+      "endFrame": 622,
+      "highlight": false
+    },
+    {
+      "text": "buddy? Show",
+      "startFrame": 622,
+      "endFrame": 641,
+      "highlight": false
+    },
+    {
+      "text": "him what",
+      "startFrame": 641,
+      "endFrame": 654,
+      "highlight": false
+    },
+    {
+      "text": "we practiced!",
+      "startFrame": 654,
+      "endFrame": 676,
+      "highlight": false
+    },
+    {
+      "text": "Huss",
+      "startFrame": 688,
+      "endFrame": 695,
+      "highlight": false
+    },
+    {
+      "text": "backflipped",
+      "startFrame": 695,
+      "endFrame": 714,
+      "highlight": false
+    },
+    {
+      "text": "straight into",
+      "startFrame": 714,
+      "endFrame": 734,
+      "highlight": false
+    },
+    {
+      "text": "sunset and",
+      "startFrame": 734,
+      "endFrame": 749,
+      "highlight": false
+    },
+    {
+      "text": "unlocked full",
+      "startFrame": 749,
+      "endFrame": 769,
+      "highlight": false
+    },
+    {
+      "text": "Pink Ros\u00e9",
+      "startFrame": 769,
+      "endFrame": 782,
+      "highlight": false
+    },
+    {
+      "text": "aura!",
+      "startFrame": 782,
+      "endFrame": 790,
+      "highlight": false
+    },
+    {
+      "text": "Huss! Huss!",
+      "startFrame": 799,
+      "endFrame": 845,
+      "highlight": false
+    },
+    {
+      "text": "Huss!",
+      "startFrame": 845,
+      "endFrame": 868,
+      "highlight": false
+    },
+    {
+      "text": "One gentle",
+      "startFrame": 877,
+      "endFrame": 892,
+      "highlight": false
+    },
+    {
+      "text": "wave launched",
+      "startFrame": 892,
+      "endFrame": 911,
+      "highlight": false
+    },
+    {
+      "text": "Ulquiorra",
+      "startFrame": 911,
+      "endFrame": 926,
+      "highlight": false
+    },
+    {
+      "text": "across the",
+      "startFrame": 926,
+      "endFrame": 941,
+      "highlight": false
+    },
+    {
+      "text": "block while",
+      "startFrame": 941,
+      "endFrame": 957,
+      "highlight": false
+    },
+    {
+      "text": "Mimi cheered!",
+      "startFrame": 957,
+      "endFrame": 977,
+      "highlight": false
+    },
+    {
+      "text": "Same pink",
+      "startFrame": 986,
+      "endFrame": 999,
+      "highlight": false
+    },
+    {
+      "text": "hoodie, same",
+      "startFrame": 999,
+      "endFrame": 1016,
+      "highlight": false
+    },
+    {
+      "text": "smile. What",
+      "startFrame": 1016,
+      "endFrame": 1033,
+      "highlight": false
+    },
+    {
+      "text": "should Huss",
+      "startFrame": 1033,
+      "endFrame": 1049,
+      "highlight": false
+    },
+    {
+      "text": "do tomorrow?",
+      "startFrame": 1049,
+      "endFrame": 1067,
+      "highlight": false
+    },
+    {
+      "text": "Comment below!",
+      "startFrame": 1067,
+      "endFrame": 1088,
+      "highlight": false
+    }
+  ]
+}

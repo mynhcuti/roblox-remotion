@@ -1,0 +1,225 @@
+{
+  "title": "The Day Mud Worth More Than Gold",
+  "slug": "ro-style-showcase",
+  "series": "In This Town",
+  "genre": "absurd_law",
+  "ttsPreset": "natural",
+  "captionStyle": "energetic",
+  "voice": "am_adam",
+  "baseSpeed": 1.04,
+  "pitchSpeedFactor": 1.1,
+  "targetSeconds": 16,
+  "bgmFile": "song/TEMPOREX - Numbers-(147k).mp3",
+  "roles": [
+    {"id": "protagonist", "label": "Huss"},
+    {"id": "secondary", "label": "Max"},
+    {"id": "mentor", "label": "Sage"}
+  ],
+  "castAssignments": {
+    "protagonist": {"kind": "huss"},
+    "secondary": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797265794041-80f000",
+      "robloxId": "376526888",
+      "name": "NPC 20 - Max",
+      "modelVersion": "Craft-R15-e2f1f0d7",
+      "glbPath": "assets/imported-avatars/mf-craft-1797265794041-80f000/model.glb"
+    },
+    "mentor": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797265792504-0f23f5",
+      "robloxId": "14815761",
+      "name": "NPC 19 - Sage",
+      "modelVersion": "Craft-R15-883fbc09",
+      "glbPath": "assets/imported-avatars/mf-craft-1797265792504-0f23f5/model.glb"
+    }
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "scene": "hook",
+      "speaker": "protagonist",
+      "targetSec": 0.2,
+      "text": "Our teacher slammed a jar of MUD onto the desk and called it priceless!"
+    },
+    {
+      "id": "b2",
+      "scene": "world",
+      "speaker": "secondary",
+      "targetSec": 3.5,
+      "text": "Wait, you actually traded your gold watch for dirt over breakfast?"
+    },
+    {
+      "id": "b3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "targetSec": 6.5,
+      "text": "By sunset, everyone in the village lane was racing toward the misty forest."
+    },
+    {
+      "id": "b4",
+      "scene": "climax",
+      "speaker": "narrator",
+      "targetSec": 9.8,
+      "sfx": "boom",
+      "text": "Because beneath the moss sat a glowing crystal nobody noticed."
+    },
+    {
+      "id": "b5",
+      "scene": "finale",
+      "speaker": "protagonist",
+      "targetSec": 12.6,
+      "text": "Now everyone is begging for ONE scoop of my mud!"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1",
+      "startSec": 0,
+      "endSec": 3.3,
+      "location": "classroom",
+      "cameraType": "desk_two_shot",
+      "boardTitle": "MUD > GOLD",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [-2.25, 0, 1.65],
+          "lookAt": "mentor",
+          "pose": "sit_desk",
+          "face": "shocked",
+          "seated": true
+        },
+        {
+          "role": "secondary",
+          "spot": [2.25, 0, 1.65],
+          "lookAt": "protagonist",
+          "pose": "sit_desk",
+          "face": "smug",
+          "seated": true
+        },
+        {
+          "role": "mentor",
+          "spot": [-0.4, 0, -4.4],
+          "lookAt": "protagonist",
+          "pose": "point",
+          "face": "focused"
+        }
+      ],
+      "props": [
+        {"kind": "pedestal_jar", "position": [0, 0, -1.5], "color": "#5c3b1e"}
+      ]
+    },
+    {
+      "id": "s2",
+      "startSec": 3.3,
+      "endSec": 6.4,
+      "location": "cozy_kitchen",
+      "cameraType": "desk_two_shot",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [-2.15, 0, 0.2],
+          "lookAt": "secondary",
+          "pose": "sit_desk",
+          "face": "happy",
+          "prop": "cup",
+          "seated": true
+        },
+        {
+          "role": "secondary",
+          "spot": [2.15, 0, 0.2],
+          "lookAt": "protagonist",
+          "pose": "sit_desk",
+          "face": "shocked",
+          "seated": true
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "startSec": 6.4,
+      "endSec": 9.6,
+      "location": "village_lane",
+      "cameraType": "bird_eye_lane",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [-1.5, 0.08, 4.8],
+          "moveTo": [-1.5, 0.08, -0.8],
+          "pose": "walk",
+          "face": "focused",
+          "prop": "flashlight"
+        },
+        {
+          "role": "secondary",
+          "spot": [1.6, 0.08, 3.6],
+          "moveTo": [1.6, 0.08, -2.0],
+          "pose": "walk",
+          "face": "scared"
+        },
+        {
+          "role": "mentor",
+          "spot": [-0.2, 0.08, -1.0],
+          "moveTo": [-0.2, 0.08, -5.8],
+          "pose": "walk",
+          "face": "focused"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "startSec": 9.6,
+      "endSec": 12.3,
+      "location": "mist_forest",
+      "cameraType": "prop_hero",
+      "focusPropIndex": 0,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [-2.8, 0.08, -1.8],
+          "lookAt": [0, 1.8, -5.2],
+          "pose": "kneel_inspect",
+          "face": "shocked"
+        }
+      ],
+      "props": [
+        {"kind": "glowing_gem", "position": [0, 1.25, -5.2], "color": "#38bdf8"}
+      ]
+    },
+    {
+      "id": "s5",
+      "startSec": 12.3,
+      "endSec": 16.0,
+      "location": "mist_forest",
+      "cameraType": "crane_reveal",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [0, 0.08, 0.6],
+          "lookAt": [0, 3.0, 8.0],
+          "pose": "hold_two_hands",
+          "face": "smug",
+          "prop": "gem"
+        },
+        {
+          "role": "secondary",
+          "spot": [-3.0, 0.08, 1.4],
+          "lookAt": "protagonist",
+          "pose": "shocked",
+          "face": "shocked"
+        },
+        {
+          "role": "mentor",
+          "spot": [3.0, 0.08, 1.2],
+          "lookAt": "protagonist",
+          "pose": "cower",
+          "face": "scared"
+        }
+      ],
+      "props": [
+        {"kind": "gold_pile", "position": [-3.4, 0.08, -2.2]},
+        {"kind": "pedestal_jar", "position": [3.4, 0.08, -2.2], "color": "#5c3b1e"}
+      ]
+    }
+  ]
+}

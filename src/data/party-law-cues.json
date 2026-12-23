@@ -1,0 +1,681 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 40.189,
+  "durationInFrames": 1206,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, the Mayor passed a crazy law forcing everyone to party nonstop.",
+      "startFrame": 5,
+      "endFrame": 102,
+      "startSec": 0.16,
+      "endSec": 3.389
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "mayor",
+      "text": "Dance all day and all night, or go straight to JAIL!",
+      "startFrame": 104,
+      "endFrame": 164,
+      "startSec": 3.464,
+      "endSec": 5.455
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "So every street turned into a wild disco with dancing doctors, chefs, and cops.",
+      "startFrame": 166,
+      "endFrame": 267,
+      "startSec": 5.53,
+      "endSec": 8.899
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Everyone loved it... except me. I was exhausted and just wanted ONE quiet nap.",
+      "startFrame": 269,
+      "endFrame": 376,
+      "startSec": 8.974,
+      "endSec": 12.525
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "First I tried sneaking past the crowd, waving my arms to fake dancing.",
+      "startFrame": 378,
+      "endFrame": 472,
+      "startSec": 12.6,
+      "endSec": 15.735
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "me",
+      "text": "Forget this! I am pulling the plug on the town party generator!",
+      "startFrame": 474,
+      "endFrame": 546,
+      "startSec": 15.81,
+      "endSec": 18.202
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "I yanked the giant power lever, and the whole town went dead silent!",
+      "startFrame": 548,
+      "endFrame": 632,
+      "startSec": 18.277,
+      "endSec": 21.061
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "police",
+      "text": "HEY! Who killed the music?! Put your hands up RIGHT NOW!",
+      "startFrame": 634,
+      "endFrame": 696,
+      "startSec": 21.136,
+      "endSec": 23.213
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "me",
+      "text": "Wait, Officer! Look what just popped open under City Hall!",
+      "startFrame": 699,
+      "endFrame": 765,
+      "startSec": 23.288,
+      "endSec": 25.505
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "We kicked open the secret bunker door and froze in total shock.",
+      "startFrame": 767,
+      "endFrame": 843,
+      "startSec": 25.58,
+      "endSec": 28.095
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The Mayor was fast asleep inside a giant soundproof luxury nap palace!",
+      "startFrame": 845,
+      "endFrame": 934,
+      "startSec": 28.17,
+      "endSec": 31.134
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "WAIT! Turn the disco back ON! You woke me up from my nap!",
+      "startFrame": 936,
+      "endFrame": 1001,
+      "startSec": 31.209,
+      "endSec": 33.359
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "police",
+      "text": "Unbelievable, Mayor! You are under arrest for illegal napping!",
+      "startFrame": 1003,
+      "endFrame": 1074,
+      "startSec": 33.434,
+      "endSec": 35.816
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "That night, the Mayor went to jail, and the whole town finally enjoyed a peaceful sleep!",
+      "startFrame": 1077,
+      "endFrame": 1179,
+      "startSec": 35.891,
+      "endSec": 39.314
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 21,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor passed",
+      "startFrame": 21,
+      "endFrame": 43,
+      "highlight": false
+    },
+    {
+      "text": "a crazy law",
+      "startFrame": 43,
+      "endFrame": 56,
+      "highlight": false
+    },
+    {
+      "text": "forcing",
+      "startFrame": 56,
+      "endFrame": 67,
+      "highlight": false
+    },
+    {
+      "text": "everyone to",
+      "startFrame": 67,
+      "endFrame": 82,
+      "highlight": false
+    },
+    {
+      "text": "party nonstop.",
+      "startFrame": 82,
+      "endFrame": 102,
+      "highlight": false
+    },
+    {
+      "text": "Dance all",
+      "startFrame": 104,
+      "endFrame": 115,
+      "highlight": false
+    },
+    {
+      "text": "day and",
+      "startFrame": 115,
+      "endFrame": 124,
+      "highlight": false
+    },
+    {
+      "text": "all night,",
+      "startFrame": 124,
+      "endFrame": 137,
+      "highlight": false
+    },
+    {
+      "text": "or go straight",
+      "startFrame": 137,
+      "endFrame": 154,
+      "highlight": false
+    },
+    {
+      "text": "to",
+      "startFrame": 154,
+      "endFrame": 157,
+      "highlight": false
+    },
+    {
+      "text": "JAIL!",
+      "startFrame": 157,
+      "endFrame": 164,
+      "highlight": true
+    },
+    {
+      "text": "So every",
+      "startFrame": 166,
+      "endFrame": 177,
+      "highlight": false
+    },
+    {
+      "text": "street turned",
+      "startFrame": 177,
+      "endFrame": 195,
+      "highlight": false
+    },
+    {
+      "text": "into a",
+      "startFrame": 195,
+      "endFrame": 203,
+      "highlight": false
+    },
+    {
+      "text": "wild disco",
+      "startFrame": 203,
+      "endFrame": 216,
+      "highlight": false
+    },
+    {
+      "text": "with dancing",
+      "startFrame": 216,
+      "endFrame": 233,
+      "highlight": false
+    },
+    {
+      "text": "doctors, chefs,",
+      "startFrame": 233,
+      "endFrame": 255,
+      "highlight": false
+    },
+    {
+      "text": "and cops.",
+      "startFrame": 255,
+      "endFrame": 267,
+      "highlight": false
+    },
+    {
+      "text": "Everyone loved",
+      "startFrame": 269,
+      "endFrame": 291,
+      "highlight": false
+    },
+    {
+      "text": "it... except",
+      "startFrame": 291,
+      "endFrame": 309,
+      "highlight": false
+    },
+    {
+      "text": "me. I",
+      "startFrame": 309,
+      "endFrame": 315,
+      "highlight": false
+    },
+    {
+      "text": "was exhausted and",
+      "startFrame": 315,
+      "endFrame": 340,
+      "highlight": false
+    },
+    {
+      "text": "just wanted",
+      "startFrame": 340,
+      "endFrame": 356,
+      "highlight": false
+    },
+    {
+      "text": "ONE",
+      "startFrame": 356,
+      "endFrame": 361,
+      "highlight": true
+    },
+    {
+      "text": "quiet nap.",
+      "startFrame": 361,
+      "endFrame": 376,
+      "highlight": false
+    },
+    {
+      "text": "First I",
+      "startFrame": 378,
+      "endFrame": 388,
+      "highlight": false
+    },
+    {
+      "text": "tried sneaking",
+      "startFrame": 388,
+      "endFrame": 409,
+      "highlight": false
+    },
+    {
+      "text": "past the",
+      "startFrame": 409,
+      "endFrame": 420,
+      "highlight": false
+    },
+    {
+      "text": "crowd, waving",
+      "startFrame": 420,
+      "endFrame": 440,
+      "highlight": false
+    },
+    {
+      "text": "my arms to",
+      "startFrame": 440,
+      "endFrame": 453,
+      "highlight": false
+    },
+    {
+      "text": "fake dancing.",
+      "startFrame": 453,
+      "endFrame": 472,
+      "highlight": false
+    },
+    {
+      "text": "Forget this!",
+      "startFrame": 474,
+      "endFrame": 489,
+      "highlight": false
+    },
+    {
+      "text": "I am",
+      "startFrame": 489,
+      "endFrame": 494,
+      "highlight": false
+    },
+    {
+      "text": "pulling the",
+      "startFrame": 494,
+      "endFrame": 507,
+      "highlight": false
+    },
+    {
+      "text": "plug on",
+      "startFrame": 507,
+      "endFrame": 516,
+      "highlight": false
+    },
+    {
+      "text": "the town party",
+      "startFrame": 516,
+      "endFrame": 532,
+      "highlight": false
+    },
+    {
+      "text": "generator!",
+      "startFrame": 532,
+      "endFrame": 546,
+      "highlight": false
+    },
+    {
+      "text": "I yanked",
+      "startFrame": 548,
+      "endFrame": 559,
+      "highlight": false
+    },
+    {
+      "text": "the giant power",
+      "startFrame": 559,
+      "endFrame": 578,
+      "highlight": false
+    },
+    {
+      "text": "lever, and",
+      "startFrame": 578,
+      "endFrame": 592,
+      "highlight": false
+    },
+    {
+      "text": "the whole town",
+      "startFrame": 592,
+      "endFrame": 609,
+      "highlight": false
+    },
+    {
+      "text": "went dead",
+      "startFrame": 609,
+      "endFrame": 621,
+      "highlight": false
+    },
+    {
+      "text": "silent!",
+      "startFrame": 621,
+      "endFrame": 632,
+      "highlight": false
+    },
+    {
+      "text": "HEY!",
+      "startFrame": 634,
+      "endFrame": 639,
+      "highlight": true
+    },
+    {
+      "text": "Who killed",
+      "startFrame": 639,
+      "endFrame": 652,
+      "highlight": false
+    },
+    {
+      "text": "the music?! Put",
+      "startFrame": 652,
+      "endFrame": 669,
+      "highlight": false
+    },
+    {
+      "text": "your hands",
+      "startFrame": 669,
+      "endFrame": 681,
+      "highlight": false
+    },
+    {
+      "text": "up",
+      "startFrame": 681,
+      "endFrame": 684,
+      "highlight": false
+    },
+    {
+      "text": "RIGHT",
+      "startFrame": 684,
+      "endFrame": 691,
+      "highlight": true
+    },
+    {
+      "text": "NOW!",
+      "startFrame": 691,
+      "endFrame": 696,
+      "highlight": true
+    },
+    {
+      "text": "Wait, Officer!",
+      "startFrame": 699,
+      "endFrame": 716,
+      "highlight": false
+    },
+    {
+      "text": "Look what",
+      "startFrame": 716,
+      "endFrame": 727,
+      "highlight": false
+    },
+    {
+      "text": "just popped",
+      "startFrame": 727,
+      "endFrame": 741,
+      "highlight": false
+    },
+    {
+      "text": "open under",
+      "startFrame": 741,
+      "endFrame": 753,
+      "highlight": false
+    },
+    {
+      "text": "City Hall!",
+      "startFrame": 753,
+      "endFrame": 765,
+      "highlight": false
+    },
+    {
+      "text": "We kicked",
+      "startFrame": 767,
+      "endFrame": 779,
+      "highlight": false
+    },
+    {
+      "text": "open the",
+      "startFrame": 779,
+      "endFrame": 789,
+      "highlight": false
+    },
+    {
+      "text": "secret bunker",
+      "startFrame": 789,
+      "endFrame": 807,
+      "highlight": false
+    },
+    {
+      "text": "door and",
+      "startFrame": 807,
+      "endFrame": 817,
+      "highlight": false
+    },
+    {
+      "text": "froze in",
+      "startFrame": 817,
+      "endFrame": 827,
+      "highlight": false
+    },
+    {
+      "text": "total shock.",
+      "startFrame": 827,
+      "endFrame": 843,
+      "highlight": false
+    },
+    {
+      "text": "The Mayor was",
+      "startFrame": 845,
+      "endFrame": 862,
+      "highlight": false
+    },
+    {
+      "text": "fast asleep",
+      "startFrame": 862,
+      "endFrame": 877,
+      "highlight": false
+    },
+    {
+      "text": "inside a",
+      "startFrame": 877,
+      "endFrame": 887,
+      "highlight": false
+    },
+    {
+      "text": "giant",
+      "startFrame": 887,
+      "endFrame": 895,
+      "highlight": false
+    },
+    {
+      "text": "soundproof",
+      "startFrame": 895,
+      "endFrame": 910,
+      "highlight": false
+    },
+    {
+      "text": "luxury nap",
+      "startFrame": 910,
+      "endFrame": 923,
+      "highlight": false
+    },
+    {
+      "text": "palace!",
+      "startFrame": 923,
+      "endFrame": 934,
+      "highlight": false
+    },
+    {
+      "text": "WAIT!",
+      "startFrame": 936,
+      "endFrame": 943,
+      "highlight": true
+    },
+    {
+      "text": "Turn the",
+      "startFrame": 943,
+      "endFrame": 953,
+      "highlight": false
+    },
+    {
+      "text": "disco back",
+      "startFrame": 953,
+      "endFrame": 966,
+      "highlight": false
+    },
+    {
+      "text": "ON!",
+      "startFrame": 966,
+      "endFrame": 971,
+      "highlight": true
+    },
+    {
+      "text": "You woke",
+      "startFrame": 971,
+      "endFrame": 981,
+      "highlight": false
+    },
+    {
+      "text": "me up",
+      "startFrame": 981,
+      "endFrame": 986,
+      "highlight": false
+    },
+    {
+      "text": "from my",
+      "startFrame": 986,
+      "endFrame": 995,
+      "highlight": false
+    },
+    {
+      "text": "nap!",
+      "startFrame": 995,
+      "endFrame": 1001,
+      "highlight": false
+    },
+    {
+      "text": "Unbelievable,",
+      "startFrame": 1003,
+      "endFrame": 1020,
+      "highlight": false
+    },
+    {
+      "text": "Mayor! You",
+      "startFrame": 1020,
+      "endFrame": 1032,
+      "highlight": false
+    },
+    {
+      "text": "are under arrest",
+      "startFrame": 1032,
+      "endFrame": 1051,
+      "highlight": false
+    },
+    {
+      "text": "for illegal",
+      "startFrame": 1051,
+      "endFrame": 1064,
+      "highlight": false
+    },
+    {
+      "text": "napping!",
+      "startFrame": 1064,
+      "endFrame": 1074,
+      "highlight": false
+    },
+    {
+      "text": "That night,",
+      "startFrame": 1077,
+      "endFrame": 1091,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor went",
+      "startFrame": 1091,
+      "endFrame": 1108,
+      "highlight": false
+    },
+    {
+      "text": "to jail, and",
+      "startFrame": 1108,
+      "endFrame": 1122,
+      "highlight": false
+    },
+    {
+      "text": "the whole town",
+      "startFrame": 1122,
+      "endFrame": 1139,
+      "highlight": false
+    },
+    {
+      "text": "finally enjoyed",
+      "startFrame": 1139,
+      "endFrame": 1158,
+      "highlight": false
+    },
+    {
+      "text": "a peaceful sleep!",
+      "startFrame": 1158,
+      "endFrame": 1179,
+      "highlight": false
+    }
+  ]
+}

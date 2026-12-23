@@ -1,0 +1,122 @@
+[
+  {
+    "jobId": "mf-craft-1797265777039-842bc0",
+    "name": "NPC 01 - Alex",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265777039-842bc0/model.glb",
+    "group": "auto"
+  },
+  {
+    "jobId": "mf-craft-1797265777030-2dd333",
+    "name": "NPC 02 - Jules",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265777030-2dd333/model.glb",
+    "group": "walk"
+  },
+  {
+    "jobId": "mf-craft-1797265778516-d45c51",
+    "name": "NPC 03 - Kai",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265778516-d45c51/model.glb",
+    "group": "chat"
+  },
+  {
+    "jobId": "mf-craft-1797265781647-6d7009",
+    "name": "NPC 04 - Robin",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265781647-6d7009/model.glb",
+    "group": "auto"
+  },
+  {
+    "jobId": "mf-craft-1797265782279-049277",
+    "name": "NPC 05 - Charlie",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265782279-049277/model.glb",
+    "group": "auto"
+  },
+  {
+    "jobId": "mf-craft-1797265782545-7bd127",
+    "name": "NPC 06 - Taylor",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265782545-7bd127/model.glb",
+    "group": "auto"
+  },
+  {
+    "jobId": "mf-craft-1797265782992-122343",
+    "name": "NPC 07 - Noah",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265782992-122343/model.glb",
+    "group": "walk"
+  },
+  {
+    "jobId": "mf-craft-1797265784119-c39f58",
+    "name": "NPC 08 - Ellis",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265784119-c39f58/model.glb",
+    "group": "auto"
+  },
+  {
+    "jobId": "mf-craft-1797265785738-d1f1c7",
+    "name": "NPC 09 - Blake",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265785738-d1f1c7/model.glb",
+    "group": "auto"
+  },
+  {
+    "jobId": "mf-craft-1797265785748-13e3dd",
+    "name": "NPC 10 - Jay",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265785748-13e3dd/model.glb",
+    "group": "auto"
+  },
+  {
+    "jobId": "mf-craft-1797265786482-a9133a",
+    "name": "NPC 11 - Sam",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265786482-a9133a/model.glb",
+    "group": "auto"
+  },
+  {
+    "jobId": "mf-craft-1797265787918-72373d",
+    "name": "NPC 12 - Quinn",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265787918-72373d/model.glb",
+    "group": "chat"
+  },
+  {
+    "jobId": "mf-craft-1797265788527-eff108",
+    "name": "NPC 13 - Harper",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265788527-eff108/model.glb",
+    "group": "auto"
+  },
+  {
+    "jobId": "mf-craft-1797265789066-8f1f1d",
+    "name": "NPC 14 - Riley",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265789066-8f1f1d/model.glb",
+    "group": "walk"
+  },
+  {
+    "jobId": "mf-craft-1797265789776-4896b7",
+    "name": "NPC 15 - Casey",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265789776-4896b7/model.glb",
+    "group": "auto"
+  },
+  {
+    "jobId": "mf-craft-1797265790755-25a056",
+    "name": "NPC 16 - Finn",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265790755-25a056/model.glb",
+    "group": "auto"
+  },
+  {
+    "jobId": "mf-craft-1797265791602-54782e",
+    "name": "NPC 17 - Avery",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265791602-54782e/model.glb",
+    "group": "walk"
+  },
+  {
+    "jobId": "mf-craft-1797265792227-53f9b1",
+    "name": "NPC 18 - River",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265792227-53f9b1/model.glb",
+    "group": "auto"
+  },
+  {
+    "jobId": "mf-craft-1797265792504-0f23f5",
+    "name": "NPC 19 - Sage",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265792504-0f23f5/model.glb",
+    "group": "auto"
+  },
+  {
+    "jobId": "mf-craft-1797265794041-80f000",
+    "name": "NPC 20 - Max",
+    "glbPath": "assets/imported-avatars/mf-craft-1797265794041-80f000/model.glb",
+    "group": "auto"
+  }
+]

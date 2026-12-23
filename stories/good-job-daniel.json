@@ -1,0 +1,682 @@
+{
+  "title": "Good Job, Daniel.",
+  "slug": "good-job-daniel",
+  "series": "In This Town",
+  "idea": "Why did the streetlights turn red right when Mom's voice knocked on the door? Huss forgets everything—even his family password—so he tests the voice with a middle-name trick, only to walk back into the kitchen where Mom smiles and calls him Daniel.",
+  "genre": "rules_horror",
+  "targetSeconds": 33,
+  "ttsPreset": "viral_shorts",
+  "captionStyle": "tense",
+  "voice": "am_adam",
+  "baseSpeed": 1.25,
+  "pitchSpeedFactor": 1.36,
+  "voiceProfiles": {
+    "narrator": {
+      "voice": "am_adam",
+      "baseSpeed": 1.25,
+      "pitchFactor": 1.36
+    },
+    "protagonist": {
+      "voice": "am_adam",
+      "baseSpeed": 1.25,
+      "pitchFactor": 1.4
+    },
+    "classmate": {
+      "voice": "am_puck",
+      "baseSpeed": 1.24,
+      "pitchFactor": 1.3
+    },
+    "mom": {
+      "voice": "af_bella",
+      "baseSpeed": 1.14,
+      "pitchFactor": 1.1
+    }
+  },
+  "bgmFile": null,
+  "needsReview": false,
+  "reviewReason": null,
+  "roles": [
+    {
+      "id": "protagonist",
+      "label": "Huss (Nhân vật chính)"
+    },
+    {
+      "id": "mom",
+      "label": "Mẹ (Mom)"
+    },
+    {
+      "id": "classmate",
+      "label": "Avery (Bạn cùng lớp)"
+    },
+    {
+      "id": "npc_1",
+      "label": "Finn (Bạn học nền)"
+    },
+    {
+      "id": "npc_2",
+      "label": "Quinn (Bạn học nền)"
+    }
+  ],
+  "castAssignments": {
+    "protagonist": {
+      "kind": "huss"
+    },
+    "mom": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797265788527-eff108",
+      "robloxId": "553722174",
+      "name": "NPC 13 - Harper",
+      "glbPath": "assets/imported-avatars/mf-craft-1797265788527-eff108/model.glb"
+    },
+    "classmate": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797265791602-54782e",
+      "robloxId": "63690008",
+      "name": "NPC 17 - Avery",
+      "glbPath": "assets/imported-avatars/mf-craft-1797265791602-54782e/model.glb"
+    },
+    "npc_1": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797265790755-25a056",
+      "robloxId": "16630147",
+      "name": "NPC 16 - Finn",
+      "glbPath": "assets/imported-avatars/mf-craft-1797265790755-25a056/model.glb"
+    },
+    "npc_2": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797265787918-72373d",
+      "robloxId": "4875445470",
+      "name": "NPC 12 - Quinn",
+      "glbPath": "assets/imported-avatars/mf-craft-1797265787918-72373d/model.glb"
+    }
+  },
+  "beats": [
+    {
+      "id": "beat_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Why did the streetlights turn RED—right when Mom's voice knocked on my door?!",
+      "location": "village_lane_night",
+      "sfx": "alarm",
+      "sfxDelaySec": 0.7,
+      "pauseAfterSec": 0.2
+    },
+    {
+      "id": "beat_2",
+      "scene": "stakes",
+      "speaker": "mom",
+      "text": "Huss! Open up, honey—it's freezing out here!",
+      "location": "house_hallway",
+      "sfx": "door_knock",
+      "sfxDelaySec": 0.05,
+      "pauseAfterSec": 0.22
+    },
+    {
+      "id": "beat_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "In this town, open the door under red lights and you vanish—unless you check the family password.",
+      "location": "house_exterior_night",
+      "pauseAfterSec": 0.2
+    },
+    {
+      "id": "beat_4",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Every kid memorized theirs. Except me—I forget EVERYTHING.",
+      "location": "classroom",
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "beat_5",
+      "scene": "world",
+      "speaker": "classmate",
+      "text": "Seriously, Huss? You're gonna forget your OWN password tonight!",
+      "location": "classroom",
+      "pauseAfterSec": 0.24
+    },
+    {
+      "id": "beat_6",
+      "scene": "stakes",
+      "speaker": "protagonist",
+      "text": "Wait—what was our password?! Think, Huss, think!",
+      "location": "house_hallway",
+      "pauseAfterSec": 0.2
+    },
+    {
+      "id": "beat_7",
+      "scene": "climax",
+      "speaker": "mom",
+      "text": "Huss! Stop playing around and unlock this door right now!",
+      "location": "house_hallway",
+      "sfx": "door_knock",
+      "sfxDelaySec": 0.3,
+      "pauseAfterSec": 0.22
+    },
+    {
+      "id": "beat_8",
+      "scene": "climax",
+      "speaker": "protagonist",
+      "text": "Okay—if you're really Mom, what's my middle name?!",
+      "location": "house_hallway",
+      "pauseAfterSec": 0.26
+    },
+    {
+      "id": "beat_9",
+      "scene": "climax",
+      "speaker": "mom",
+      "text": "Daniel! Now HURRY UP!",
+      "location": "house_hallway",
+      "sfx": "thud",
+      "sfxDelaySec": 0.5,
+      "pauseAfterSec": 0.42
+    },
+    {
+      "id": "beat_10",
+      "scene": "climax",
+      "speaker": "protagonist",
+      "text": "Nice try. I don't even HAVE a middle name.",
+      "location": "house_hallway",
+      "sfx": "bolt_lock",
+      "sfxDelaySec": 1.4,
+      "pauseAfterSec": 0.42
+    },
+    {
+      "id": "beat_11",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "I locked the bolt and walked back into the kitchen—where Mom was already waiting.",
+      "location": "cozy_kitchen",
+      "pauseAfterSec": 0.36
+    },
+    {
+      "id": "beat_12",
+      "scene": "finale",
+      "speaker": "mom",
+      "text": "Good job, Daniel.",
+      "location": "cozy_kitchen",
+      "sfx": "vine_boom",
+      "sfxDelaySec": 0.9,
+      "pauseAfterSec": 0.55
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot_01_red_street",
+      "startSec": 0,
+      "endSec": 1.75,
+      "location": "village_lane_night",
+      "cameraType": "wide_push",
+      "focusRole": "protagonist",
+      "flicker": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [0, 0.08, 3.8],
+          "moveTo": [0, 0.08, 1.5],
+          "pose": "walk",
+          "face": "focused"
+        }
+      ],
+      "props": [
+        {
+          "kind": "street_lamp",
+          "position": [-2.8, 0, -0.5],
+          "color": "#ef4444"
+        }
+      ],
+      "note": "Hook 0–1.75s: Đèn đường bất ngờ chuyển đỏ rực"
+    },
+    {
+      "id": "shot_02_red_shock",
+      "startSec": 1.75,
+      "endSec": 3.58,
+      "location": "village_lane_night",
+      "cameraType": "speaker_mcu",
+      "focusRole": "protagonist",
+      "flicker": true,
+      "headPitchOffset": -0.22,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [0, 0.08, 1.5],
+          "pose": "shocked",
+          "face": "scared"
+        }
+      ],
+      "props": [
+        {
+          "kind": "street_lamp",
+          "position": [-2.8, 0, -0.5],
+          "color": "#ef4444"
+        }
+      ],
+      "note": "Cận mặt #1: Huss ngước nhìn ánh đèn đỏ hoảng hốt"
+    },
+    {
+      "id": "shot_03_knock_hallway",
+      "startSec": 3.58,
+      "endSec": 5.9,
+      "location": "house_hallway",
+      "cameraType": "dramatic_low",
+      "focusRole": "protagonist",
+      "flicker": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [0, 0, 1.8],
+          "moveTo": [0, 0, 0.4],
+          "pose": "hesitate",
+          "face": "scared",
+          "prop": "flashlight"
+        }
+      ],
+      "note": "Giây 3.6s: Tiếng gõ cửa + giọng Mẹ gọi ngay bên ngoài!"
+    },
+    {
+      "id": "shot_04_rule_outside",
+      "startSec": 5.9,
+      "endSec": 7.95,
+      "location": "house_exterior_night",
+      "cameraType": "two_shot",
+      "focusRole": "protagonist",
+      "showEntity": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [-2.0, 0.08, 2.2],
+          "pose": "cower",
+          "face": "scared",
+          "lookAt": "mom"
+        },
+        {
+          "role": "mom",
+          "spot": [1.8, 0.08, -2.0],
+          "pose": "wave",
+          "face": "smug",
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Luật & cái giá: mở cửa dưới đèn đỏ là biến mất"
+    },
+    {
+      "id": "shot_05_shadow_warn",
+      "startSec": 7.95,
+      "endSec": 10.18,
+      "location": "house_exterior_night",
+      "cameraType": "over_shoulder",
+      "focusRole": "mom",
+      "showEntity": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [-2.0, 0.08, 2.2],
+          "pose": "hesitate",
+          "face": "scared",
+          "lookAt": "mom"
+        },
+        {
+          "role": "mom",
+          "spot": [1.8, 0.08, -2.0],
+          "pose": "idle",
+          "face": "deadpan",
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Góc qua vai Huss nhìn bóng dáng giống mẹ ngoài cửa"
+    },
+    {
+      "id": "shot_06_class_wide",
+      "startSec": 10.18,
+      "endSec": 11.75,
+      "location": "classroom",
+      "cameraType": "desk_two_shot",
+      "boardTitle": "QUIZ: 0 / 10",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [-2.2, 0, 1.65],
+          "pose": "sit_desk",
+          "face": "deadpan",
+          "seated": true,
+          "lookAt": "classmate"
+        },
+        {
+          "role": "classmate",
+          "spot": [2.2, 0, 1.65],
+          "pose": "sit_desk",
+          "face": "smug",
+          "seated": true,
+          "lookAt": "protagonist"
+        },
+        {
+          "role": "npc_1",
+          "spot": [-2.2, 0, -1.6],
+          "pose": "sit_desk",
+          "face": "focused",
+          "seated": true
+        },
+        {
+          "role": "npc_2",
+          "spot": [2.2, 0, -1.6],
+          "pose": "sit_desk",
+          "face": "focused",
+          "seated": true
+        }
+      ],
+      "note": "Hồi tưởng lớp học ban ngày: ai cũng thuộc mật khẩu gia đình"
+    },
+    {
+      "id": "shot_07_huss_forgets",
+      "startSec": 11.75,
+      "endSec": 13.22,
+      "location": "classroom",
+      "cameraType": "medium_34",
+      "boardTitle": "QUIZ: 0 / 10",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [-2.2, 0, 1.65],
+          "pose": "hesitate",
+          "face": "deadpan",
+          "seated": true,
+          "lookAt": "classmate"
+        },
+        {
+          "role": "classmate",
+          "spot": [2.2, 0, 1.65],
+          "pose": "sit_desk",
+          "face": "smug",
+          "seated": true,
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Điểm yếu: Huss quên sạch mọi thứ"
+    },
+    {
+      "id": "shot_08_avery_tease",
+      "startSec": 13.22,
+      "endSec": 14.65,
+      "location": "classroom",
+      "cameraType": "over_shoulder",
+      "boardTitle": "QUIZ: 0 / 10",
+      "focusRole": "classmate",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [-2.2, 0, 1.65],
+          "pose": "sit_desk",
+          "face": "scared",
+          "seated": true,
+          "lookAt": "classmate"
+        },
+        {
+          "role": "classmate",
+          "spot": [2.2, 0, 1.65],
+          "pose": "point",
+          "face": "smug",
+          "seated": true,
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Avery chỉ tay trêu Huss sẽ quên luôn mật khẩu tối nay"
+    },
+    {
+      "id": "shot_09_class_react",
+      "startSec": 14.65,
+      "endSec": 16.05,
+      "location": "classroom",
+      "cameraType": "desk_two_shot",
+      "boardTitle": "QUIZ: 0 / 10",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [-2.2, 0, 1.65],
+          "pose": "sit_desk",
+          "face": "focused",
+          "seated": true,
+          "lookAt": "classmate"
+        },
+        {
+          "role": "classmate",
+          "spot": [2.2, 0, 1.65],
+          "pose": "talk",
+          "face": "smug",
+          "seated": true,
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Phản ứng lo lắng trước khi cắt về hành lang đêm"
+    },
+    {
+      "id": "shot_10_panic_hall",
+      "startSec": 16.05,
+      "endSec": 18.08,
+      "location": "house_hallway",
+      "cameraType": "medium_34",
+      "focusRole": "protagonist",
+      "flicker": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [0, 0, 0.4],
+          "pose": "cower",
+          "face": "scared",
+          "prop": "flashlight"
+        }
+      ],
+      "note": "Huss vò đầu hoảng loạn vì quên mật khẩu"
+    },
+    {
+      "id": "shot_11_door_pound",
+      "startSec": 18.08,
+      "endSec": 19.75,
+      "location": "house_hallway",
+      "cameraType": "dramatic_low",
+      "focusRole": "protagonist",
+      "flicker": true,
+      "showEntity": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [0, 0, 0.4],
+          "moveTo": [0, 0, -0.35],
+          "pose": "shocked",
+          "face": "shocked"
+        }
+      ],
+      "note": "Tiếng đập cửa mạnh dồn dập, giọng Mẹ ngoài cửa gắt lên"
+    },
+    {
+      "id": "shot_12_step_closer",
+      "startSec": 19.75,
+      "endSec": 21.35,
+      "location": "house_hallway",
+      "cameraType": "wide_push",
+      "focusRole": "protagonist",
+      "flicker": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [0, 0, -0.35],
+          "pose": "lean_forward",
+          "face": "focused"
+        }
+      ],
+      "note": "Huss tiến sát lại cánh cửa lấy bình tĩnh"
+    },
+    {
+      "id": "shot_13_trick_ask",
+      "startSec": 21.35,
+      "endSec": 23.5,
+      "location": "house_hallway",
+      "cameraType": "speaker_mcu",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [0, 0, -0.35],
+          "pose": "talk",
+          "face": "focused"
+        }
+      ],
+      "note": "Cận mặt #2: Huss tung câu hỏi bẫy — tên đệm con là gì?!"
+    },
+    {
+      "id": "shot_14_daniel_yell",
+      "startSec": 23.5,
+      "endSec": 25.1,
+      "location": "house_hallway",
+      "cameraType": "dramatic_low",
+      "focusRole": "protagonist",
+      "flicker": true,
+      "showEntity": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [0, 0, -0.35],
+          "pose": "shocked",
+          "face": "shocked"
+        }
+      ],
+      "note": "Ngoài cửa quát lên: DANIEL! Mở cửa ngay!"
+    },
+    {
+      "id": "shot_15_bolt_lock",
+      "startSec": 25.1,
+      "endSec": 27.25,
+      "location": "house_hallway",
+      "cameraType": "medium_34",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [0, 0, -0.35],
+          "pose": "point",
+          "face": "smug"
+        }
+      ],
+      "note": "Huss cười tự tin sập chốt sắt: Tôi làm gì có tên đệm!"
+    },
+    {
+      "id": "shot_16_kitchen_walk",
+      "startSec": 27.25,
+      "endSec": 28.95,
+      "location": "cozy_kitchen",
+      "cameraType": "two_shot",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [-2.7, 0, 2.2],
+          "moveTo": [-2.0, 0, 0.3],
+          "pose": "walk",
+          "face": "happy",
+          "lookAt": "mom"
+        },
+        {
+          "role": "mom",
+          "spot": [2.0, 0, 0.2],
+          "pose": "sit_desk",
+          "face": "happy",
+          "seated": true,
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Huss thở phào bước vào nhà bếp sáng ấm, thấy Mẹ đã ngồi sẵn"
+    },
+    {
+      "id": "shot_17_mom_table",
+      "startSec": 28.95,
+      "endSec": 30.72,
+      "location": "cozy_kitchen",
+      "cameraType": "over_shoulder",
+      "focusRole": "mom",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [-2.0, 0, 0.3],
+          "pose": "idle",
+          "face": "happy",
+          "lookAt": "mom"
+        },
+        {
+          "role": "mom",
+          "spot": [2.0, 0, 0.2],
+          "pose": "sit_desk",
+          "face": "happy",
+          "seated": true,
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Góc qua vai Huss nhìn Mẹ ngồi ngay bàn ăn mỉm cười hiền hậu"
+    },
+    {
+      "id": "shot_18_mom_twist",
+      "startSec": 30.72,
+      "endSec": 31.85,
+      "location": "cozy_kitchen",
+      "cameraType": "secondary_mcu",
+      "focusRole": "mom",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [-2.0, 0, 0.3],
+          "pose": "idle",
+          "face": "focused",
+          "lookAt": "mom"
+        },
+        {
+          "role": "mom",
+          "spot": [2.0, 0, 0.2],
+          "pose": "talk",
+          "face": "smug",
+          "seated": true,
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Cận mặt #3 (TWIST): Mẹ mỉm cười nói — Good job, Daniel."
+    },
+    {
+      "id": "shot_19_huss_freeze",
+      "startSec": 31.85,
+      "endSec": 32.79,
+      "location": "cozy_kitchen",
+      "cameraType": "reveal_close",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [-2.0, 0, 0.3],
+          "pose": "shocked",
+          "face": "shocked",
+          "lookAt": "mom"
+        },
+        {
+          "role": "mom",
+          "spot": [2.0, 0, 0.2],
+          "pose": "sit_desk",
+          "face": "smug",
+          "seated": true,
+          "lookAt": "protagonist"
+        }
+      ],
+      "note": "Cận mặt #4 (KẾT ĐỘT NGỘT): Huss chết lặng — vòng lặp tức thì!"
+    }
+  ],
+  "youtube": {
+    "title": "Never Open the Door When the Streetlights Turn Red... | In This Town",
+    "description": "Why did the streetlights turn red right when Mom's voice knocked on the door? Watch until the final 3 seconds. #roblox #shorts #inthistown #ruleshorror",
+    "hashtags": [
+      "#shorts",
+      "#roblox",
+      "#inthistown",
+      "#ruleshorror",
+      "#robloxshorts",
+      "#plottwist"
+    ]
+  }
+}

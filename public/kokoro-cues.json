@@ -1,0 +1,835 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 53.249,
+  "durationInFrames": 1598,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "text": "In this town, the Mayor passed one completely absurd law.",
+      "startFrame": 5,
+      "endFrame": 73,
+      "startSec": 0.16,
+      "endSec": 2.425
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "text": "You are NEVER allowed to stop smiling, not even for a second.",
+      "startFrame": 75,
+      "endFrame": 149,
+      "startSec": 2.5,
+      "endSec": 4.966
+    },
+    {
+      "id": "hook_3",
+      "scene": "hook",
+      "text": "If your smile drops, the Smile Police arrest you on the spot.",
+      "startFrame": 151,
+      "endFrame": 220,
+      "startSec": 5.041,
+      "endSec": 7.317
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "text": "Every morning, the whole town wakes up forcing huge fake grins.",
+      "startFrame": 222,
+      "endFrame": 298,
+      "startSec": 7.392,
+      "endSec": 9.917
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "text": "At the hospital, doctors smile through surgeries, and workers grin carrying steel.",
+      "startFrame": 300,
+      "endFrame": 400,
+      "startSec": 9.992,
+      "endSec": 13.331
+    },
+    {
+      "id": "world_3",
+      "scene": "world",
+      "text": "Even kids tape painted cardboard smiles over their faces just to survive school.",
+      "startFrame": 402,
+      "endFrame": 513,
+      "startSec": 13.405,
+      "endSec": 17.1
+    },
+    {
+      "id": "world_4",
+      "scene": "world",
+      "text": "A glowing badge over every head tracks your smile every single second.",
+      "startFrame": 515,
+      "endFrame": 600,
+      "startSec": 17.175,
+      "endSec": 20.007
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "text": "Everyone obeyed, except my best friend Leo, who just lost his dog yesterday.",
+      "startFrame": 602,
+      "endFrame": 705,
+      "startSec": 20.082,
+      "endSec": 23.491
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "text": "All morning, his cheeks were shaking, and his smile badge kept flickering yellow.",
+      "startFrame": 707,
+      "endFrame": 801,
+      "startSec": 23.566,
+      "endSec": 26.708
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "text": "I walked beside him toward City Hall, telling terrible jokes to keep him grinning.",
+      "startFrame": 804,
+      "endFrame": 898,
+      "startSec": 26.783,
+      "endSec": 29.94
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "text": "Then right in front of the Mayor's speech, Leo tripped on the curb.",
+      "startFrame": 900,
+      "endFrame": 972,
+      "startSec": 30.015,
+      "endSec": 32.412
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "text": "His dog's red collar hit the sidewalk, and for ONE second, his smile vanished.",
+      "startFrame": 975,
+      "endFrame": 1072,
+      "startSec": 32.487,
+      "endSec": 35.728
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "text": "Sirens blared! The Smile Police sprinted in, pointing straight at Leo!",
+      "startFrame": 1074,
+      "endFrame": 1161,
+      "startSec": 35.803,
+      "endSec": 38.684
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "text": "The Mayor stormed down the steps, furious, screaming right in Leo's face.",
+      "startFrame": 1163,
+      "endFrame": 1248,
+      "startSec": 38.759,
+      "endSec": 41.616
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "text": "NO FROWNING IN MY TOWN! WAIT\u2014",
+      "startFrame": 1251,
+      "endFrame": 1290,
+      "startSec": 41.691,
+      "endSec": 42.99
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "text": "He was yelling SO angrily that his OWN face triggered the town scanner!",
+      "startFrame": 1292,
+      "endFrame": 1388,
+      "startSec": 43.065,
+      "endSec": 46.275
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "text": "Red lights flashed over the Mayor's head, and the police arrested HIM instead!",
+      "startFrame": 1391,
+      "endFrame": 1481,
+      "startSec": 46.35,
+      "endSec": 49.358
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "text": "And for the first time in ten years, the whole town finally laughed for real.",
+      "startFrame": 1483,
+      "endFrame": 1571,
+      "startSec": 49.433,
+      "endSec": 52.374
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 20,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor passed",
+      "startFrame": 20,
+      "endFrame": 40,
+      "highlight": false
+    },
+    {
+      "text": "one completely",
+      "startFrame": 40,
+      "endFrame": 59,
+      "highlight": false
+    },
+    {
+      "text": "absurd law.",
+      "startFrame": 59,
+      "endFrame": 73,
+      "highlight": false
+    },
+    {
+      "text": "You are",
+      "startFrame": 75,
+      "endFrame": 84,
+      "highlight": false
+    },
+    {
+      "text": "NEVER",
+      "startFrame": 84,
+      "endFrame": 91,
+      "highlight": true
+    },
+    {
+      "text": "allowed to",
+      "startFrame": 91,
+      "endFrame": 105,
+      "highlight": false
+    },
+    {
+      "text": "stop smiling,",
+      "startFrame": 105,
+      "endFrame": 122,
+      "highlight": false
+    },
+    {
+      "text": "not even for",
+      "startFrame": 122,
+      "endFrame": 137,
+      "highlight": false
+    },
+    {
+      "text": "a second.",
+      "startFrame": 137,
+      "endFrame": 149,
+      "highlight": false
+    },
+    {
+      "text": "If your",
+      "startFrame": 151,
+      "endFrame": 159,
+      "highlight": false
+    },
+    {
+      "text": "smile drops,",
+      "startFrame": 159,
+      "endFrame": 174,
+      "highlight": false
+    },
+    {
+      "text": "the Smile Police",
+      "startFrame": 174,
+      "endFrame": 194,
+      "highlight": false
+    },
+    {
+      "text": "arrest you",
+      "startFrame": 194,
+      "endFrame": 206,
+      "highlight": false
+    },
+    {
+      "text": "on the spot.",
+      "startFrame": 206,
+      "endFrame": 220,
+      "highlight": false
+    },
+    {
+      "text": "Every morning,",
+      "startFrame": 222,
+      "endFrame": 240,
+      "highlight": false
+    },
+    {
+      "text": "the whole town",
+      "startFrame": 240,
+      "endFrame": 257,
+      "highlight": false
+    },
+    {
+      "text": "wakes up",
+      "startFrame": 257,
+      "endFrame": 267,
+      "highlight": false
+    },
+    {
+      "text": "forcing huge",
+      "startFrame": 267,
+      "endFrame": 283,
+      "highlight": false
+    },
+    {
+      "text": "fake grins.",
+      "startFrame": 283,
+      "endFrame": 298,
+      "highlight": false
+    },
+    {
+      "text": "At the hospital,",
+      "startFrame": 300,
+      "endFrame": 320,
+      "highlight": false
+    },
+    {
+      "text": "doctors smile",
+      "startFrame": 320,
+      "endFrame": 336,
+      "highlight": false
+    },
+    {
+      "text": "through",
+      "startFrame": 336,
+      "endFrame": 346,
+      "highlight": false
+    },
+    {
+      "text": "surgeries, and",
+      "startFrame": 346,
+      "endFrame": 365,
+      "highlight": false
+    },
+    {
+      "text": "workers grin",
+      "startFrame": 365,
+      "endFrame": 380,
+      "highlight": false
+    },
+    {
+      "text": "carrying steel.",
+      "startFrame": 380,
+      "endFrame": 400,
+      "highlight": false
+    },
+    {
+      "text": "Even kids",
+      "startFrame": 402,
+      "endFrame": 415,
+      "highlight": false
+    },
+    {
+      "text": "tape painted",
+      "startFrame": 415,
+      "endFrame": 433,
+      "highlight": false
+    },
+    {
+      "text": "cardboard",
+      "startFrame": 433,
+      "endFrame": 448,
+      "highlight": false
+    },
+    {
+      "text": "smiles over",
+      "startFrame": 448,
+      "endFrame": 464,
+      "highlight": false
+    },
+    {
+      "text": "their faces",
+      "startFrame": 464,
+      "endFrame": 480,
+      "highlight": false
+    },
+    {
+      "text": "just to",
+      "startFrame": 480,
+      "endFrame": 490,
+      "highlight": false
+    },
+    {
+      "text": "survive school.",
+      "startFrame": 490,
+      "endFrame": 513,
+      "highlight": false
+    },
+    {
+      "text": "A glowing badge",
+      "startFrame": 515,
+      "endFrame": 534,
+      "highlight": false
+    },
+    {
+      "text": "over every",
+      "startFrame": 534,
+      "endFrame": 547,
+      "highlight": false
+    },
+    {
+      "text": "head tracks",
+      "startFrame": 547,
+      "endFrame": 561,
+      "highlight": false
+    },
+    {
+      "text": "your smile",
+      "startFrame": 561,
+      "endFrame": 574,
+      "highlight": false
+    },
+    {
+      "text": "every single",
+      "startFrame": 574,
+      "endFrame": 590,
+      "highlight": false
+    },
+    {
+      "text": "second.",
+      "startFrame": 590,
+      "endFrame": 600,
+      "highlight": false
+    },
+    {
+      "text": "Everyone",
+      "startFrame": 602,
+      "endFrame": 615,
+      "highlight": false
+    },
+    {
+      "text": "obeyed, except",
+      "startFrame": 615,
+      "endFrame": 636,
+      "highlight": false
+    },
+    {
+      "text": "my best friend",
+      "startFrame": 636,
+      "endFrame": 655,
+      "highlight": false
+    },
+    {
+      "text": "Leo, who",
+      "startFrame": 655,
+      "endFrame": 666,
+      "highlight": false
+    },
+    {
+      "text": "just lost",
+      "startFrame": 666,
+      "endFrame": 679,
+      "highlight": false
+    },
+    {
+      "text": "his dog",
+      "startFrame": 679,
+      "endFrame": 689,
+      "highlight": false
+    },
+    {
+      "text": "yesterday.",
+      "startFrame": 689,
+      "endFrame": 705,
+      "highlight": false
+    },
+    {
+      "text": "All morning,",
+      "startFrame": 707,
+      "endFrame": 722,
+      "highlight": false
+    },
+    {
+      "text": "his cheeks were",
+      "startFrame": 722,
+      "endFrame": 740,
+      "highlight": false
+    },
+    {
+      "text": "shaking, and",
+      "startFrame": 740,
+      "endFrame": 755,
+      "highlight": false
+    },
+    {
+      "text": "his smile badge",
+      "startFrame": 755,
+      "endFrame": 773,
+      "highlight": false
+    },
+    {
+      "text": "kept flickering",
+      "startFrame": 773,
+      "endFrame": 792,
+      "highlight": false
+    },
+    {
+      "text": "yellow.",
+      "startFrame": 792,
+      "endFrame": 801,
+      "highlight": false
+    },
+    {
+      "text": "I walked",
+      "startFrame": 804,
+      "endFrame": 813,
+      "highlight": false
+    },
+    {
+      "text": "beside him",
+      "startFrame": 813,
+      "endFrame": 825,
+      "highlight": false
+    },
+    {
+      "text": "toward City",
+      "startFrame": 825,
+      "endFrame": 839,
+      "highlight": false
+    },
+    {
+      "text": "Hall, telling",
+      "startFrame": 839,
+      "endFrame": 856,
+      "highlight": false
+    },
+    {
+      "text": "terrible jokes",
+      "startFrame": 856,
+      "endFrame": 874,
+      "highlight": false
+    },
+    {
+      "text": "to keep him",
+      "startFrame": 874,
+      "endFrame": 886,
+      "highlight": false
+    },
+    {
+      "text": "grinning.",
+      "startFrame": 886,
+      "endFrame": 898,
+      "highlight": false
+    },
+    {
+      "text": "Then right",
+      "startFrame": 900,
+      "endFrame": 912,
+      "highlight": false
+    },
+    {
+      "text": "in front of",
+      "startFrame": 912,
+      "endFrame": 924,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor's",
+      "startFrame": 924,
+      "endFrame": 937,
+      "highlight": false
+    },
+    {
+      "text": "speech, Leo",
+      "startFrame": 937,
+      "endFrame": 950,
+      "highlight": false
+    },
+    {
+      "text": "tripped on",
+      "startFrame": 950,
+      "endFrame": 962,
+      "highlight": false
+    },
+    {
+      "text": "the curb.",
+      "startFrame": 962,
+      "endFrame": 972,
+      "highlight": false
+    },
+    {
+      "text": "His dog's red",
+      "startFrame": 975,
+      "endFrame": 991,
+      "highlight": false
+    },
+    {
+      "text": "collar hit",
+      "startFrame": 991,
+      "endFrame": 1005,
+      "highlight": false
+    },
+    {
+      "text": "the sidewalk, and",
+      "startFrame": 1005,
+      "endFrame": 1027,
+      "highlight": false
+    },
+    {
+      "text": "for",
+      "startFrame": 1027,
+      "endFrame": 1031,
+      "highlight": false
+    },
+    {
+      "text": "ONE",
+      "startFrame": 1031,
+      "endFrame": 1036,
+      "highlight": true
+    },
+    {
+      "text": "second, his",
+      "startFrame": 1036,
+      "endFrame": 1051,
+      "highlight": false
+    },
+    {
+      "text": "smile vanished.",
+      "startFrame": 1051,
+      "endFrame": 1072,
+      "highlight": false
+    },
+    {
+      "text": "Sirens blared!",
+      "startFrame": 1074,
+      "endFrame": 1093,
+      "highlight": false
+    },
+    {
+      "text": "The Smile Police",
+      "startFrame": 1093,
+      "endFrame": 1113,
+      "highlight": false
+    },
+    {
+      "text": "sprinted in,",
+      "startFrame": 1113,
+      "endFrame": 1129,
+      "highlight": false
+    },
+    {
+      "text": "pointing",
+      "startFrame": 1129,
+      "endFrame": 1140,
+      "highlight": false
+    },
+    {
+      "text": "straight at",
+      "startFrame": 1140,
+      "endFrame": 1155,
+      "highlight": false
+    },
+    {
+      "text": "Leo!",
+      "startFrame": 1155,
+      "endFrame": 1161,
+      "highlight": false
+    },
+    {
+      "text": "The Mayor stormed",
+      "startFrame": 1163,
+      "endFrame": 1184,
+      "highlight": false
+    },
+    {
+      "text": "down the",
+      "startFrame": 1184,
+      "endFrame": 1193,
+      "highlight": false
+    },
+    {
+      "text": "steps, furious,",
+      "startFrame": 1193,
+      "endFrame": 1213,
+      "highlight": false
+    },
+    {
+      "text": "screaming right",
+      "startFrame": 1213,
+      "endFrame": 1232,
+      "highlight": false
+    },
+    {
+      "text": "in Leo's face.",
+      "startFrame": 1232,
+      "endFrame": 1248,
+      "highlight": false
+    },
+    {
+      "text": "NO",
+      "startFrame": 1251,
+      "endFrame": 1254,
+      "highlight": true
+    },
+    {
+      "text": "FROWNING",
+      "startFrame": 1254,
+      "endFrame": 1268,
+      "highlight": true
+    },
+    {
+      "text": "IN",
+      "startFrame": 1268,
+      "endFrame": 1271,
+      "highlight": true
+    },
+    {
+      "text": "MY",
+      "startFrame": 1271,
+      "endFrame": 1274,
+      "highlight": true
+    },
+    {
+      "text": "TOWN!",
+      "startFrame": 1274,
+      "endFrame": 1283,
+      "highlight": true
+    },
+    {
+      "text": "WAIT",
+      "startFrame": 1283,
+      "endFrame": 1290,
+      "highlight": true
+    },
+    {
+      "text": "He was",
+      "startFrame": 1292,
+      "endFrame": 1300,
+      "highlight": false
+    },
+    {
+      "text": "yelling",
+      "startFrame": 1300,
+      "endFrame": 1312,
+      "highlight": false
+    },
+    {
+      "text": "SO",
+      "startFrame": 1312,
+      "endFrame": 1315,
+      "highlight": true
+    },
+    {
+      "text": "angrily that",
+      "startFrame": 1315,
+      "endFrame": 1333,
+      "highlight": false
+    },
+    {
+      "text": "his",
+      "startFrame": 1333,
+      "endFrame": 1338,
+      "highlight": false
+    },
+    {
+      "text": "OWN",
+      "startFrame": 1338,
+      "endFrame": 1343,
+      "highlight": true
+    },
+    {
+      "text": "face triggered",
+      "startFrame": 1343,
+      "endFrame": 1364,
+      "highlight": false
+    },
+    {
+      "text": "the town scanner!",
+      "startFrame": 1364,
+      "endFrame": 1388,
+      "highlight": false
+    },
+    {
+      "text": "Red lights",
+      "startFrame": 1391,
+      "endFrame": 1403,
+      "highlight": false
+    },
+    {
+      "text": "flashed over",
+      "startFrame": 1403,
+      "endFrame": 1418,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor's head,",
+      "startFrame": 1418,
+      "endFrame": 1438,
+      "highlight": false
+    },
+    {
+      "text": "and the police",
+      "startFrame": 1438,
+      "endFrame": 1455,
+      "highlight": false
+    },
+    {
+      "text": "arrested",
+      "startFrame": 1455,
+      "endFrame": 1466,
+      "highlight": false
+    },
+    {
+      "text": "HIM",
+      "startFrame": 1466,
+      "endFrame": 1470,
+      "highlight": true
+    },
+    {
+      "text": "instead!",
+      "startFrame": 1470,
+      "endFrame": 1481,
+      "highlight": false
+    },
+    {
+      "text": "And for the",
+      "startFrame": 1483,
+      "endFrame": 1496,
+      "highlight": false
+    },
+    {
+      "text": "first time",
+      "startFrame": 1496,
+      "endFrame": 1508,
+      "highlight": false
+    },
+    {
+      "text": "in ten years,",
+      "startFrame": 1508,
+      "endFrame": 1524,
+      "highlight": false
+    },
+    {
+      "text": "the whole town",
+      "startFrame": 1524,
+      "endFrame": 1540,
+      "highlight": false
+    },
+    {
+      "text": "finally laughed",
+      "startFrame": 1540,
+      "endFrame": 1560,
+      "highlight": false
+    },
+    {
+      "text": "for real.",
+      "startFrame": 1560,
+      "endFrame": 1571,
+      "highlight": false
+    }
+  ]
+}

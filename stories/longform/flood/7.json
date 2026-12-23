@@ -1,0 +1,108 @@
+{
+  "slug": "flood-7",
+  "targetSeconds": 90,
+  "voiceProfiles": {
+    "huss": {
+      "voice": "am_fenrir",
+      "pitchFactor": 1.14
+    },
+    "mimi": {
+      "voice": "af_heart",
+      "pitchFactor": 1.06
+    },
+    "ethan": {
+      "voice": "bm_george",
+      "pitchFactor": 1.16
+    },
+    "ryan": {
+      "voice": "am_michael",
+      "pitchFactor": 1.08
+    }
+  },
+  "beats": [
+    {
+      "id": "7-0",
+      "targetSec": 0.4,
+      "speaker": "mimi",
+      "text": "A little more, Ryan. Let it out."
+    },
+    {
+      "id": "7-1",
+      "targetSec": 6,
+      "speaker": "huss",
+      "text": "Stop! It's going sideways!"
+    },
+    {
+      "id": "7-2",
+      "targetSec": 12,
+      "speaker": "narrator",
+      "text": "The line had caught behind the old school sign. Every tug pulled the ring further away."
+    },
+    {
+      "id": "7-3",
+      "targetSec": 20,
+      "speaker": "ryan",
+      "text": "I can't get it loose from here."
+    },
+    {
+      "id": "7-4",
+      "targetSec": 26,
+      "speaker": "ethan",
+      "text": "What if we pull from the other end of the roof?"
+    },
+    {
+      "id": "7-5",
+      "targetSec": 32,
+      "speaker": "mimi",
+      "text": "Ethan, the boat!"
+    },
+    {
+      "id": "7-6",
+      "targetSec": 36,
+      "speaker": "ethan",
+      "text": "They saw me. I saw the driver wave back!"
+    },
+    {
+      "id": "7-7",
+      "targetSec": 42,
+      "speaker": "narrator",
+      "text": "Ethan took the free end and ran. The angle changed, and the rope slipped out."
+    },
+    {
+      "id": "7-8",
+      "targetSec": 50,
+      "speaker": "huss",
+      "text": "There! Hold it there!"
+    },
+    {
+      "id": "7-9",
+      "targetSec": 56,
+      "speaker": "narrator",
+      "text": "Huss reached down. His fingers closed around a handle he knew how to make."
+    },
+    {
+      "id": "7-10",
+      "targetSec": 63,
+      "speaker": "mimi",
+      "text": "We've got you. You can let go of the wall."
+    },
+    {
+      "id": "7-11",
+      "targetSec": 70,
+      "speaker": "huss",
+      "text": "I'm scared."
+    },
+    {
+      "id": "7-12",
+      "targetSec": 74,
+      "speaker": "mimi",
+      "text": "I know. I'm holding my end. You hold yours."
+    },
+    {
+      "id": "7-13",
+      "targetSec": 81,
+      "speaker": "narrator",
+      "text": "Huss put his weight on the ring. Three pairs of hands pulled together."
+    }
+  ]
+}

@@ -1,0 +1,745 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 42.151,
+  "durationInFrames": 1265,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, every house has four windows, and by law, you must NEVER count five.",
+      "startFrame": 5,
+      "endFrame": 106,
+      "startSec": 0.16,
+      "endSec": 3.541
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Every evening before dark, families step outside and count their windows out loud.",
+      "startFrame": 108,
+      "endFrame": 212,
+      "startSec": 3.616,
+      "endSec": 7.061
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Because if a FIFTH glowing window appears at night, whatever stands behind it is NOT your family.",
+      "startFrame": 214,
+      "endFrame": 327,
+      "startSec": 7.136,
+      "endSec": 10.915
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Tonight, Ethan got home late under the full moon and stared up at his house.",
+      "startFrame": 330,
+      "endFrame": 414,
+      "startSec": 10.991,
+      "endSec": 13.789
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "ethan",
+      "text": "One, two, three, four. Okay, we are safe.",
+      "startFrame": 416,
+      "endFrame": 469,
+      "startSec": 13.864,
+      "endSec": 15.624
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "He unlocked the front door and stepped inside the silent, dark hallway.",
+      "startFrame": 471,
+      "endFrame": 553,
+      "startSec": 15.699,
+      "endSec": 18.422
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "From the top of the dark stairs, his mom's voice called down.",
+      "startFrame": 555,
+      "endFrame": 629,
+      "startSec": 18.497,
+      "endSec": 20.968
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "fake_mom",
+      "text": "Ethan! Did you count the windows before coming inside?",
+      "startFrame": 631,
+      "endFrame": 694,
+      "startSec": 21.043,
+      "endSec": 23.142
+    },
+    {
+      "id": "stakes_5",
+      "scene": "stakes",
+      "speaker": "ethan",
+      "text": "Yeah Mom! Only four! I am locking the door now!",
+      "startFrame": 697,
+      "endFrame": 757,
+      "startSec": 23.217,
+      "endSec": 25.228
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Then his phone buzzed violently on the table. Caller ID: MOM.",
+      "startFrame": 759,
+      "endFrame": 845,
+      "startSec": 25.303,
+      "endSec": 28.154
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "real_mom",
+      "text": "ETHAN! DO NOT GO INSIDE! I am still at the grocery store!",
+      "startFrame": 847,
+      "endFrame": 918,
+      "startSec": 28.229,
+      "endSec": 30.593
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "ethan",
+      "text": "Wait, if you are outside, then WHO is upstairs?!",
+      "startFrame": 920,
+      "endFrame": 969,
+      "startSec": 30.668,
+      "endSec": 32.308
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "real_mom",
+      "text": "Run, Ethan! Our house only EVER had THREE windows!",
+      "startFrame": 971,
+      "endFrame": 1035,
+      "startSec": 32.383,
+      "endSec": 34.486
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Outside, the fourth window glowed bright yellow, and a tall shadow slowly waved goodbye.",
+      "startFrame": 1037,
+      "endFrame": 1150,
+      "startSec": 34.561,
+      "endSec": 38.339
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "In this town, always remember how many windows your house REALLY has.",
+      "startFrame": 1152,
+      "endFrame": 1238,
+      "startSec": 38.414,
+      "endSec": 41.276
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 21,
+      "highlight": false
+    },
+    {
+      "text": "every house",
+      "startFrame": 21,
+      "endFrame": 37,
+      "highlight": false
+    },
+    {
+      "text": "has four",
+      "startFrame": 37,
+      "endFrame": 47,
+      "highlight": false
+    },
+    {
+      "text": "windows, and",
+      "startFrame": 47,
+      "endFrame": 64,
+      "highlight": false
+    },
+    {
+      "text": "by law,",
+      "startFrame": 64,
+      "endFrame": 73,
+      "highlight": false
+    },
+    {
+      "text": "you must",
+      "startFrame": 73,
+      "endFrame": 84,
+      "highlight": false
+    },
+    {
+      "text": "NEVER",
+      "startFrame": 84,
+      "endFrame": 91,
+      "highlight": true
+    },
+    {
+      "text": "count five.",
+      "startFrame": 91,
+      "endFrame": 106,
+      "highlight": false
+    },
+    {
+      "text": "Every evening",
+      "startFrame": 108,
+      "endFrame": 126,
+      "highlight": false
+    },
+    {
+      "text": "before dark,",
+      "startFrame": 126,
+      "endFrame": 142,
+      "highlight": false
+    },
+    {
+      "text": "families step",
+      "startFrame": 142,
+      "endFrame": 160,
+      "highlight": false
+    },
+    {
+      "text": "outside and",
+      "startFrame": 160,
+      "endFrame": 175,
+      "highlight": false
+    },
+    {
+      "text": "count their",
+      "startFrame": 175,
+      "endFrame": 190,
+      "highlight": false
+    },
+    {
+      "text": "windows out",
+      "startFrame": 190,
+      "endFrame": 204,
+      "highlight": false
+    },
+    {
+      "text": "loud.",
+      "startFrame": 204,
+      "endFrame": 212,
+      "highlight": false
+    },
+    {
+      "text": "Because if",
+      "startFrame": 214,
+      "endFrame": 227,
+      "highlight": false
+    },
+    {
+      "text": "a",
+      "startFrame": 227,
+      "endFrame": 229,
+      "highlight": false
+    },
+    {
+      "text": "FIFTH",
+      "startFrame": 229,
+      "endFrame": 236,
+      "highlight": true
+    },
+    {
+      "text": "glowing window",
+      "startFrame": 236,
+      "endFrame": 254,
+      "highlight": false
+    },
+    {
+      "text": "appears at",
+      "startFrame": 254,
+      "endFrame": 267,
+      "highlight": false
+    },
+    {
+      "text": "night, whatever",
+      "startFrame": 267,
+      "endFrame": 286,
+      "highlight": false
+    },
+    {
+      "text": "stands behind",
+      "startFrame": 286,
+      "endFrame": 303,
+      "highlight": false
+    },
+    {
+      "text": "it is",
+      "startFrame": 303,
+      "endFrame": 308,
+      "highlight": false
+    },
+    {
+      "text": "NOT",
+      "startFrame": 308,
+      "endFrame": 312,
+      "highlight": true
+    },
+    {
+      "text": "your family.",
+      "startFrame": 312,
+      "endFrame": 327,
+      "highlight": false
+    },
+    {
+      "text": "Tonight, Ethan",
+      "startFrame": 330,
+      "endFrame": 347,
+      "highlight": false
+    },
+    {
+      "text": "got home",
+      "startFrame": 347,
+      "endFrame": 357,
+      "highlight": false
+    },
+    {
+      "text": "late under",
+      "startFrame": 357,
+      "endFrame": 369,
+      "highlight": false
+    },
+    {
+      "text": "the full moon",
+      "startFrame": 369,
+      "endFrame": 384,
+      "highlight": false
+    },
+    {
+      "text": "and stared up",
+      "startFrame": 384,
+      "endFrame": 399,
+      "highlight": false
+    },
+    {
+      "text": "at his house.",
+      "startFrame": 399,
+      "endFrame": 414,
+      "highlight": false
+    },
+    {
+      "text": "One, two,",
+      "startFrame": 416,
+      "endFrame": 428,
+      "highlight": false
+    },
+    {
+      "text": "three, four.",
+      "startFrame": 428,
+      "endFrame": 445,
+      "highlight": false
+    },
+    {
+      "text": "Okay, we",
+      "startFrame": 445,
+      "endFrame": 456,
+      "highlight": false
+    },
+    {
+      "text": "are safe.",
+      "startFrame": 456,
+      "endFrame": 469,
+      "highlight": false
+    },
+    {
+      "text": "He unlocked",
+      "startFrame": 471,
+      "endFrame": 485,
+      "highlight": false
+    },
+    {
+      "text": "the front door",
+      "startFrame": 485,
+      "endFrame": 501,
+      "highlight": false
+    },
+    {
+      "text": "and stepped",
+      "startFrame": 501,
+      "endFrame": 515,
+      "highlight": false
+    },
+    {
+      "text": "inside the",
+      "startFrame": 515,
+      "endFrame": 527,
+      "highlight": false
+    },
+    {
+      "text": "silent, dark",
+      "startFrame": 527,
+      "endFrame": 542,
+      "highlight": false
+    },
+    {
+      "text": "hallway.",
+      "startFrame": 542,
+      "endFrame": 553,
+      "highlight": false
+    },
+    {
+      "text": "From the",
+      "startFrame": 555,
+      "endFrame": 565,
+      "highlight": false
+    },
+    {
+      "text": "top of",
+      "startFrame": 565,
+      "endFrame": 573,
+      "highlight": false
+    },
+    {
+      "text": "the dark stairs,",
+      "startFrame": 573,
+      "endFrame": 593,
+      "highlight": false
+    },
+    {
+      "text": "his mom's voice",
+      "startFrame": 593,
+      "endFrame": 613,
+      "highlight": false
+    },
+    {
+      "text": "called down.",
+      "startFrame": 613,
+      "endFrame": 629,
+      "highlight": false
+    },
+    {
+      "text": "Ethan! Did",
+      "startFrame": 631,
+      "endFrame": 644,
+      "highlight": false
+    },
+    {
+      "text": "you count",
+      "startFrame": 644,
+      "endFrame": 655,
+      "highlight": false
+    },
+    {
+      "text": "the windows",
+      "startFrame": 655,
+      "endFrame": 668,
+      "highlight": false
+    },
+    {
+      "text": "before coming",
+      "startFrame": 668,
+      "endFrame": 685,
+      "highlight": false
+    },
+    {
+      "text": "inside?",
+      "startFrame": 685,
+      "endFrame": 694,
+      "highlight": false
+    },
+    {
+      "text": "Yeah Mom!",
+      "startFrame": 697,
+      "endFrame": 709,
+      "highlight": false
+    },
+    {
+      "text": "Only four!",
+      "startFrame": 709,
+      "endFrame": 723,
+      "highlight": false
+    },
+    {
+      "text": "I am",
+      "startFrame": 723,
+      "endFrame": 728,
+      "highlight": false
+    },
+    {
+      "text": "locking the",
+      "startFrame": 728,
+      "endFrame": 744,
+      "highlight": false
+    },
+    {
+      "text": "door now!",
+      "startFrame": 744,
+      "endFrame": 757,
+      "highlight": false
+    },
+    {
+      "text": "Then his",
+      "startFrame": 759,
+      "endFrame": 771,
+      "highlight": false
+    },
+    {
+      "text": "phone buzzed",
+      "startFrame": 771,
+      "endFrame": 789,
+      "highlight": false
+    },
+    {
+      "text": "violently on",
+      "startFrame": 789,
+      "endFrame": 808,
+      "highlight": false
+    },
+    {
+      "text": "the table. Caller",
+      "startFrame": 808,
+      "endFrame": 833,
+      "highlight": false
+    },
+    {
+      "text": "ID:",
+      "startFrame": 833,
+      "endFrame": 838,
+      "highlight": true
+    },
+    {
+      "text": "MOM.",
+      "startFrame": 838,
+      "endFrame": 845,
+      "highlight": true
+    },
+    {
+      "text": "ETHAN!",
+      "startFrame": 847,
+      "endFrame": 856,
+      "highlight": true
+    },
+    {
+      "text": "DO",
+      "startFrame": 856,
+      "endFrame": 859,
+      "highlight": true
+    },
+    {
+      "text": "NOT",
+      "startFrame": 859,
+      "endFrame": 864,
+      "highlight": true
+    },
+    {
+      "text": "GO",
+      "startFrame": 864,
+      "endFrame": 867,
+      "highlight": true
+    },
+    {
+      "text": "INSIDE!",
+      "startFrame": 867,
+      "endFrame": 878,
+      "highlight": true
+    },
+    {
+      "text": "I am",
+      "startFrame": 878,
+      "endFrame": 882,
+      "highlight": false
+    },
+    {
+      "text": "still at",
+      "startFrame": 882,
+      "endFrame": 893,
+      "highlight": false
+    },
+    {
+      "text": "the grocery",
+      "startFrame": 893,
+      "endFrame": 909,
+      "highlight": false
+    },
+    {
+      "text": "store!",
+      "startFrame": 909,
+      "endFrame": 918,
+      "highlight": false
+    },
+    {
+      "text": "Wait, if",
+      "startFrame": 920,
+      "endFrame": 929,
+      "highlight": false
+    },
+    {
+      "text": "you are",
+      "startFrame": 929,
+      "endFrame": 936,
+      "highlight": false
+    },
+    {
+      "text": "outside, then",
+      "startFrame": 936,
+      "endFrame": 951,
+      "highlight": false
+    },
+    {
+      "text": "WHO",
+      "startFrame": 951,
+      "endFrame": 954,
+      "highlight": true
+    },
+    {
+      "text": "is upstairs?!",
+      "startFrame": 954,
+      "endFrame": 969,
+      "highlight": false
+    },
+    {
+      "text": "Run, Ethan!",
+      "startFrame": 971,
+      "endFrame": 987,
+      "highlight": false
+    },
+    {
+      "text": "Our house",
+      "startFrame": 987,
+      "endFrame": 999,
+      "highlight": false
+    },
+    {
+      "text": "only",
+      "startFrame": 999,
+      "endFrame": 1005,
+      "highlight": false
+    },
+    {
+      "text": "EVER",
+      "startFrame": 1005,
+      "endFrame": 1011,
+      "highlight": true
+    },
+    {
+      "text": "had",
+      "startFrame": 1011,
+      "endFrame": 1015,
+      "highlight": false
+    },
+    {
+      "text": "THREE",
+      "startFrame": 1015,
+      "endFrame": 1023,
+      "highlight": true
+    },
+    {
+      "text": "windows!",
+      "startFrame": 1023,
+      "endFrame": 1035,
+      "highlight": false
+    },
+    {
+      "text": "Outside, the",
+      "startFrame": 1037,
+      "endFrame": 1053,
+      "highlight": false
+    },
+    {
+      "text": "fourth window",
+      "startFrame": 1053,
+      "endFrame": 1072,
+      "highlight": false
+    },
+    {
+      "text": "glowed bright",
+      "startFrame": 1072,
+      "endFrame": 1090,
+      "highlight": false
+    },
+    {
+      "text": "yellow, and",
+      "startFrame": 1090,
+      "endFrame": 1105,
+      "highlight": false
+    },
+    {
+      "text": "a tall shadow",
+      "startFrame": 1105,
+      "endFrame": 1121,
+      "highlight": false
+    },
+    {
+      "text": "slowly waved",
+      "startFrame": 1121,
+      "endFrame": 1138,
+      "highlight": false
+    },
+    {
+      "text": "goodbye.",
+      "startFrame": 1138,
+      "endFrame": 1150,
+      "highlight": false
+    },
+    {
+      "text": "In this town,",
+      "startFrame": 1152,
+      "endFrame": 1169,
+      "highlight": false
+    },
+    {
+      "text": "always remember",
+      "startFrame": 1169,
+      "endFrame": 1189,
+      "highlight": false
+    },
+    {
+      "text": "how many",
+      "startFrame": 1189,
+      "endFrame": 1200,
+      "highlight": false
+    },
+    {
+      "text": "windows your",
+      "startFrame": 1200,
+      "endFrame": 1216,
+      "highlight": false
+    },
+    {
+      "text": "house",
+      "startFrame": 1216,
+      "endFrame": 1223,
+      "highlight": false
+    },
+    {
+      "text": "REALLY",
+      "startFrame": 1223,
+      "endFrame": 1232,
+      "highlight": true
+    },
+    {
+      "text": "has.",
+      "startFrame": 1232,
+      "endFrame": 1238,
+      "highlight": false
+    }
+  ]
+}

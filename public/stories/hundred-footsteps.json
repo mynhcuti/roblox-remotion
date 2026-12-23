@@ -1,0 +1,210 @@
+{
+  "title": "100 Footsteps a Day",
+  "slug": "hundred-footsteps",
+  "series": "In This Town",
+  "idea": "In this town, everyone only gets 100 footsteps a day—step 101 locks your legs until sunrise. MrBeast rolls down the boulevard on an office chair, Bacon leaps across blocks, while Mom (Mimi) comes home every night with 1 red bar blinking on her heels. When Huss freezes in a busy sunset intersection in front of a speeding truck and Builderman refuses to spend his 99th step, Mimi burns her final step knocking Huss to safety and freezes solid—revealing she secretly transferred 30 of her daily steps under Huss's heel every morning.",
+  "genre": "emotional",
+  "targetSeconds": 58,
+  "ttsPreset": "natural",
+  "captionStyle": "viral_red",
+  "voice": "am_adam",
+  "baseSpeed": 1.07,
+  "pitchSpeedFactor": 1.14,
+  "bgmFile": null,
+  "needsReview": false,
+  "reviewReason": null,
+  "voiceProfiles": {
+    "huss":       { "voice": "am_adam",    "baseSpeed": 1.07, "pitchFactor": 1.14 },
+    "mom":        { "voice": "af_heart",   "baseSpeed": 0.99, "pitchFactor": 1.05 },
+    "mrbeast":    { "voice": "am_michael", "baseSpeed": 1.09, "pitchFactor": 1.05 },
+    "bacon":      { "voice": "am_puck",    "baseSpeed": 1.12, "pitchFactor": 1.08 },
+    "builderman": { "voice": "bm_george",  "baseSpeed": 1.06, "pitchFactor": 1.02 }
+  },
+  "roles": [
+    { "id": "protagonist", "label": "Huss" },
+    { "id": "mom",         "label": "Mom (Mimi)" },
+    { "id": "mrbeast",     "label": "MrBeast (Chair Flexer)" },
+    { "id": "bacon",       "label": "Bacon (Mega Jumper)" },
+    { "id": "builderman",  "label": "Builderman (99-Step Bystander)" },
+    { "id": "sakura",      "label": "Sakura (Skater)" },
+    { "id": "ethan",       "label": "Ethan (101st-Step Statue)" },
+    { "id": "kelly",       "label": "Kelly (Street Witness)" }
+  ],
+  "castAssignments": {
+    "protagonist": { "kind": "huss" },
+    "mom": {
+      "kind": "imported",
+      "jobId": "mf-1797184548297-642594",
+      "robloxId": "8175275955",
+      "name": "Mimi",
+      "glbPath": "assets/imported-avatars/mf-1797184548297-642594/model.glb"
+    },
+    "mrbeast": {
+      "kind": "imported",
+      "jobId": "mf-craft-mrbeast",
+      "robloxId": "111843955668344",
+      "name": "MrBeast",
+      "glbPath": "assets/imported-avatars/mf-craft-mrbeast/model.glb"
+    },
+    "bacon": {
+      "kind": "imported",
+      "jobId": "mf-1797173430274-1cfc6e",
+      "robloxId": "3546110976",
+      "name": "Bacon",
+      "glbPath": "assets/imported-avatars/mf-1797173430274-1cfc6e/model.glb"
+    },
+    "builderman": {
+      "kind": "imported",
+      "jobId": "mf-1797169488473-894c75",
+      "robloxId": "156",
+      "name": "builderman",
+      "glbPath": "assets/imported-avatars/mf-1797169488473-894c75/model.glb"
+    },
+    "sakura": {
+      "kind": "imported",
+      "jobId": "mf-1797173206554-7db398",
+      "robloxId": "5763563692",
+      "name": "Sakura",
+      "glbPath": "assets/imported-avatars/mf-1797173206554-7db398/model.glb"
+    },
+    "ethan": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797220234375-c21ea4",
+      "robloxId": "140056807520672",
+      "name": "Ethan",
+      "glbPath": "assets/imported-avatars/mf-craft-1797220234375-c21ea4/model.glb"
+    },
+    "kelly": {
+      "kind": "imported",
+      "jobId": "mf-1797173977429-63731f",
+      "robloxId": "3804221657",
+      "name": "Kelly",
+      "glbPath": "assets/imported-avatars/mf-1797173977429-63731f/model.glb"
+    }
+  },
+  "beats": [
+    {
+      "id": "b01_hook",
+      "scene": "hook",
+      "speaker": "huss",
+      "gapAfterSec": 0.22,
+      "text": "Bro just took step one hundred and ONE! [pause:0.14] In this town, you get ONE hundred footsteps a day—cross it, and your legs LOCK until sunrise!",
+      "sfx": "freeze_clunk",
+      "sfxDelaySec": 0.15
+    },
+    {
+      "id": "b02_mrbeast_flex",
+      "scene": "world",
+      "speaker": "mrbeast",
+      "gapAfterSec": 0.18,
+      "text": "Walking is for broke people, Huss! Zero steps spent all morning!",
+      "sfx": "chair_roll",
+      "sfxDelaySec": 0.1
+    },
+    {
+      "id": "b03_bacon_jump",
+      "scene": "world",
+      "speaker": "bacon",
+      "gapAfterSec": 0.25,
+      "text": "Amateur! One mega-leap counts as ONE step! Watch the form!",
+      "sfx": "jump_boing",
+      "sfxDelaySec": 0.35
+    },
+    {
+      "id": "b04_kitchen_question",
+      "scene": "home",
+      "speaker": "huss",
+      "gapAfterSec": 0.18,
+      "text": "Everyone hoards steps like gold... except my mom. [pause:0.16] Mom?! How are you blinking RED before dinner?!",
+      "sfx": "warn_beep",
+      "sfxDelaySec": 2.35
+    },
+    {
+      "id": "b05_mom_kitchen",
+      "scene": "home",
+      "speaker": "mom",
+      "gapAfterSec": 0.32,
+      "text": "[softly] Just took the long way home, kiddo. [pause:0.15] Keep your shoes laced tight, okay?"
+    },
+    {
+      "id": "b06_avenue_freeze",
+      "scene": "climax",
+      "speaker": "huss",
+      "gapAfterSec": 0.16,
+      "text": "[shouting] Next sunset, I chased my ball into the avenue—and my heels went DEAD!",
+      "sfx": "freeze_clunk",
+      "sfxDelaySec": 2.2
+    },
+    {
+      "id": "b07_huss_screams",
+      "scene": "climax",
+      "speaker": "huss",
+      "gapAfterSec": 0.14,
+      "text": "[shouting] HEY! TRUCK! SOMEBODY PULL ME BACK!",
+      "sfx": "truck_horn",
+      "sfxDelaySec": 0.15
+    },
+    {
+      "id": "b08_builderman_refuses",
+      "scene": "climax",
+      "speaker": "builderman",
+      "gapAfterSec": 0.14,
+      "text": "[shouting] Sorry kid, I'm on ninety-nine! One more step and we BOTH freeze out there!"
+    },
+    {
+      "id": "b09_mom_sprints",
+      "scene": "climax",
+      "speaker": "mom",
+      "gapAfterSec": 0.10,
+      "text": "[shouting] HUSS! HANG ON!"
+    },
+    {
+      "id": "b10_shove_impact",
+      "scene": "climax",
+      "speaker": "huss",
+      "gapAfterSec": 0.35,
+      "text": "[shouting] She slammed me clear onto the curb— MOM, JUMP!",
+      "sfx": "brake_screech",
+      "sfxDelaySec": 0.45
+    },
+    {
+      "id": "b11_mom_locks",
+      "scene": "climax",
+      "speaker": "huss",
+      "gapAfterSec": 0.42,
+      "text": "[quiet] Step one hundred. [pause:0.22] Her legs locked solid inches from the bumper.",
+      "sfx": "freeze_clunk",
+      "sfxDelaySec": 0.18
+    },
+    {
+      "id": "b12_crawl_reveal",
+      "scene": "twist",
+      "speaker": "huss",
+      "gapAfterSec": 0.32,
+      "text": "[slowly] When I crawled back to hold her hand... I spotted a brass chip clipped under MY heel."
+    },
+    {
+      "id": "b13_heel_truth",
+      "scene": "twist",
+      "speaker": "huss",
+      "gapAfterSec": 0.40,
+      "text": "[quiet] She never took the long way. [pause:0.28] Every morning, she transferred thirty of her steps... to me."
+    },
+    {
+      "id": "b14_dawn_mom",
+      "scene": "finale",
+      "speaker": "mom",
+      "gapAfterSec": 0.22,
+      "text": "[softly] Sunrise, sleepyhead... told you to save a few for the way home.",
+      "sfx": "dawn_chime",
+      "sfxDelaySec": 0.12
+    },
+    {
+      "id": "b15_outro",
+      "scene": "finale",
+      "speaker": "huss",
+      "gapAfterSec": 0.4,
+      "text": "[calm] I never let her walk home low again."
+    }
+  ]
+}

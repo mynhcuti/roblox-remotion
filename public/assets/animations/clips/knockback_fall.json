@@ -1,0 +1,201 @@
+{
+  "id": "knockback_fall",
+  "name": "Knockback Fall",
+  "labelVi": "Ngã văng",
+  "loop": false,
+  "durationSec": 1.35,
+  "keyframes": [
+    {
+      "t": 0,
+      "ease": "Out",
+      "contact": "ground",
+      "torsoPos": [
+        0,
+        0,
+        0
+      ],
+      "torsoRot": [
+        0,
+        0,
+        0
+      ],
+      "neckRot": [
+        0,
+        0,
+        0
+      ],
+      "leftShoulderRot": [
+        0,
+        0,
+        10
+      ],
+      "rightShoulderRot": [
+        0,
+        0,
+        -10
+      ],
+      "leftElbowX": -12,
+      "rightElbowX": -12,
+      "leftHipRot": [
+        0,
+        0,
+        0
+      ],
+      "rightHipRot": [
+        0,
+        0,
+        0
+      ],
+      "leftKneeX": 8,
+      "rightKneeX": 8
+    },
+    {
+      "t": 0.25,
+      "ease": "Out",
+      "contact": "air",
+      "torsoPos": [
+        0,
+        0.35,
+        -0.55
+      ],
+      "torsoRot": [
+        -38,
+        0,
+        6
+      ],
+      "neckRot": [
+        -24,
+        0,
+        0
+      ],
+      "leftShoulderRot": [
+        -110,
+        0,
+        38
+      ],
+      "rightShoulderRot": [
+        -115,
+        0,
+        -42
+      ],
+      "leftElbowX": -25,
+      "rightElbowX": -25,
+      "leftHipRot": [
+        -32,
+        0,
+        10
+      ],
+      "rightHipRot": [
+        -24,
+        0,
+        -12
+      ],
+      "leftKneeX": 28,
+      "rightKneeX": 24
+    },
+    {
+      "t": 0.62,
+      "ease": "In",
+      "contact": "ground",
+      "torsoPos": [
+        0,
+        -2.35,
+        -1.25
+      ],
+      "torsoRot": [
+        -88,
+        0,
+        4
+      ],
+      "neckRot": [
+        18,
+        0,
+        0
+      ],
+      "leftShoulderRot": [
+        -24,
+        0,
+        52
+      ],
+      "rightShoulderRot": [
+        -18,
+        0,
+        -56
+      ],
+      "leftElbowX": -18,
+      "rightElbowX": -22,
+      "leftHipRot": [
+        12,
+        0,
+        14
+      ],
+      "rightHipRot": [
+        8,
+        0,
+        -16
+      ],
+      "leftKneeX": 16,
+      "rightKneeX": 12
+    },
+    {
+      "t": 0.78,
+      "ease": "Out",
+      "contact": "ground",
+      "torsoPos": [
+        0,
+        -2.18,
+        -1.3
+      ],
+      "torsoRot": [
+        -82,
+        0,
+        4
+      ],
+      "neckRot": [
+        12,
+        12,
+        0
+      ],
+      "leftShoulderRot": [
+        -34,
+        0,
+        46
+      ],
+      "rightShoulderRot": [
+        -28,
+        0,
+        -50
+      ]
+    },
+    {
+      "t": 1.35,
+      "ease": "InOut",
+      "contact": "ground",
+      "torsoPos": [
+        0,
+        -2.35,
+        -1.3
+      ],
+      "torsoRot": [
+        -88,
+        0,
+        4
+      ],
+      "neckRot": [
+        14,
+        -10,
+        0
+      ],
+      "leftShoulderRot": [
+        -20,
+        0,
+        54
+      ],
+      "rightShoulderRot": [
+        -16,
+        0,
+        -58
+      ]
+    }
+  ]
+}

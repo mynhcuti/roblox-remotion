@@ -1,0 +1,114 @@
+{
+  "slug": "flood-4",
+  "targetSeconds": 90,
+  "voiceProfiles": {
+    "huss": {
+      "voice": "am_fenrir",
+      "pitchFactor": 1.14
+    },
+    "mimi": {
+      "voice": "af_heart",
+      "pitchFactor": 1.06
+    },
+    "ethan": {
+      "voice": "bm_george",
+      "pitchFactor": 1.16
+    },
+    "ryan": {
+      "voice": "am_michael",
+      "pitchFactor": 1.08
+    }
+  },
+  "beats": [
+    {
+      "id": "4-0",
+      "targetSec": 0.4,
+      "speaker": "ethan",
+      "text": "Stand back. I'm coming through the little window."
+    },
+    {
+      "id": "4-1",
+      "targetSec": 6,
+      "speaker": "mimi",
+      "text": "Give me your hand. Easy. Sit in the middle."
+    },
+    {
+      "id": "4-2",
+      "targetSec": 13,
+      "speaker": "ethan",
+      "text": "I got the book. The teachers think everybody's out. I counted four missing."
+    },
+    {
+      "id": "4-3",
+      "targetSec": 21,
+      "speaker": "huss",
+      "text": "Please tell me that includes us."
+    },
+    {
+      "id": "4-4",
+      "targetSec": 25,
+      "speaker": "ethan",
+      "text": "It does. Why's my seat getting wet?"
+    },
+    {
+      "id": "4-5",
+      "targetSec": 30,
+      "speaker": "narrator",
+      "text": "A seam opened between the mats. The knot held. The foam around it didn't."
+    },
+    {
+      "id": "4-6",
+      "targetSec": 38,
+      "speaker": "mimi",
+      "text": "Throw my bag over. Hurry!"
+    },
+    {
+      "id": "4-7",
+      "targetSec": 43,
+      "speaker": "narrator",
+      "text": "For one second the raft came up. Then cold water spilled over the front again."
+    },
+    {
+      "id": "4-8",
+      "targetSec": 51,
+      "speaker": "huss",
+      "text": "There's a ledge by the science lab. Get me close."
+    },
+    {
+      "id": "4-9",
+      "targetSec": 57,
+      "speaker": "mimi",
+      "text": "And then what?"
+    },
+    {
+      "id": "4-10",
+      "targetSec": 61,
+      "speaker": "huss",
+      "text": "I'll swim around to the stairs. You two go ahead."
+    },
+    {
+      "id": "4-11",
+      "targetSec": 67,
+      "speaker": "ethan",
+      "text": "Huss, I was at the pool yesterday. You didn't even get in."
+    },
+    {
+      "id": "4-12",
+      "targetSec": 74,
+      "speaker": "huss",
+      "text": "You promised."
+    },
+    {
+      "id": "4-13",
+      "targetSec": 78,
+      "speaker": "narrator",
+      "text": "Ethan went quiet. Huss stepped onto the ledge and pushed them away."
+    },
+    {
+      "id": "4-14",
+      "targetSec": 85,
+      "speaker": "mimi",
+      "text": "We'll meet you at the top!"
+    }
+  ]
+}

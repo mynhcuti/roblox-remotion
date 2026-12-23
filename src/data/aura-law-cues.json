@@ -1,0 +1,1669 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 98.81,
+  "durationInFrames": 2965,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, aura farming is strictly illegal, and nobody is allowed to be cooler than the Mayor.",
+      "startFrame": 5,
+      "endFrame": 121,
+      "startSec": 0.16,
+      "endSec": 4.018
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "mayor",
+      "text": "If the Town Hall Aura Meter passes ONE HUNDRED, you get executed on the spot!",
+      "startFrame": 123,
+      "endFrame": 222,
+      "startSec": 4.093,
+      "endSec": 7.393
+    },
+    {
+      "id": "world_seals",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "To enforce it, he hired an elite squad of Navy SEALs... plus one actual literal seal.",
+      "startFrame": 224,
+      "endFrame": 332,
+      "startSec": 7.468,
+      "endSec": 11.08
+    },
+    {
+      "id": "world_explosion_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "First rule: if something explodes behind you, you MUST turn around and scream in terror.",
+      "startFrame": 335,
+      "endFrame": 436,
+      "startSec": 11.155,
+      "endSec": 14.523
+    },
+    {
+      "id": "world_explosion_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "If you do NOT look at an explosion and just walk away, you get shot\u2014because only cool guys ignore explosions.",
+      "startFrame": 438,
+      "endFrame": 577,
+      "startSec": 14.598,
+      "endSec": 19.229
+    },
+    {
+      "id": "world_bottle",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Bottle flips are banned too\u2014land one upright and your aura spikes straight into the red zone.",
+      "startFrame": 579,
+      "endFrame": 692,
+      "startSec": 19.304,
+      "endSec": 23.059
+    },
+    {
+      "id": "world_shades",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Wearing sunglasses indoors? Instant arrest\u2014unless you are the Mayor flexing on camera.",
+      "startFrame": 694,
+      "endFrame": 805,
+      "startSec": 23.134,
+      "endSec": 26.831
+    },
+    {
+      "id": "world_lean",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Even leaning casually against a brick wall will get the Seal Squad called on your whole block.",
+      "startFrame": 807,
+      "endFrame": 917,
+      "startSec": 26.906,
+      "endSec": 30.58
+    },
+    {
+      "id": "world_dork",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "So every citizen acts like a clumsy dork all day just to stay safely under thirty aura.",
+      "startFrame": 920,
+      "endFrame": 1035,
+      "startSec": 30.655,
+      "endSec": 34.497
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Meanwhile, I was just walking home, trying my hardest to look completely uncool and invisible.",
+      "startFrame": 1037,
+      "endFrame": 1150,
+      "startSec": 34.572,
+      "endSec": 38.339
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Then a massive grill exploded right behind me while I was zoning out thinking about dinner.",
+      "startFrame": 1152,
+      "endFrame": 1260,
+      "startSec": 38.414,
+      "endSec": 41.995
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "I did not even flinch\u2014I just kept casually strolling forward with my hands in my pockets!",
+      "startFrame": 1262,
+      "endFrame": 1373,
+      "startSec": 42.07,
+      "endSec": 45.773
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "BEEP! BEEP! The Town Hall Aura Meter slammed straight past ONE HUNDRED into red alert!",
+      "startFrame": 1375,
+      "endFrame": 1481,
+      "startSec": 45.848,
+      "endSec": 49.376
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "seal_leader",
+      "text": "TARGET SPOTTED! He did not look at the explosion! Take him DOWN!",
+      "startFrame": 1484,
+      "endFrame": 1556,
+      "startSec": 49.451,
+      "endSec": 51.879
+    },
+    {
+      "id": "climax_3",
+      "scene": "climax",
+      "speaker": "me",
+      "text": "WAIT! I was not aura farming, I swear\u2014my music was just way too loud!",
+      "startFrame": 1559,
+      "endFrame": 1648,
+      "startSec": 51.954,
+      "endSec": 54.95
+    },
+    {
+      "id": "climax_4",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "I sprinted across the plaza, tripped on the steps, and crashed straight through a hidden trapdoor under City Hall!",
+      "startFrame": 1651,
+      "endFrame": 1771,
+      "startSec": 55.025,
+      "endSec": 59.03
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "seal_leader",
+      "text": "Get down there! Surround him\u2014wait... what IS this place?!",
+      "startFrame": 1773,
+      "endFrame": 1832,
+      "startSec": 59.105,
+      "endSec": 61.057
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "We landed inside a giant underground lab humming with glowing blue tubes wired to the Aura Meter!",
+      "startFrame": 1834,
+      "endFrame": 1951,
+      "startSec": 61.132,
+      "endSec": 65.038
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "me",
+      "text": "Hold on! This machine is draining EVERYONE'S aura and pumping it straight into ONE person!",
+      "startFrame": 1953,
+      "endFrame": 2057,
+      "startSec": 65.113,
+      "endSec": 68.563
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "HEY! Get out of my secret aura farm! Nobody touches my coolness supply!",
+      "startFrame": 2059,
+      "endFrame": 2150,
+      "startSec": 68.638,
+      "endSec": 71.68
+    },
+    {
+      "id": "twist_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Before the SEALs could move, I grabbed the giant REVERSE lever and yanked it all the way down!",
+      "startFrame": 2153,
+      "endFrame": 2259,
+      "startSec": 71.755,
+      "endSec": 75.305
+    },
+    {
+      "id": "twist_6",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Every stolen aura point blasted straight OUT of the Mayor, knocking his cool shades right onto the floor!",
+      "startFrame": 2261,
+      "endFrame": 2386,
+      "startSec": 75.38,
+      "endSec": 79.529
+    },
+    {
+      "id": "twist_7",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Without the machine, the Mayor dropped to NEGATIVE FIVE HUNDRED aura\u2014just a terrified fraud!",
+      "startFrame": 2388,
+      "endFrame": 2499,
+      "startSec": 79.604,
+      "endSec": 83.308
+    },
+    {
+      "id": "twist_8",
+      "scene": "twist",
+      "speaker": "seal_leader",
+      "text": "You were stealing OUR aura this whole time?! Squad, arrest the Mayor right now!",
+      "startFrame": 2501,
+      "endFrame": 2587,
+      "startSec": 83.383,
+      "endSec": 86.224
+    },
+    {
+      "id": "twist_9",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Then the Aura Meter scanned for the town's coolest citizen\u2014and locked straight onto the ACTUAL SEAL!",
+      "startFrame": 2589,
+      "endFrame": 2703,
+      "startSec": 86.299,
+      "endSec": 90.104
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "me",
+      "text": "Honestly? I am not even mad\u2014he is way cooler than the last guy.",
+      "startFrame": 2705,
+      "endFrame": 2786,
+      "startSec": 90.179,
+      "endSec": 92.878
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Now aura farming is legal again, the ex-Mayor is behind bars, and Mayor Seal rules the coolest town on Earth!",
+      "startFrame": 2789,
+      "endFrame": 2938,
+      "startSec": 92.953,
+      "endSec": 97.935
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 21,
+      "highlight": false
+    },
+    {
+      "text": "aura farming",
+      "startFrame": 21,
+      "endFrame": 36,
+      "highlight": false
+    },
+    {
+      "text": "is strictly",
+      "startFrame": 36,
+      "endFrame": 51,
+      "highlight": false
+    },
+    {
+      "text": "illegal, and",
+      "startFrame": 51,
+      "endFrame": 66,
+      "highlight": false
+    },
+    {
+      "text": "nobody is",
+      "startFrame": 66,
+      "endFrame": 78,
+      "highlight": false
+    },
+    {
+      "text": "allowed to",
+      "startFrame": 78,
+      "endFrame": 91,
+      "highlight": false
+    },
+    {
+      "text": "be cooler",
+      "startFrame": 91,
+      "endFrame": 102,
+      "highlight": false
+    },
+    {
+      "text": "than the",
+      "startFrame": 102,
+      "endFrame": 112,
+      "highlight": false
+    },
+    {
+      "text": "Mayor.",
+      "startFrame": 112,
+      "endFrame": 121,
+      "highlight": false
+    },
+    {
+      "text": "If the",
+      "startFrame": 123,
+      "endFrame": 131,
+      "highlight": false
+    },
+    {
+      "text": "Town Hall",
+      "startFrame": 131,
+      "endFrame": 143,
+      "highlight": false
+    },
+    {
+      "text": "Aura Meter",
+      "startFrame": 143,
+      "endFrame": 157,
+      "highlight": false
+    },
+    {
+      "text": "passes",
+      "startFrame": 157,
+      "endFrame": 167,
+      "highlight": false
+    },
+    {
+      "text": "ONE",
+      "startFrame": 167,
+      "endFrame": 172,
+      "highlight": true
+    },
+    {
+      "text": "HUNDRED,",
+      "startFrame": 172,
+      "endFrame": 184,
+      "highlight": true
+    },
+    {
+      "text": "you get",
+      "startFrame": 184,
+      "endFrame": 194,
+      "highlight": false
+    },
+    {
+      "text": "executed on",
+      "startFrame": 194,
+      "endFrame": 209,
+      "highlight": false
+    },
+    {
+      "text": "the spot!",
+      "startFrame": 209,
+      "endFrame": 222,
+      "highlight": false
+    },
+    {
+      "text": "To enforce it,",
+      "startFrame": 224,
+      "endFrame": 243,
+      "highlight": false
+    },
+    {
+      "text": "he hired",
+      "startFrame": 243,
+      "endFrame": 253,
+      "highlight": false
+    },
+    {
+      "text": "an elite squad",
+      "startFrame": 253,
+      "endFrame": 272,
+      "highlight": false
+    },
+    {
+      "text": "of Navy SEALs...",
+      "startFrame": 272,
+      "endFrame": 294,
+      "highlight": false
+    },
+    {
+      "text": "plus one",
+      "startFrame": 294,
+      "endFrame": 305,
+      "highlight": false
+    },
+    {
+      "text": "actual literal",
+      "startFrame": 305,
+      "endFrame": 325,
+      "highlight": false
+    },
+    {
+      "text": "seal.",
+      "startFrame": 325,
+      "endFrame": 332,
+      "highlight": false
+    },
+    {
+      "text": "First rule:",
+      "startFrame": 335,
+      "endFrame": 348,
+      "highlight": false
+    },
+    {
+      "text": "if something",
+      "startFrame": 348,
+      "endFrame": 363,
+      "highlight": false
+    },
+    {
+      "text": "explodes behind",
+      "startFrame": 363,
+      "endFrame": 382,
+      "highlight": false
+    },
+    {
+      "text": "you, you",
+      "startFrame": 382,
+      "endFrame": 392,
+      "highlight": false
+    },
+    {
+      "text": "MUST",
+      "startFrame": 392,
+      "endFrame": 397,
+      "highlight": true
+    },
+    {
+      "text": "turn around",
+      "startFrame": 397,
+      "endFrame": 411,
+      "highlight": false
+    },
+    {
+      "text": "and scream in",
+      "startFrame": 411,
+      "endFrame": 426,
+      "highlight": false
+    },
+    {
+      "text": "terror.",
+      "startFrame": 426,
+      "endFrame": 436,
+      "highlight": false
+    },
+    {
+      "text": "If you",
+      "startFrame": 438,
+      "endFrame": 446,
+      "highlight": false
+    },
+    {
+      "text": "do",
+      "startFrame": 446,
+      "endFrame": 449,
+      "highlight": false
+    },
+    {
+      "text": "NOT",
+      "startFrame": 449,
+      "endFrame": 454,
+      "highlight": true
+    },
+    {
+      "text": "look at",
+      "startFrame": 454,
+      "endFrame": 463,
+      "highlight": false
+    },
+    {
+      "text": "an explosion and",
+      "startFrame": 463,
+      "endFrame": 485,
+      "highlight": false
+    },
+    {
+      "text": "just walk",
+      "startFrame": 485,
+      "endFrame": 497,
+      "highlight": false
+    },
+    {
+      "text": "away, you",
+      "startFrame": 497,
+      "endFrame": 510,
+      "highlight": false
+    },
+    {
+      "text": "get shot",
+      "startFrame": 510,
+      "endFrame": 521,
+      "highlight": false
+    },
+    {
+      "text": "because only",
+      "startFrame": 521,
+      "endFrame": 538,
+      "highlight": false
+    },
+    {
+      "text": "cool guys",
+      "startFrame": 538,
+      "endFrame": 550,
+      "highlight": false
+    },
+    {
+      "text": "ignore",
+      "startFrame": 550,
+      "endFrame": 560,
+      "highlight": false
+    },
+    {
+      "text": "explosions.",
+      "startFrame": 560,
+      "endFrame": 577,
+      "highlight": false
+    },
+    {
+      "text": "Bottle flips",
+      "startFrame": 579,
+      "endFrame": 595,
+      "highlight": false
+    },
+    {
+      "text": "are banned too",
+      "startFrame": 595,
+      "endFrame": 613,
+      "highlight": false
+    },
+    {
+      "text": "land one",
+      "startFrame": 613,
+      "endFrame": 623,
+      "highlight": false
+    },
+    {
+      "text": "upright and",
+      "startFrame": 623,
+      "endFrame": 638,
+      "highlight": false
+    },
+    {
+      "text": "your aura",
+      "startFrame": 638,
+      "endFrame": 649,
+      "highlight": false
+    },
+    {
+      "text": "spikes straight",
+      "startFrame": 649,
+      "endFrame": 670,
+      "highlight": false
+    },
+    {
+      "text": "into the",
+      "startFrame": 670,
+      "endFrame": 680,
+      "highlight": false
+    },
+    {
+      "text": "red zone.",
+      "startFrame": 680,
+      "endFrame": 692,
+      "highlight": false
+    },
+    {
+      "text": "Wearing",
+      "startFrame": 694,
+      "endFrame": 705,
+      "highlight": false
+    },
+    {
+      "text": "sunglasses",
+      "startFrame": 705,
+      "endFrame": 720,
+      "highlight": false
+    },
+    {
+      "text": "indoors?",
+      "startFrame": 720,
+      "endFrame": 731,
+      "highlight": false
+    },
+    {
+      "text": "Instant arrest",
+      "startFrame": 731,
+      "endFrame": 751,
+      "highlight": false
+    },
+    {
+      "text": "unless you",
+      "startFrame": 751,
+      "endFrame": 764,
+      "highlight": false
+    },
+    {
+      "text": "are the Mayor",
+      "startFrame": 764,
+      "endFrame": 781,
+      "highlight": false
+    },
+    {
+      "text": "flexing on",
+      "startFrame": 781,
+      "endFrame": 794,
+      "highlight": false
+    },
+    {
+      "text": "camera.",
+      "startFrame": 794,
+      "endFrame": 805,
+      "highlight": false
+    },
+    {
+      "text": "Even leaning",
+      "startFrame": 807,
+      "endFrame": 823,
+      "highlight": false
+    },
+    {
+      "text": "casually",
+      "startFrame": 823,
+      "endFrame": 834,
+      "highlight": false
+    },
+    {
+      "text": "against a",
+      "startFrame": 834,
+      "endFrame": 845,
+      "highlight": false
+    },
+    {
+      "text": "brick wall",
+      "startFrame": 845,
+      "endFrame": 858,
+      "highlight": false
+    },
+    {
+      "text": "will get",
+      "startFrame": 858,
+      "endFrame": 868,
+      "highlight": false
+    },
+    {
+      "text": "the Seal Squad",
+      "startFrame": 868,
+      "endFrame": 885,
+      "highlight": false
+    },
+    {
+      "text": "called on",
+      "startFrame": 885,
+      "endFrame": 896,
+      "highlight": false
+    },
+    {
+      "text": "your whole",
+      "startFrame": 896,
+      "endFrame": 909,
+      "highlight": false
+    },
+    {
+      "text": "block.",
+      "startFrame": 909,
+      "endFrame": 917,
+      "highlight": false
+    },
+    {
+      "text": "So every",
+      "startFrame": 920,
+      "endFrame": 931,
+      "highlight": false
+    },
+    {
+      "text": "citizen acts",
+      "startFrame": 931,
+      "endFrame": 949,
+      "highlight": false
+    },
+    {
+      "text": "like a",
+      "startFrame": 949,
+      "endFrame": 957,
+      "highlight": false
+    },
+    {
+      "text": "clumsy dork",
+      "startFrame": 957,
+      "endFrame": 973,
+      "highlight": false
+    },
+    {
+      "text": "all day",
+      "startFrame": 973,
+      "endFrame": 983,
+      "highlight": false
+    },
+    {
+      "text": "just to",
+      "startFrame": 983,
+      "endFrame": 993,
+      "highlight": false
+    },
+    {
+      "text": "stay safely",
+      "startFrame": 993,
+      "endFrame": 1009,
+      "highlight": false
+    },
+    {
+      "text": "under thirty",
+      "startFrame": 1009,
+      "endFrame": 1027,
+      "highlight": false
+    },
+    {
+      "text": "aura.",
+      "startFrame": 1027,
+      "endFrame": 1035,
+      "highlight": false
+    },
+    {
+      "text": "Meanwhile, I",
+      "startFrame": 1037,
+      "endFrame": 1053,
+      "highlight": false
+    },
+    {
+      "text": "was just walking",
+      "startFrame": 1053,
+      "endFrame": 1072,
+      "highlight": false
+    },
+    {
+      "text": "home, trying",
+      "startFrame": 1072,
+      "endFrame": 1088,
+      "highlight": false
+    },
+    {
+      "text": "my hardest to",
+      "startFrame": 1088,
+      "endFrame": 1104,
+      "highlight": false
+    },
+    {
+      "text": "look completely",
+      "startFrame": 1104,
+      "endFrame": 1123,
+      "highlight": false
+    },
+    {
+      "text": "uncool and",
+      "startFrame": 1123,
+      "endFrame": 1136,
+      "highlight": false
+    },
+    {
+      "text": "invisible.",
+      "startFrame": 1136,
+      "endFrame": 1150,
+      "highlight": false
+    },
+    {
+      "text": "Then a",
+      "startFrame": 1152,
+      "endFrame": 1159,
+      "highlight": false
+    },
+    {
+      "text": "massive grill",
+      "startFrame": 1159,
+      "endFrame": 1176,
+      "highlight": false
+    },
+    {
+      "text": "exploded right",
+      "startFrame": 1176,
+      "endFrame": 1195,
+      "highlight": false
+    },
+    {
+      "text": "behind me",
+      "startFrame": 1195,
+      "endFrame": 1206,
+      "highlight": false
+    },
+    {
+      "text": "while I",
+      "startFrame": 1206,
+      "endFrame": 1215,
+      "highlight": false
+    },
+    {
+      "text": "was zoning out",
+      "startFrame": 1215,
+      "endFrame": 1232,
+      "highlight": false
+    },
+    {
+      "text": "thinking about",
+      "startFrame": 1232,
+      "endFrame": 1250,
+      "highlight": false
+    },
+    {
+      "text": "dinner.",
+      "startFrame": 1250,
+      "endFrame": 1260,
+      "highlight": false
+    },
+    {
+      "text": "I did",
+      "startFrame": 1262,
+      "endFrame": 1268,
+      "highlight": false
+    },
+    {
+      "text": "not even flinch",
+      "startFrame": 1268,
+      "endFrame": 1288,
+      "highlight": false
+    },
+    {
+      "text": "I just",
+      "startFrame": 1288,
+      "endFrame": 1296,
+      "highlight": false
+    },
+    {
+      "text": "kept casually",
+      "startFrame": 1296,
+      "endFrame": 1314,
+      "highlight": false
+    },
+    {
+      "text": "strolling",
+      "startFrame": 1314,
+      "endFrame": 1328,
+      "highlight": false
+    },
+    {
+      "text": "forward with",
+      "startFrame": 1328,
+      "endFrame": 1344,
+      "highlight": false
+    },
+    {
+      "text": "my hands in",
+      "startFrame": 1344,
+      "endFrame": 1358,
+      "highlight": false
+    },
+    {
+      "text": "my pockets!",
+      "startFrame": 1358,
+      "endFrame": 1373,
+      "highlight": false
+    },
+    {
+      "text": "BEEP!",
+      "startFrame": 1375,
+      "endFrame": 1383,
+      "highlight": true
+    },
+    {
+      "text": "BEEP!",
+      "startFrame": 1383,
+      "endFrame": 1390,
+      "highlight": true
+    },
+    {
+      "text": "The Town Hall",
+      "startFrame": 1390,
+      "endFrame": 1406,
+      "highlight": false
+    },
+    {
+      "text": "Aura Meter",
+      "startFrame": 1406,
+      "endFrame": 1420,
+      "highlight": false
+    },
+    {
+      "text": "slammed",
+      "startFrame": 1420,
+      "endFrame": 1430,
+      "highlight": false
+    },
+    {
+      "text": "straight past",
+      "startFrame": 1430,
+      "endFrame": 1447,
+      "highlight": false
+    },
+    {
+      "text": "ONE",
+      "startFrame": 1447,
+      "endFrame": 1452,
+      "highlight": true
+    },
+    {
+      "text": "HUNDRED",
+      "startFrame": 1452,
+      "endFrame": 1462,
+      "highlight": true
+    },
+    {
+      "text": "into red",
+      "startFrame": 1462,
+      "endFrame": 1472,
+      "highlight": false
+    },
+    {
+      "text": "alert!",
+      "startFrame": 1472,
+      "endFrame": 1481,
+      "highlight": false
+    },
+    {
+      "text": "TARGET",
+      "startFrame": 1484,
+      "endFrame": 1492,
+      "highlight": true
+    },
+    {
+      "text": "SPOTTED!",
+      "startFrame": 1492,
+      "endFrame": 1503,
+      "highlight": true
+    },
+    {
+      "text": "He did",
+      "startFrame": 1503,
+      "endFrame": 1510,
+      "highlight": false
+    },
+    {
+      "text": "not look at",
+      "startFrame": 1510,
+      "endFrame": 1522,
+      "highlight": false
+    },
+    {
+      "text": "the explosion!",
+      "startFrame": 1522,
+      "endFrame": 1540,
+      "highlight": false
+    },
+    {
+      "text": "Take him",
+      "startFrame": 1540,
+      "endFrame": 1549,
+      "highlight": false
+    },
+    {
+      "text": "DOWN!",
+      "startFrame": 1549,
+      "endFrame": 1556,
+      "highlight": true
+    },
+    {
+      "text": "WAIT!",
+      "startFrame": 1559,
+      "endFrame": 1567,
+      "highlight": true
+    },
+    {
+      "text": "I was",
+      "startFrame": 1567,
+      "endFrame": 1573,
+      "highlight": false
+    },
+    {
+      "text": "not aura farming,",
+      "startFrame": 1573,
+      "endFrame": 1598,
+      "highlight": false
+    },
+    {
+      "text": "I swear",
+      "startFrame": 1598,
+      "endFrame": 1608,
+      "highlight": false
+    },
+    {
+      "text": "my music was",
+      "startFrame": 1608,
+      "endFrame": 1624,
+      "highlight": false
+    },
+    {
+      "text": "just way",
+      "startFrame": 1624,
+      "endFrame": 1635,
+      "highlight": false
+    },
+    {
+      "text": "too loud!",
+      "startFrame": 1635,
+      "endFrame": 1648,
+      "highlight": false
+    },
+    {
+      "text": "I sprinted",
+      "startFrame": 1651,
+      "endFrame": 1662,
+      "highlight": false
+    },
+    {
+      "text": "across the",
+      "startFrame": 1662,
+      "endFrame": 1673,
+      "highlight": false
+    },
+    {
+      "text": "plaza, tripped",
+      "startFrame": 1673,
+      "endFrame": 1690,
+      "highlight": false
+    },
+    {
+      "text": "on the steps,",
+      "startFrame": 1690,
+      "endFrame": 1703,
+      "highlight": false
+    },
+    {
+      "text": "and crashed",
+      "startFrame": 1703,
+      "endFrame": 1716,
+      "highlight": false
+    },
+    {
+      "text": "straight",
+      "startFrame": 1716,
+      "endFrame": 1726,
+      "highlight": false
+    },
+    {
+      "text": "through a",
+      "startFrame": 1726,
+      "endFrame": 1736,
+      "highlight": false
+    },
+    {
+      "text": "hidden trapdoor",
+      "startFrame": 1736,
+      "endFrame": 1753,
+      "highlight": false
+    },
+    {
+      "text": "under City",
+      "startFrame": 1753,
+      "endFrame": 1765,
+      "highlight": false
+    },
+    {
+      "text": "Hall!",
+      "startFrame": 1765,
+      "endFrame": 1771,
+      "highlight": false
+    },
+    {
+      "text": "Get down",
+      "startFrame": 1773,
+      "endFrame": 1782,
+      "highlight": false
+    },
+    {
+      "text": "there! Surround",
+      "startFrame": 1782,
+      "endFrame": 1799,
+      "highlight": false
+    },
+    {
+      "text": "him wait...",
+      "startFrame": 1799,
+      "endFrame": 1811,
+      "highlight": false
+    },
+    {
+      "text": "what",
+      "startFrame": 1811,
+      "endFrame": 1816,
+      "highlight": false
+    },
+    {
+      "text": "IS",
+      "startFrame": 1816,
+      "endFrame": 1818,
+      "highlight": true
+    },
+    {
+      "text": "this place?!",
+      "startFrame": 1818,
+      "endFrame": 1832,
+      "highlight": false
+    },
+    {
+      "text": "We landed",
+      "startFrame": 1834,
+      "endFrame": 1846,
+      "highlight": false
+    },
+    {
+      "text": "inside a",
+      "startFrame": 1846,
+      "endFrame": 1856,
+      "highlight": false
+    },
+    {
+      "text": "giant",
+      "startFrame": 1856,
+      "endFrame": 1863,
+      "highlight": false
+    },
+    {
+      "text": "underground lab",
+      "startFrame": 1863,
+      "endFrame": 1883,
+      "highlight": false
+    },
+    {
+      "text": "humming with",
+      "startFrame": 1883,
+      "endFrame": 1899,
+      "highlight": false
+    },
+    {
+      "text": "glowing blue",
+      "startFrame": 1899,
+      "endFrame": 1915,
+      "highlight": false
+    },
+    {
+      "text": "tubes wired",
+      "startFrame": 1915,
+      "endFrame": 1929,
+      "highlight": false
+    },
+    {
+      "text": "to the Aura",
+      "startFrame": 1929,
+      "endFrame": 1942,
+      "highlight": false
+    },
+    {
+      "text": "Meter!",
+      "startFrame": 1942,
+      "endFrame": 1951,
+      "highlight": false
+    },
+    {
+      "text": "Hold on!",
+      "startFrame": 1953,
+      "endFrame": 1963,
+      "highlight": false
+    },
+    {
+      "text": "This machine",
+      "startFrame": 1963,
+      "endFrame": 1978,
+      "highlight": false
+    },
+    {
+      "text": "is draining",
+      "startFrame": 1978,
+      "endFrame": 1992,
+      "highlight": false
+    },
+    {
+      "text": "EVERYONE'S",
+      "startFrame": 1992,
+      "endFrame": 2005,
+      "highlight": true
+    },
+    {
+      "text": "aura and",
+      "startFrame": 2005,
+      "endFrame": 2015,
+      "highlight": false
+    },
+    {
+      "text": "pumping it",
+      "startFrame": 2015,
+      "endFrame": 2027,
+      "highlight": false
+    },
+    {
+      "text": "straight into",
+      "startFrame": 2027,
+      "endFrame": 2043,
+      "highlight": false
+    },
+    {
+      "text": "ONE",
+      "startFrame": 2043,
+      "endFrame": 2047,
+      "highlight": true
+    },
+    {
+      "text": "person!",
+      "startFrame": 2047,
+      "endFrame": 2057,
+      "highlight": false
+    },
+    {
+      "text": "HEY!",
+      "startFrame": 2059,
+      "endFrame": 2065,
+      "highlight": true
+    },
+    {
+      "text": "Get out",
+      "startFrame": 2065,
+      "endFrame": 2075,
+      "highlight": false
+    },
+    {
+      "text": "of my secret",
+      "startFrame": 2075,
+      "endFrame": 2090,
+      "highlight": false
+    },
+    {
+      "text": "aura farm!",
+      "startFrame": 2090,
+      "endFrame": 2104,
+      "highlight": false
+    },
+    {
+      "text": "Nobody touches",
+      "startFrame": 2104,
+      "endFrame": 2124,
+      "highlight": false
+    },
+    {
+      "text": "my coolness",
+      "startFrame": 2124,
+      "endFrame": 2140,
+      "highlight": false
+    },
+    {
+      "text": "supply!",
+      "startFrame": 2140,
+      "endFrame": 2150,
+      "highlight": false
+    },
+    {
+      "text": "Before the",
+      "startFrame": 2153,
+      "endFrame": 2165,
+      "highlight": false
+    },
+    {
+      "text": "SEALs could",
+      "startFrame": 2165,
+      "endFrame": 2179,
+      "highlight": false
+    },
+    {
+      "text": "move, I",
+      "startFrame": 2179,
+      "endFrame": 2187,
+      "highlight": false
+    },
+    {
+      "text": "grabbed the",
+      "startFrame": 2187,
+      "endFrame": 2201,
+      "highlight": false
+    },
+    {
+      "text": "giant",
+      "startFrame": 2201,
+      "endFrame": 2208,
+      "highlight": false
+    },
+    {
+      "text": "REVERSE",
+      "startFrame": 2208,
+      "endFrame": 2218,
+      "highlight": true
+    },
+    {
+      "text": "lever and",
+      "startFrame": 2218,
+      "endFrame": 2229,
+      "highlight": false
+    },
+    {
+      "text": "yanked it",
+      "startFrame": 2229,
+      "endFrame": 2240,
+      "highlight": false
+    },
+    {
+      "text": "all the",
+      "startFrame": 2240,
+      "endFrame": 2248,
+      "highlight": false
+    },
+    {
+      "text": "way down!",
+      "startFrame": 2248,
+      "endFrame": 2259,
+      "highlight": false
+    },
+    {
+      "text": "Every stolen",
+      "startFrame": 2261,
+      "endFrame": 2277,
+      "highlight": false
+    },
+    {
+      "text": "aura point",
+      "startFrame": 2277,
+      "endFrame": 2290,
+      "highlight": false
+    },
+    {
+      "text": "blasted",
+      "startFrame": 2290,
+      "endFrame": 2300,
+      "highlight": false
+    },
+    {
+      "text": "straight",
+      "startFrame": 2300,
+      "endFrame": 2311,
+      "highlight": false
+    },
+    {
+      "text": "OUT",
+      "startFrame": 2311,
+      "endFrame": 2315,
+      "highlight": true
+    },
+    {
+      "text": "of the Mayor,",
+      "startFrame": 2315,
+      "endFrame": 2331,
+      "highlight": false
+    },
+    {
+      "text": "knocking his",
+      "startFrame": 2331,
+      "endFrame": 2346,
+      "highlight": false
+    },
+    {
+      "text": "cool shades",
+      "startFrame": 2346,
+      "endFrame": 2360,
+      "highlight": false
+    },
+    {
+      "text": "right onto",
+      "startFrame": 2360,
+      "endFrame": 2373,
+      "highlight": false
+    },
+    {
+      "text": "the floor!",
+      "startFrame": 2373,
+      "endFrame": 2386,
+      "highlight": false
+    },
+    {
+      "text": "Without the",
+      "startFrame": 2388,
+      "endFrame": 2402,
+      "highlight": false
+    },
+    {
+      "text": "machine, the",
+      "startFrame": 2402,
+      "endFrame": 2418,
+      "highlight": false
+    },
+    {
+      "text": "Mayor dropped",
+      "startFrame": 2418,
+      "endFrame": 2435,
+      "highlight": false
+    },
+    {
+      "text": "to",
+      "startFrame": 2435,
+      "endFrame": 2438,
+      "highlight": false
+    },
+    {
+      "text": "NEGATIVE",
+      "startFrame": 2438,
+      "endFrame": 2449,
+      "highlight": true
+    },
+    {
+      "text": "FIVE",
+      "startFrame": 2449,
+      "endFrame": 2455,
+      "highlight": true
+    },
+    {
+      "text": "HUNDRED",
+      "startFrame": 2455,
+      "endFrame": 2465,
+      "highlight": true
+    },
+    {
+      "text": "aura just",
+      "startFrame": 2465,
+      "endFrame": 2476,
+      "highlight": false
+    },
+    {
+      "text": "a terrified",
+      "startFrame": 2476,
+      "endFrame": 2491,
+      "highlight": false
+    },
+    {
+      "text": "fraud!",
+      "startFrame": 2491,
+      "endFrame": 2499,
+      "highlight": false
+    },
+    {
+      "text": "You were",
+      "startFrame": 2501,
+      "endFrame": 2511,
+      "highlight": false
+    },
+    {
+      "text": "stealing",
+      "startFrame": 2511,
+      "endFrame": 2521,
+      "highlight": false
+    },
+    {
+      "text": "OUR",
+      "startFrame": 2521,
+      "endFrame": 2525,
+      "highlight": true
+    },
+    {
+      "text": "aura this",
+      "startFrame": 2525,
+      "endFrame": 2535,
+      "highlight": false
+    },
+    {
+      "text": "whole time?!",
+      "startFrame": 2535,
+      "endFrame": 2549,
+      "highlight": false
+    },
+    {
+      "text": "Squad, arrest",
+      "startFrame": 2549,
+      "endFrame": 2565,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor right",
+      "startFrame": 2565,
+      "endFrame": 2582,
+      "highlight": false
+    },
+    {
+      "text": "now!",
+      "startFrame": 2582,
+      "endFrame": 2587,
+      "highlight": false
+    },
+    {
+      "text": "Then the",
+      "startFrame": 2589,
+      "endFrame": 2598,
+      "highlight": false
+    },
+    {
+      "text": "Aura Meter",
+      "startFrame": 2598,
+      "endFrame": 2611,
+      "highlight": false
+    },
+    {
+      "text": "scanned for",
+      "startFrame": 2611,
+      "endFrame": 2624,
+      "highlight": false
+    },
+    {
+      "text": "the town's",
+      "startFrame": 2624,
+      "endFrame": 2637,
+      "highlight": false
+    },
+    {
+      "text": "coolest citizen",
+      "startFrame": 2637,
+      "endFrame": 2656,
+      "highlight": false
+    },
+    {
+      "text": "and locked",
+      "startFrame": 2656,
+      "endFrame": 2668,
+      "highlight": false
+    },
+    {
+      "text": "straight onto",
+      "startFrame": 2668,
+      "endFrame": 2684,
+      "highlight": false
+    },
+    {
+      "text": "the",
+      "startFrame": 2684,
+      "endFrame": 2688,
+      "highlight": false
+    },
+    {
+      "text": "ACTUAL",
+      "startFrame": 2688,
+      "endFrame": 2696,
+      "highlight": true
+    },
+    {
+      "text": "SEAL!",
+      "startFrame": 2696,
+      "endFrame": 2703,
+      "highlight": true
+    },
+    {
+      "text": "Honestly? I",
+      "startFrame": 2705,
+      "endFrame": 2722,
+      "highlight": false
+    },
+    {
+      "text": "am not",
+      "startFrame": 2722,
+      "endFrame": 2730,
+      "highlight": false
+    },
+    {
+      "text": "even mad",
+      "startFrame": 2730,
+      "endFrame": 2741,
+      "highlight": false
+    },
+    {
+      "text": "he is",
+      "startFrame": 2741,
+      "endFrame": 2747,
+      "highlight": false
+    },
+    {
+      "text": "way cooler",
+      "startFrame": 2747,
+      "endFrame": 2762,
+      "highlight": false
+    },
+    {
+      "text": "than the",
+      "startFrame": 2762,
+      "endFrame": 2773,
+      "highlight": false
+    },
+    {
+      "text": "last guy.",
+      "startFrame": 2773,
+      "endFrame": 2786,
+      "highlight": false
+    },
+    {
+      "text": "Now aura",
+      "startFrame": 2789,
+      "endFrame": 2800,
+      "highlight": false
+    },
+    {
+      "text": "farming is",
+      "startFrame": 2800,
+      "endFrame": 2815,
+      "highlight": false
+    },
+    {
+      "text": "legal again,",
+      "startFrame": 2815,
+      "endFrame": 2833,
+      "highlight": false
+    },
+    {
+      "text": "the ex-Mayor is",
+      "startFrame": 2833,
+      "endFrame": 2855,
+      "highlight": false
+    },
+    {
+      "text": "behind bars,",
+      "startFrame": 2855,
+      "endFrame": 2873,
+      "highlight": false
+    },
+    {
+      "text": "and Mayor Seal",
+      "startFrame": 2873,
+      "endFrame": 2893,
+      "highlight": false
+    },
+    {
+      "text": "rules the",
+      "startFrame": 2893,
+      "endFrame": 2907,
+      "highlight": false
+    },
+    {
+      "text": "coolest town",
+      "startFrame": 2907,
+      "endFrame": 2925,
+      "highlight": false
+    },
+    {
+      "text": "on Earth!",
+      "startFrame": 2925,
+      "endFrame": 2938,
+      "highlight": false
+    }
+  ]
+}

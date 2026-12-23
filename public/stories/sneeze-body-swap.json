@@ -1,0 +1,315 @@
+{
+  "title": "Every Sneeze Swaps Your Body",
+  "slug": "sneeze-body-swap",
+  "series": "In This Town",
+  "idea": "In this town, every time you sneeze, you permanently swap bodies with the closest person to you. After MrBeast tricks Huss with black pepper in his vault and accidentally ends up inside Sheriff Builderman's body, MrBeast puts on a gas mask and floods the town's street vents with golden pepper gas. Mimi drags Huss into a locked underground bunker revealing Huss is 'Patient Zero' of the sneeze curse—just as pepper smoke leaks through the ceiling vent and Huss rears back to sneeze inside the locked room with Mimi!",
+  "genre": "thriller",
+  "targetSeconds": 64,
+  "ttsPreset": "legacy",
+  "captionStyle": "viral_red",
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "bgmFile": null,
+  "needsReview": false,
+  "reviewReason": null,
+  "voiceProfiles": {
+    "default": { "voice": "am_adam", "baseSpeed": 1.02, "pitchFactor": 1.35 }
+  },
+  "roles": [
+    { "id": "protagonist", "label": "Huss" },
+    { "id": "mrbeast",     "label": "MrBeast (Tax-Dodging Billionaire)" },
+    { "id": "bacon",       "label": "Bacon (Crosswalk Sneezer)" },
+    { "id": "sakura",      "label": "Pink-Haired Pedestrian" },
+    { "id": "builderman",  "label": "Sheriff Builderman" },
+    { "id": "arthur",      "label": "Enforcer King Arthur" },
+    { "id": "ethan",       "label": "Ethan (Sniffling Student)" },
+    { "id": "kelly",       "label": "Mimi (Bunker Rescuer)" }
+  ],
+  "castAssignments": {
+    "protagonist": { "kind": "huss" },
+    "mrbeast": {
+      "kind": "imported",
+      "jobId": "mf-craft-mrbeast",
+      "robloxId": "111843955668344",
+      "name": "MrBeast",
+      "glbPath": "assets/imported-avatars/mf-craft-mrbeast/model.glb"
+    },
+    "bacon": {
+      "kind": "imported",
+      "jobId": "mf-1797173430274-1cfc6e",
+      "robloxId": "3546110976",
+      "name": "Bacon",
+      "glbPath": "assets/imported-avatars/mf-1797173430274-1cfc6e/model.glb"
+    },
+    "sakura": {
+      "kind": "imported",
+      "jobId": "mf-1797174028796-757f18",
+      "robloxId": "2586423979",
+      "name": "russiangirl",
+      "glbPath": "assets/imported-avatars/mf-1797174028796-757f18/model.glb"
+    },
+    "builderman": {
+      "kind": "imported",
+      "jobId": "mf-1797169488473-894c75",
+      "robloxId": "156",
+      "name": "builderman",
+      "glbPath": "assets/imported-avatars/mf-1797169488473-894c75/model.glb"
+    },
+    "arthur": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797090608199-ee1e01",
+      "robloxId": "74021038946450",
+      "name": "King Athur",
+      "glbPath": "assets/imported-avatars/mf-craft-1797090608199-ee1e01/model.glb"
+    },
+    "ethan": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797220234375-c21ea4",
+      "robloxId": "140056807520672",
+      "name": "Ethan",
+      "glbPath": "assets/imported-avatars/mf-craft-1797220234375-c21ea4/model.glb"
+    },
+    "kelly": {
+      "kind": "imported",
+      "jobId": "mf-1797184548297-642594",
+      "robloxId": "8175275955",
+      "name": "Mimi",
+      "glbPath": "assets/imported-avatars/mf-1797184548297-642594/model.glb"
+    }
+  },
+  "beats": [
+    {
+      "id": "b01_hook_sneeze",
+      "scene": "hook",
+      "speaker": "bacon",
+      "bodyRole": "bacon",
+      "gapAfterSec": 0.12,
+      "text": "Wait—my nose—ACHOO!",
+      "sfx": "sneeze_zap",
+      "sfxAtEndOffsetSec": -0.35
+    },
+    {
+      "id": "b02a_bacon_in_sakura",
+      "scene": "hook",
+      "speaker": "bacon",
+      "bodyRole": "sakura",
+      "gapAfterSec": 0.10,
+      "text": "Bro, why do I have pink hair?!"
+    },
+    {
+      "id": "b02b_sakura_in_bacon",
+      "scene": "hook",
+      "speaker": "sakura",
+      "bodyRole": "bacon",
+      "gapAfterSec": 0.14,
+      "text": "EW! Give me my body back!"
+    },
+    {
+      "id": "b03_rule_explain",
+      "scene": "hook",
+      "speaker": "huss",
+      "bodyRole": "protagonist",
+      "gapAfterSec": 0.18,
+      "text": "In this town, one sneeze PERMANENTLY swaps your body with whoever's closest!"
+    },
+    {
+      "id": "b04_classroom_panic",
+      "scene": "world",
+      "speaker": "kelly",
+      "bodyRole": "kelly",
+      "gapAfterSec": 0.20,
+      "text": "ETHAN JUST SNIFFLED! EVERYBODY DIVE FOR COVER!",
+      "sfx": "desk_scramble",
+      "sfxDelaySec": 0.12
+    },
+    {
+      "id": "b05_vault_invite",
+      "scene": "stakes",
+      "speaker": "huss",
+      "bodyRole": "protagonist",
+      "gapAfterSec": 0.14,
+      "text": "Rich guys usually hide behind ten-foot laser rings—so why did MrBeast invite ME into his vault?!"
+    },
+    {
+      "id": "b06_mrbeast_pepper",
+      "scene": "stakes",
+      "speaker": "mrbeast",
+      "bodyRole": "mrbeast",
+      "gapAfterSec": 0.16,
+      "text": "All this gold is yours, Huss... right after I sniff this black pepper! ACHOO!",
+      "sfx": "sneeze_zap",
+      "sfxAtEndOffsetSec": -0.38
+    },
+    {
+      "id": "b07_huss_in_mrbeast",
+      "scene": "stakes",
+      "speaker": "huss",
+      "bodyRole": "mrbeast",
+      "gapAfterSec": 0.12,
+      "text": "Wait—YOU sneezed?! I'm in MrBeast's body?! I'M A BILLIONAIRE!"
+    },
+    {
+      "id": "b08_mrbeast_twist",
+      "scene": "twist",
+      "speaker": "mrbeast",
+      "bodyRole": "protagonist",
+      "gapAfterSec": 0.16,
+      "text": "Enjoy my body, kid! The sheriff's raiding this vault for ten MILLION in unpaid taxes!"
+    },
+    {
+      "id": "b09_vault_raid",
+      "scene": "climax",
+      "speaker": "builderman",
+      "bodyRole": "builderman",
+      "gapAfterSec": 0.10,
+      "text": "FREEZE, MRBEAST! YOU'RE GOING AWAY FOR LIFE!",
+      "sfx": "siren_short",
+      "sfxDelaySec": 0.05
+    },
+    {
+      "id": "b10_huss_pleads",
+      "scene": "climax",
+      "speaker": "huss",
+      "bodyRole": "mrbeast",
+      "gapAfterSec": 0.10,
+      "text": "WAIT! I'M HUSS! HE PEPPER-SWAPPED ME!"
+    },
+    {
+      "id": "b11_arthur_mocks",
+      "scene": "climax",
+      "speaker": "arthur",
+      "bodyRole": "arthur",
+      "gapAfterSec": 0.18,
+      "text": "Save it! Every billionaire claims they sneezed!"
+    },
+    {
+      "id": "b12_hoodie_trap",
+      "scene": "climax",
+      "speaker": "huss",
+      "bodyRole": "mrbeast",
+      "gapAfterSec": 0.12,
+      "text": "Oh yeah? Hey fake Huss—check my pink pocket! My body is deathly allergic to CAT FUR!"
+    },
+    {
+      "id": "b13_allergy_sneeze",
+      "scene": "climax",
+      "speaker": "mrbeast",
+      "bodyRole": "protagonist",
+      "gapAfterSec": 0.14,
+      "text": "Wait—is that a hairball?! Stay back, kid—A-ACHOO!",
+      "sfx": "sneeze_zap",
+      "sfxAtEndOffsetSec": -0.38
+    },
+    {
+      "id": "b14_swap_back",
+      "scene": "finale",
+      "speaker": "huss",
+      "bodyRole": "protagonist",
+      "gapAfterSec": 0.12,
+      "text": "GOT MY BODY BACK! Sheriff, THAT'S your guy!"
+    },
+    {
+      "id": "b15_sheriff_sneeze",
+      "scene": "finale",
+      "speaker": "builderman",
+      "bodyRole": "builderman",
+      "gapAfterSec": 0.14,
+      "text": "Gotcha, Beast—wait, pepper cloud—ACHOO!",
+      "sfx": "sneeze_zap",
+      "sfxAtEndOffsetSec": -0.36
+    },
+    {
+      "id": "b16a_beast_in_sheriff",
+      "scene": "finale",
+      "speaker": "mrbeast",
+      "bodyRole": "builderman",
+      "gapAfterSec": 0.10,
+      "text": "Lock him up, Arthur! Tax fraud makes me sick!"
+    },
+    {
+      "id": "b16b_sheriff_in_beast",
+      "scene": "finale",
+      "speaker": "builderman",
+      "bodyRole": "mrbeast",
+      "gapAfterSec": 0.28,
+      "text": "WAIT! I'M THE SHERIFF!"
+    },
+    {
+      "id": "b17_fake_relief",
+      "scene": "cliffhanger",
+      "speaker": "huss",
+      "bodyRole": "protagonist",
+      "gapAfterSec": 0.16,
+      "text": "They dragged the real sheriff away, and I thought I won... [pause:0.18] until the fake sheriff put on a GAS MASK."
+    },
+    {
+      "id": "b18_beast_detonator",
+      "scene": "cliffhanger",
+      "speaker": "mrbeast",
+      "bodyRole": "builderman",
+      "gapAfterSec": 0.14,
+      "text": "One witness left, Huss! Let's see whose body you land in when the WHOLE CITY sneezes at once!",
+      "sfx": "alarm_siren",
+      "sfxDelaySec": 0.10
+    },
+    {
+      "id": "b19_pepper_vents",
+      "scene": "cliffhanger",
+      "speaker": "huss",
+      "bodyRole": "protagonist",
+      "gapAfterSec": 0.14,
+      "text": "He hit the emergency switch—and golden pepper gas erupted from every street vent!",
+      "sfx": "gas_hiss",
+      "sfxDelaySec": 0.20
+    },
+    {
+      "id": "b20_mimi_airlock",
+      "scene": "cliffhanger",
+      "speaker": "kelly",
+      "bodyRole": "kelly",
+      "gapAfterSec": 0.18,
+      "text": "Huss, grab my hand! Inside the underground airlock—NOW!",
+      "sfx": "vault_slam",
+      "sfxAtEndOffsetSec": -0.25
+    },
+    {
+      "id": "b21_patient_zero",
+      "scene": "cliffhanger",
+      "speaker": "kelly",
+      "bodyRole": "kelly",
+      "gapAfterSec": 0.22,
+      "text": "Look at the screen! MrBeast didn't start this... YOUR dad built the sneeze curse, and you're Patient Zero!",
+      "sfx": "scan_reveal",
+      "sfxDelaySec": 0.15
+    },
+    {
+      "id": "b22_vent_leak",
+      "scene": "cliffhanger",
+      "speaker": "huss",
+      "bodyRole": "protagonist",
+      "gapAfterSec": 0.16,
+      "text": "[quiet] Wait... the ceiling vent isn't sealed. [pause:0.18] Pepper smoke just hit my nose.",
+      "sfx": "warn_beep",
+      "sfxDelaySec": 0.12
+    },
+    {
+      "id": "b23a_mimi_trapped",
+      "scene": "cliffhanger",
+      "speaker": "kelly",
+      "bodyRole": "kelly",
+      "gapAfterSec": 0.10,
+      "text": "NO! THE DOOR'S LOCKED! IF YOU SNEEZE IN HERE, YOU'LL SWAP WITH ME!"
+    },
+    {
+      "id": "b23b_cliffhanger_cut",
+      "scene": "cliffhanger",
+      "speaker": "huss",
+      "bodyRole": "protagonist",
+      "gapAfterSec": 0.05,
+      "text": "I CAN'T HOLD IT! STEP BACK! [pause:0.14] AH... AH...",
+      "sfx": "cliffhanger_cut",
+      "sfxAtEndOffsetSec": -0.05
+    }
+  ]
+}

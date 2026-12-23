@@ -1,0 +1,108 @@
+{
+  "slug": "flood-2",
+  "targetSeconds": 90,
+  "voiceProfiles": {
+    "huss": {
+      "voice": "am_fenrir",
+      "pitchFactor": 1.14
+    },
+    "mimi": {
+      "voice": "af_heart",
+      "pitchFactor": 1.06
+    },
+    "ethan": {
+      "voice": "bm_george",
+      "pitchFactor": 1.16
+    },
+    "ryan": {
+      "voice": "am_michael",
+      "pitchFactor": 1.08
+    }
+  },
+  "beats": [
+    {
+      "id": "2-0",
+      "targetSec": 0.5,
+      "speaker": "mimi",
+      "text": "Huss! Look at me. Both feet on the desk. Good."
+    },
+    {
+      "id": "2-1",
+      "targetSec": 7,
+      "speaker": "huss",
+      "text": "I'm fine. I just really liked that curtain."
+    },
+    {
+      "id": "2-2",
+      "targetSec": 13,
+      "speaker": "mimi",
+      "text": "The water's coming through the vents now. We need a way across."
+    },
+    {
+      "id": "2-3",
+      "targetSec": 20,
+      "speaker": "narrator",
+      "text": "Across the hall, a green fire door led to the outside stairs."
+    },
+    {
+      "id": "2-4",
+      "targetSec": 26,
+      "speaker": "narrator",
+      "text": "Between them and that door was a row of lockers, disappearing one handle at a time."
+    },
+    {
+      "id": "2-5",
+      "targetSec": 34,
+      "speaker": "huss",
+      "text": "Remember the obstacle course for sports day?"
+    },
+    {
+      "id": "2-6",
+      "targetSec": 39,
+      "speaker": "mimi",
+      "text": "The one you got banned from building?"
+    },
+    {
+      "id": "2-7",
+      "targetSec": 43,
+      "speaker": "huss",
+      "text": "Suspended. There's a difference. See those floating mats?"
+    },
+    {
+      "id": "2-8",
+      "targetSec": 50,
+      "speaker": "mimi",
+      "text": "Those are for little kids. One of those won't even hold my backpack."
+    },
+    {
+      "id": "2-9",
+      "targetSec": 57,
+      "speaker": "huss",
+      "text": "So we use four. And I need the cord from that curtain."
+    },
+    {
+      "id": "2-10",
+      "targetSec": 64,
+      "speaker": "narrator",
+      "text": "Every summer Huss helped his dad tie boats at the marina. He could do this part with his eyes closed."
+    },
+    {
+      "id": "2-11",
+      "targetSec": 73,
+      "speaker": "mimi",
+      "text": "You made a handle on the side?"
+    },
+    {
+      "id": "2-12",
+      "targetSec": 77,
+      "speaker": "huss",
+      "text": "Two handles. One for you. One for your extremely heavy backpack."
+    },
+    {
+      "id": "2-13",
+      "targetSec": 84,
+      "speaker": "mimi",
+      "text": "Okay, captain. You first."
+    }
+  ]
+}

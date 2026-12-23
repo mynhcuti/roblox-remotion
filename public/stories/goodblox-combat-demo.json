@@ -1,0 +1,757 @@
+{
+  "slug": "goodblox-combat-demo",
+  "title": "Huss vs Madara — GoodBlox Combat Showcase",
+  "genre": "absurd_law",
+  "captionStyle": "energetic",
+  "targetSeconds": 26,
+  "idea": "Anime/manhwa Roblox 3D combat showcase modeled after @GoodBloxGoodDream/shorts (flash-step, 3-hit CQC, uppercut crimson impact frame, multi-slash sword flurry parry, aerial dive B&W impact frame, pitch-black void 360° spinning roundhouse kick, gold impact frame + ground crater debris + ragdoll launch).",
+  "roles": [
+    {
+      "id": "protagonist",
+      "label": "Huss (Blocky Sharingan)"
+    },
+    {
+      "id": "madara",
+      "label": "Madara Uchiha"
+    }
+  ],
+  "castAssignments": {
+    "protagonist": {
+      "kind": "huss"
+    },
+    "madara": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797483013962-235768",
+      "robloxId": "3247176186",
+      "name": "Madara Uchiha",
+      "glbPath": "assets/imported-avatars/mf-craft-1797483013962-235768/model.glb"
+    }
+  },
+  "beats": [
+    {
+      "id": "beat_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "He laughed at my stance—until I locked in for the FIRST time!",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "beat_2",
+      "scene": "escalation",
+      "speaker": "protagonist",
+      "text": "Flash-step behind his guard—three clean blows before he could blink!",
+      "sfx": "punch"
+    },
+    {
+      "id": "beat_3",
+      "scene": "escalation",
+      "speaker": "madara",
+      "text": "Not bad! Now survive a THOUSAND crimson blades!",
+      "sfx": "slash"
+    },
+    {
+      "id": "beat_4",
+      "scene": "climax",
+      "speaker": "protagonist",
+      "text": "Parry the steel—leap through the void—and unleash the kick I trained TEN THOUSAND TIMES!",
+      "sfx": "boom"
+    },
+    {
+      "id": "beat_5",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "One spinning impact shattered the stone floor and sent a legend flying across the sky!",
+      "sfx": "slam"
+    },
+    {
+      "id": "beat_6",
+      "scene": "finale",
+      "speaker": "protagonist",
+      "text": "Still think you can beat me? Name the next fighter below!"
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot_01",
+      "startSec": 0,
+      "endSec": 1.83,
+      "location": "map:city-of-japan:night",
+      "cameraType": "combat_clash",
+      "focusRole": "protagonist",
+      "dutchTiltDeg": -8,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.4,
+            0.05,
+            0.6
+          ],
+          "clipId": "combat_stance",
+          "face": "focused",
+          "eyeStyle": "sharingan_3",
+          "prop": "katana",
+          "lookAt": "madara"
+        },
+        {
+          "role": "madara",
+          "spot": [
+            2.4,
+            0.05,
+            -0.4
+          ],
+          "clipId": "combat_stance",
+          "face": "angry",
+          "eyeStyle": "mangekyo_madara",
+          "prop": "katana_crimson",
+          "lookAt": "protagonist"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "moon_backdrop",
+          "atSec": 0,
+          "durationSec": 4,
+          "position": [
+            0,
+            9.5,
+            -24
+          ],
+          "scale": 1.35,
+          "color": "#fef3c7"
+        }
+      ]
+    },
+    {
+      "id": "shot_02",
+      "startSec": 1.83,
+      "endSec": 3.65,
+      "location": "map:city-of-japan:night",
+      "cameraType": "combat_overhead",
+      "focusRole": "protagonist",
+      "speedLines": true,
+      "speedLinesColor": "#38bdf8",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -4.2,
+            0.05,
+            1.4
+          ],
+          "moveTo": [
+            -1.1,
+            0.05,
+            0.1
+          ],
+          "clipId": "combat_flash_step",
+          "clipSpeed": 1.2,
+          "face": "angry",
+          "eyeStyle": "sharingan_3",
+          "prop": "katana",
+          "lookAt": "madara"
+        },
+        {
+          "role": "madara",
+          "spot": [
+            2.4,
+            0.05,
+            -0.2
+          ],
+          "clipId": "combat_stance",
+          "face": "shocked",
+          "eyeStyle": "mangekyo_madara",
+          "prop": "katana_crimson",
+          "lookAt": "protagonist"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "dash_trail",
+          "atSec": 0.1,
+          "durationSec": 0.9,
+          "position": [
+            -2.6,
+            0.05,
+            0.7
+          ],
+          "rotation": [
+            0,
+            1.25,
+            0
+          ],
+          "scale": 1.2,
+          "color": "#38bdf8"
+        },
+        {
+          "kind": "dust_puff",
+          "atSec": 0.05,
+          "durationSec": 0.9,
+          "position": [
+            -4,
+            0.05,
+            1.4
+          ],
+          "scale": 1.3
+        }
+      ]
+    },
+    {
+      "id": "shot_03",
+      "startSec": 3.65,
+      "endSec": 5.66,
+      "location": "map:city-of-japan:night",
+      "cameraType": "combat_clash",
+      "focusRole": "protagonist",
+      "speedLines": true,
+      "cameraShake": 0.45,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.65,
+            0.05,
+            0.4
+          ],
+          "clipId": "combat_jab_cross_hook",
+          "clipSpeed": 1.25,
+          "face": "angry",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "madara"
+        },
+        {
+          "role": "madara",
+          "spot": [
+            1.75,
+            0.05,
+            0.2
+          ],
+          "clipId": "combat_stagger_hit",
+          "clipSpeed": 1.15,
+          "face": "shocked",
+          "eyeStyle": "mangekyo_madara",
+          "lookAt": "protagonist"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "hit_sparks",
+          "atSec": 0.22,
+          "durationSec": 0.5,
+          "position": [
+            0.2,
+            3.2,
+            0.3
+          ],
+          "scale": 1.25,
+          "color": "#facc15"
+        },
+        {
+          "kind": "slash_arc",
+          "atSec": 0.48,
+          "durationSec": 0.48,
+          "position": [
+            0.1,
+            3.1,
+            0.35
+          ],
+          "rotation": [
+            0.3,
+            0.1,
+            -0.5
+          ],
+          "scale": 0.95,
+          "color": "#38bdf8"
+        },
+        {
+          "kind": "hit_sparks",
+          "atSec": 0.85,
+          "durationSec": 0.55,
+          "position": [
+            0.5,
+            3.4,
+            0.25
+          ],
+          "scale": 1.45,
+          "color": "#ef4444"
+        }
+      ]
+    },
+    {
+      "id": "shot_04",
+      "startSec": 5.66,
+      "endSec": 7.67,
+      "location": "map:city-of-japan:night",
+      "cameraType": "combat_impact_zoom",
+      "focusRole": "protagonist",
+      "speedLines": true,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.65,
+            0.05,
+            0.4
+          ],
+          "clipId": "combat_uppercut_launch",
+          "face": "angry",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "madara"
+        },
+        {
+          "role": "madara",
+          "spot": [
+            1.75,
+            0.05,
+            0.2
+          ],
+          "clipId": "combat_stagger_hit",
+          "face": "shocked",
+          "eyeStyle": "mangekyo_madara",
+          "lookAt": "protagonist"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "slash_arc",
+          "atSec": 0.45,
+          "durationSec": 0.65,
+          "position": [
+            0.1,
+            3.5,
+            0.3
+          ],
+          "rotation": [
+            0.1,
+            0.2,
+            1.3
+          ],
+          "scale": 1.35,
+          "color": "#facc15"
+        },
+        {
+          "kind": "hit_sparks",
+          "atSec": 0.52,
+          "durationSec": 0.6,
+          "position": [
+            0.3,
+            3.9,
+            0.3
+          ],
+          "scale": 1.7,
+          "color": "#ef4444"
+        },
+        {
+          "kind": "shockwave_ring",
+          "atSec": 0.55,
+          "durationSec": 0.75,
+          "position": [
+            0.3,
+            3.6,
+            0.3
+          ],
+          "rotation": [
+            0.3,
+            0.5,
+            0
+          ],
+          "scale": 1.2,
+          "color": "#ef4444",
+          "mode": "expand"
+        }
+      ],
+      "combatImpacts": [
+        {
+          "style": "crimson",
+          "atSec": 0.54,
+          "durationSec": 0.24
+        }
+      ]
+    },
+    {
+      "id": "shot_05",
+      "startSec": 7.67,
+      "endSec": 9.87,
+      "location": "map:city-of-japan:night",
+      "cameraType": "combat_clash",
+      "focusRole": "madara",
+      "speedLines": true,
+      "speedLinesColor": "#ef4444",
+      "cameraShake": 0.6,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.75,
+            0.05,
+            0.4
+          ],
+          "clipId": "combat_parry_clash",
+          "face": "focused",
+          "eyeStyle": "sharingan_3",
+          "prop": "katana",
+          "lookAt": "madara"
+        },
+        {
+          "role": "madara",
+          "spot": [
+            1.75,
+            0.05,
+            0.1
+          ],
+          "clipId": "combat_sword_flurry",
+          "clipSpeed": 1.3,
+          "face": "angry",
+          "eyeStyle": "mangekyo_madara",
+          "prop": "katana_crimson",
+          "lookAt": "protagonist"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "multi_slash",
+          "atSec": 0.1,
+          "durationSec": 1.5,
+          "position": [
+            0,
+            3,
+            0.25
+          ],
+          "scale": 1.35,
+          "color": "#ef4444"
+        },
+        {
+          "kind": "hit_sparks",
+          "atSec": 0.35,
+          "durationSec": 0.5,
+          "position": [
+            -0.3,
+            3.2,
+            0.3
+          ],
+          "scale": 1.5,
+          "color": "#ffffff"
+        },
+        {
+          "kind": "hit_sparks",
+          "atSec": 0.9,
+          "durationSec": 0.55,
+          "position": [
+            -0.2,
+            2.9,
+            0.35
+          ],
+          "scale": 1.65,
+          "color": "#38bdf8"
+        }
+      ]
+    },
+    {
+      "id": "shot_06",
+      "startSec": 9.87,
+      "endSec": 11.88,
+      "location": "map:city-of-japan:night",
+      "cameraType": "combat_aerial_dive",
+      "focusRole": "madara",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.1,
+            0.05,
+            0.6
+          ],
+          "clipId": "combat_parry_clash",
+          "face": "shocked",
+          "eyeStyle": "sharingan_3",
+          "prop": "katana",
+          "lookAt": "madara"
+        },
+        {
+          "role": "madara",
+          "spot": [
+            1.4,
+            0.05,
+            0.1
+          ],
+          "clipId": "combat_aerial_dive",
+          "face": "angry",
+          "eyeStyle": "mangekyo_madara",
+          "prop": "katana_crimson",
+          "lookAt": "protagonist"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "slash_arc",
+          "atSec": 0.55,
+          "durationSec": 0.7,
+          "position": [
+            0.2,
+            2.4,
+            0.3
+          ],
+          "rotation": [
+            0.2,
+            0.1,
+            1.57
+          ],
+          "scale": 1.6,
+          "color": "#ef4444"
+        },
+        {
+          "kind": "ground_crater",
+          "atSec": 0.7,
+          "durationSec": 1.6,
+          "position": [
+            0.8,
+            0.05,
+            0.2
+          ],
+          "scale": 1,
+          "color": "#ef4444"
+        }
+      ],
+      "combatImpacts": [
+        {
+          "style": "bw",
+          "atSec": 0.7,
+          "durationSec": 0.26
+        }
+      ]
+    },
+    {
+      "id": "shot_07",
+      "startSec": 11.88,
+      "endSec": 14.43,
+      "location": "map:city-of-japan:night",
+      "cameraType": "combat_orbit_slowmo",
+      "focusRole": "protagonist",
+      "speedLines": true,
+      "speedLinesColor": "#38bdf8",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.7,
+            0.05,
+            0.4
+          ],
+          "clipId": "combat_roundhouse_kick",
+          "clipSpeed": 0.58,
+          "face": "angry",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "madara"
+        },
+        {
+          "role": "madara",
+          "spot": [
+            1.8,
+            0.05,
+            -0.2
+          ],
+          "clipId": "combat_stance",
+          "face": "shocked",
+          "eyeStyle": "mangekyo_madara",
+          "lookAt": "protagonist"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "void_backdrop",
+          "atSec": 0,
+          "durationSec": 5,
+          "position": [
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "kind": "shockwave_ring",
+          "atSec": 0.15,
+          "durationSec": 1.35,
+          "position": [
+            -1.4,
+            3.4,
+            0.4
+          ],
+          "rotation": [
+            0.3,
+            0.6,
+            0
+          ],
+          "scale": 1.45,
+          "color": "#38bdf8",
+          "mode": "tighten"
+        },
+        {
+          "kind": "slash_arc",
+          "atSec": 1.25,
+          "durationSec": 1.2,
+          "position": [
+            -0.8,
+            3.7,
+            0.35
+          ],
+          "rotation": [
+            1.45,
+            0.1,
+            0
+          ],
+          "scale": 1.55,
+          "color": "#38bdf8"
+        }
+      ]
+    },
+    {
+      "id": "shot_08",
+      "startSec": 14.43,
+      "endSec": 16.44,
+      "location": "map:city-of-japan:sunset",
+      "cameraType": "combat_impact_zoom",
+      "focusRole": "protagonist",
+      "speedLines": true,
+      "speedLinesColor": "#fde047",
+      "cameraShake": 1.4,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.7,
+            0.05,
+            0.4
+          ],
+          "clipId": "combat_ground_slam",
+          "clipSpeed": 1.15,
+          "face": "angry",
+          "eyeStyle": "sharingan_3",
+          "lookAt": "madara"
+        },
+        {
+          "role": "madara",
+          "spot": [
+            1.7,
+            0.05,
+            -0.2
+          ],
+          "clipId": "combat_ragdoll_launch",
+          "face": "shocked",
+          "eyeStyle": "mangekyo_madara",
+          "lookAt": "protagonist"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "shockwave_ring",
+          "atSec": 0.14,
+          "durationSec": 1.1,
+          "position": [
+            0.4,
+            3,
+            0.1
+          ],
+          "rotation": [
+            0.2,
+            0.4,
+            0
+          ],
+          "scale": 1.9,
+          "color": "#38bdf8",
+          "mode": "expand"
+        },
+        {
+          "kind": "hit_sparks",
+          "atSec": 0.16,
+          "durationSec": 0.8,
+          "position": [
+            0.6,
+            3.1,
+            0.1
+          ],
+          "scale": 2.2,
+          "color": "#facc15"
+        },
+        {
+          "kind": "ground_crater",
+          "atSec": 0.22,
+          "durationSec": 2.2,
+          "position": [
+            0.2,
+            0.05,
+            0.1
+          ],
+          "scale": 1.45,
+          "color": "#facc15"
+        },
+        {
+          "kind": "dust_puff",
+          "atSec": 0.24,
+          "durationSec": 1.4,
+          "position": [
+            1.7,
+            0.05,
+            -0.2
+          ],
+          "scale": 1.8
+        }
+      ],
+      "combatImpacts": [
+        {
+          "style": "gold",
+          "atSec": 0.16,
+          "durationSec": 0.28
+        }
+      ]
+    },
+    {
+      "id": "shot_09",
+      "startSec": 16.44,
+      "endSec": 18.27,
+      "location": "map:city-of-japan:sunset",
+      "cameraType": "crane_reveal",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.05,
+            0.5
+          ],
+          "clipId": "combat_sky_slash",
+          "clipSpeed": 0.85,
+          "face": "focused",
+          "eyeStyle": "sharingan_3",
+          "prop": "katana",
+          "facing": 0.08
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "ground_crater",
+          "atSec": 0,
+          "durationSec": 4,
+          "position": [
+            0,
+            0.05,
+            0.5
+          ],
+          "scale": 1.3,
+          "color": "#facc15"
+        },
+        {
+          "kind": "dust_puff",
+          "atSec": 0.1,
+          "durationSec": 2,
+          "position": [
+            0,
+            0.05,
+            0.5
+          ],
+          "scale": 1.5
+        }
+      ]
+    }
+  ]
+}

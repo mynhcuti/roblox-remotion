@@ -1,0 +1,1526 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 123.28,
+  "durationInFrames": 3699,
+  "preset": "natural",
+  "voice": "am_adam",
+  "baseSpeed": 1.12,
+  "pitchSpeedFactor": 1.1,
+  "timingMode": "estimated_char_weighted",
+  "timingNote": "Caption cue timings are estimated proportionally by character weight within each beat, not speech-forced word alignment.",
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "huss",
+      "text": "Wait... why did everyone pass out at midnight except me?",
+      "startFrame": 5,
+      "endFrame": 66,
+      "startSec": 0.16,
+      "endSec": 2.207
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Every night at twelve sharp, the whole town drops cold right on the pavement. Not a single person wakes up.",
+      "startFrame": 77,
+      "endFrame": 233,
+      "startSec": 2.557,
+      "endSec": 7.752
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "huss",
+      "text": "If everybody is asleep... the whole town is basically mine till sunrise!",
+      "startFrame": 240,
+      "endFrame": 340,
+      "startSec": 8.002,
+      "endSec": 11.318
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Huss strolled over to MrBeast slumped beside the steps\u2014and noticed his shoulders trembling.",
+      "startFrame": 349,
+      "endFrame": 476,
+      "startSec": 11.618,
+      "endSec": 15.859
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "huss",
+      "text": "Huh? Why are you sweating in your sleep?",
+      "startFrame": 488,
+      "endFrame": 530,
+      "startSec": 16.279,
+      "endSec": 17.677
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "mrbeast",
+      "text": "Get down, idiot... stop moving right now!",
+      "startFrame": 542,
+      "endFrame": 613,
+      "startSec": 18.057,
+      "endSec": 20.436
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "huss",
+      "text": "Wait\u2014you're awake?!",
+      "startFrame": 624,
+      "endFrame": 648,
+      "startSec": 20.786,
+      "endSec": 21.585
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mrbeast",
+      "text": "Nobody in this town is asleep! Everyone on this street is just pretending!",
+      "startFrame": 655,
+      "endFrame": 779,
+      "startSec": 21.835,
+      "endSec": 25.98
+    },
+    {
+      "id": "act1_watch_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Down the moonlit road, slow footsteps echoed. At midnight, the Night Watcher hunts anything still standing.",
+      "startFrame": 792,
+      "endFrame": 944,
+      "startSec": 26.4,
+      "endSec": 31.453
+    },
+    {
+      "id": "act1_watch_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Huss dropped flat onto the asphalt and held his breath as the dark shadow stopped inches from his head.",
+      "startFrame": 956,
+      "endFrame": 1098,
+      "startSec": 31.873,
+      "endSec": 36.596
+    },
+    {
+      "id": "act1_watch_3",
+      "scene": "climax",
+      "speaker": "ulquiorra",
+      "text": "Funny... I just heard two people talking over here.",
+      "startFrame": 1111,
+      "endFrame": 1202,
+      "startSec": 37.046,
+      "endSec": 40.07
+    },
+    {
+      "id": "act1_glow",
+      "scene": "stakes",
+      "speaker": "huss",
+      "text": "Oh no... my phone screen just lit up in my hand. Please don't look down.",
+      "startFrame": 1214,
+      "endFrame": 1309,
+      "startSec": 40.47,
+      "endSec": 43.644
+    },
+    {
+      "id": "act2_coin_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "The Watcher leaned closer to the blue glow\u2014until MrBeast quietly flicked a gold coin across the crosswalk.",
+      "startFrame": 1321,
+      "endFrame": 1479,
+      "startSec": 44.044,
+      "endSec": 49.307
+    },
+    {
+      "id": "act2_coin_2",
+      "scene": "stakes",
+      "speaker": "ulquiorra",
+      "text": "Who's over there?",
+      "startFrame": 1491,
+      "endFrame": 1524,
+      "startSec": 49.707,
+      "endSec": 50.816
+    },
+    {
+      "id": "act2_huddle_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "As Ulquiorra stalked away down the avenue, Huss scrambled over to MrBeast, Goku, and Mimi behind the pillars.",
+      "startFrame": 1538,
+      "endFrame": 1699,
+      "startSec": 51.266,
+      "endSec": 56.617
+    },
+    {
+      "id": "act2_rule_1",
+      "scene": "world",
+      "speaker": "mrbeast",
+      "text": "Listen closely. The Watcher only hunts from twelve to twelve oh five. Whoever gets caught standing has to take his shift tomorrow.",
+      "startFrame": 1706,
+      "endFrame": 1925,
+      "startSec": 56.867,
+      "endSec": 64.175
+    },
+    {
+      "id": "act2_rule_2",
+      "scene": "world",
+      "speaker": "huss",
+      "text": "Wait a second\u2014Goku is literally right here! Why doesn't he just knock him out?!",
+      "startFrame": 1934,
+      "endFrame": 2033,
+      "startSec": 64.475,
+      "endSec": 67.769
+    },
+    {
+      "id": "act2_rule_3",
+      "scene": "world",
+      "speaker": "goku",
+      "text": "I tried last Tuesday, bro. If you touch him before twelve oh five, you freeze like a statue until sunrise.",
+      "startFrame": 2041,
+      "endFrame": 2234,
+      "startSec": 68.049,
+      "endSec": 74.481
+    },
+    {
+      "id": "act2_rule_4",
+      "scene": "stakes",
+      "speaker": "mimi",
+      "text": "Look up at the clock tower! It's twelve oh three\u2014we just need two more quiet minutes!",
+      "startFrame": 2245,
+      "endFrame": 2371,
+      "startSec": 74.831,
+      "endSec": 79.047
+    },
+    {
+      "id": "act2_ring_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Right on cue, Huss's phone started ringing at maximum volume in the middle of the silent square.",
+      "startFrame": 2385,
+      "endFrame": 2516,
+      "startSec": 79.497,
+      "endSec": 83.882
+    },
+    {
+      "id": "act2_ring_2",
+      "scene": "climax",
+      "speaker": "mimi",
+      "text": "Turn it off! Turn it off right now!",
+      "startFrame": 2527,
+      "endFrame": 2579,
+      "startSec": 84.231,
+      "endSec": 85.969
+    },
+    {
+      "id": "act3_chase_1",
+      "scene": "climax",
+      "speaker": "ulquiorra",
+      "text": "Found you. Enjoy the night shift, pink hoodie.",
+      "startFrame": 2587,
+      "endFrame": 2669,
+      "startSec": 86.219,
+      "endSec": 88.981
+    },
+    {
+      "id": "act3_chase_2",
+      "scene": "climax",
+      "speaker": "huss",
+      "text": "Hey! Over here! Leave them alone!",
+      "startFrame": 2680,
+      "endFrame": 2718,
+      "startSec": 89.331,
+      "endSec": 90.609
+    },
+    {
+      "id": "act3_chase_3",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Huss sprinted across the crosswalk to lure him away\u2014but tripped flat on the Town Hall steps!",
+      "startFrame": 2727,
+      "endFrame": 2852,
+      "startSec": 90.909,
+      "endSec": 95.056
+    },
+    {
+      "id": "act3_corner",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Ulquiorra towered over Huss, raising one cold hand to tag him as the new Night Watcher.",
+      "startFrame": 2864,
+      "endFrame": 2989,
+      "startSec": 95.456,
+      "endSec": 99.645
+    },
+    {
+      "id": "act3_goku_1",
+      "scene": "twist",
+      "speaker": "goku",
+      "text": "You said don't touch HIM\u2014you never said anything about the clock!",
+      "startFrame": 3003,
+      "endFrame": 3101,
+      "startSec": 100.095,
+      "endSec": 103.364
+    },
+    {
+      "id": "act3_blast",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Goku leaped up and blasted a Ki orb straight into the tower bell\u2014ringing twelve oh five across the whole town!",
+      "startFrame": 3111,
+      "endFrame": 3270,
+      "startSec": 103.714,
+      "endSec": 108.993
+    },
+    {
+      "id": "act3_dawn",
+      "scene": "twist",
+      "speaker": "ulquiorra",
+      "text": "Cheaters. Fine... see you tomorrow at midnight.",
+      "startFrame": 3283,
+      "endFrame": 3373,
+      "startSec": 109.443,
+      "endSec": 112.446
+    },
+    {
+      "id": "finale_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Golden sunrise cracked the sky as everyone jumped up cheering. Huss caught his breath and finally checked his missed call.",
+      "startFrame": 3387,
+      "endFrame": 3553,
+      "startSec": 112.896,
+      "endSec": 118.447
+    },
+    {
+      "id": "finale_2",
+      "scene": "twist",
+      "speaker": "huss",
+      "text": "Wait a minute... MrBeast, why were YOU calling me?!",
+      "startFrame": 3564,
+      "endFrame": 3622,
+      "startSec": 118.797,
+      "endSec": 120.743
+    },
+    {
+      "id": "finale_3",
+      "scene": "twist",
+      "speaker": "mrbeast",
+      "text": "Uh... pocket dial?",
+      "startFrame": 3631,
+      "endFrame": 3662,
+      "startSec": 121.043,
+      "endSec": 122.08
+    }
+  ],
+  "captions": [
+    {
+      "text": "Wait... why",
+      "startFrame": 5,
+      "endFrame": 18,
+      "highlight": false
+    },
+    {
+      "text": "did everyone",
+      "startFrame": 18,
+      "endFrame": 32,
+      "highlight": false
+    },
+    {
+      "text": "pass out",
+      "startFrame": 32,
+      "endFrame": 41,
+      "highlight": false
+    },
+    {
+      "text": "at midnight",
+      "startFrame": 41,
+      "endFrame": 54,
+      "highlight": false
+    },
+    {
+      "text": "except me?",
+      "startFrame": 54,
+      "endFrame": 66,
+      "highlight": false
+    },
+    {
+      "text": "Every night",
+      "startFrame": 77,
+      "endFrame": 94,
+      "highlight": false
+    },
+    {
+      "text": "at twelve sharp,",
+      "startFrame": 94,
+      "endFrame": 119,
+      "highlight": false
+    },
+    {
+      "text": "the whole town",
+      "startFrame": 119,
+      "endFrame": 140,
+      "highlight": false
+    },
+    {
+      "text": "drops cold",
+      "startFrame": 140,
+      "endFrame": 156,
+      "highlight": false
+    },
+    {
+      "text": "right on",
+      "startFrame": 156,
+      "endFrame": 169,
+      "highlight": false
+    },
+    {
+      "text": "the pavement. Not",
+      "startFrame": 169,
+      "endFrame": 195,
+      "highlight": false
+    },
+    {
+      "text": "a single person",
+      "startFrame": 195,
+      "endFrame": 218,
+      "highlight": false
+    },
+    {
+      "text": "wakes up.",
+      "startFrame": 218,
+      "endFrame": 233,
+      "highlight": false
+    },
+    {
+      "text": "If everybody",
+      "startFrame": 240,
+      "endFrame": 258,
+      "highlight": false
+    },
+    {
+      "text": "is asleep... the",
+      "startFrame": 258,
+      "endFrame": 281,
+      "highlight": false
+    },
+    {
+      "text": "whole town",
+      "startFrame": 281,
+      "endFrame": 296,
+      "highlight": false
+    },
+    {
+      "text": "is basically mine",
+      "startFrame": 296,
+      "endFrame": 320,
+      "highlight": false
+    },
+    {
+      "text": "till sunrise!",
+      "startFrame": 320,
+      "endFrame": 340,
+      "highlight": false
+    },
+    {
+      "text": "Huss strolled",
+      "startFrame": 349,
+      "endFrame": 368,
+      "highlight": false
+    },
+    {
+      "text": "over to",
+      "startFrame": 368,
+      "endFrame": 378,
+      "highlight": false
+    },
+    {
+      "text": "MrBeast slumped",
+      "startFrame": 378,
+      "endFrame": 401,
+      "highlight": false
+    },
+    {
+      "text": "beside the",
+      "startFrame": 401,
+      "endFrame": 415,
+      "highlight": false
+    },
+    {
+      "text": "steps and",
+      "startFrame": 415,
+      "endFrame": 428,
+      "highlight": false
+    },
+    {
+      "text": "noticed his",
+      "startFrame": 428,
+      "endFrame": 445,
+      "highlight": false
+    },
+    {
+      "text": "shoulders",
+      "startFrame": 445,
+      "endFrame": 459,
+      "highlight": false
+    },
+    {
+      "text": "trembling.",
+      "startFrame": 459,
+      "endFrame": 476,
+      "highlight": false
+    },
+    {
+      "text": "Huh? Why",
+      "startFrame": 488,
+      "endFrame": 497,
+      "highlight": false
+    },
+    {
+      "text": "are you sweating",
+      "startFrame": 497,
+      "endFrame": 515,
+      "highlight": false
+    },
+    {
+      "text": "in your sleep?",
+      "startFrame": 515,
+      "endFrame": 530,
+      "highlight": false
+    },
+    {
+      "text": "Get down,",
+      "startFrame": 542,
+      "endFrame": 558,
+      "highlight": false
+    },
+    {
+      "text": "idiot... stop",
+      "startFrame": 558,
+      "endFrame": 582,
+      "highlight": false
+    },
+    {
+      "text": "moving right",
+      "startFrame": 582,
+      "endFrame": 605,
+      "highlight": false
+    },
+    {
+      "text": "now!",
+      "startFrame": 605,
+      "endFrame": 613,
+      "highlight": false
+    },
+    {
+      "text": "Wait you're",
+      "startFrame": 624,
+      "endFrame": 638,
+      "highlight": false
+    },
+    {
+      "text": "awake?!",
+      "startFrame": 638,
+      "endFrame": 648,
+      "highlight": false
+    },
+    {
+      "text": "Nobody in",
+      "startFrame": 655,
+      "endFrame": 671,
+      "highlight": false
+    },
+    {
+      "text": "this town",
+      "startFrame": 671,
+      "endFrame": 687,
+      "highlight": false
+    },
+    {
+      "text": "is asleep!",
+      "startFrame": 687,
+      "endFrame": 705,
+      "highlight": false
+    },
+    {
+      "text": "Everyone on",
+      "startFrame": 705,
+      "endFrame": 725,
+      "highlight": false
+    },
+    {
+      "text": "this street",
+      "startFrame": 725,
+      "endFrame": 745,
+      "highlight": false
+    },
+    {
+      "text": "is just",
+      "startFrame": 745,
+      "endFrame": 757,
+      "highlight": false
+    },
+    {
+      "text": "pretending!",
+      "startFrame": 757,
+      "endFrame": 779,
+      "highlight": false
+    },
+    {
+      "text": "Down the",
+      "startFrame": 792,
+      "endFrame": 804,
+      "highlight": false
+    },
+    {
+      "text": "moonlit road,",
+      "startFrame": 804,
+      "endFrame": 823,
+      "highlight": false
+    },
+    {
+      "text": "slow footsteps",
+      "startFrame": 823,
+      "endFrame": 845,
+      "highlight": false
+    },
+    {
+      "text": "echoed. At",
+      "startFrame": 845,
+      "endFrame": 860,
+      "highlight": false
+    },
+    {
+      "text": "midnight, the",
+      "startFrame": 860,
+      "endFrame": 879,
+      "highlight": false
+    },
+    {
+      "text": "Night Watcher",
+      "startFrame": 879,
+      "endFrame": 899,
+      "highlight": false
+    },
+    {
+      "text": "hunts anything",
+      "startFrame": 899,
+      "endFrame": 921,
+      "highlight": false
+    },
+    {
+      "text": "still standing.",
+      "startFrame": 921,
+      "endFrame": 944,
+      "highlight": false
+    },
+    {
+      "text": "Huss dropped",
+      "startFrame": 956,
+      "endFrame": 975,
+      "highlight": false
+    },
+    {
+      "text": "flat onto",
+      "startFrame": 975,
+      "endFrame": 988,
+      "highlight": false
+    },
+    {
+      "text": "the asphalt and",
+      "startFrame": 988,
+      "endFrame": 1010,
+      "highlight": false
+    },
+    {
+      "text": "held his",
+      "startFrame": 1010,
+      "endFrame": 1021,
+      "highlight": false
+    },
+    {
+      "text": "breath as",
+      "startFrame": 1021,
+      "endFrame": 1035,
+      "highlight": false
+    },
+    {
+      "text": "the dark shadow",
+      "startFrame": 1035,
+      "endFrame": 1056,
+      "highlight": false
+    },
+    {
+      "text": "stopped inches",
+      "startFrame": 1056,
+      "endFrame": 1078,
+      "highlight": false
+    },
+    {
+      "text": "from his",
+      "startFrame": 1078,
+      "endFrame": 1090,
+      "highlight": false
+    },
+    {
+      "text": "head.",
+      "startFrame": 1090,
+      "endFrame": 1098,
+      "highlight": false
+    },
+    {
+      "text": "Funny... I",
+      "startFrame": 1111,
+      "endFrame": 1130,
+      "highlight": false
+    },
+    {
+      "text": "just heard",
+      "startFrame": 1130,
+      "endFrame": 1149,
+      "highlight": false
+    },
+    {
+      "text": "two people",
+      "startFrame": 1149,
+      "endFrame": 1168,
+      "highlight": false
+    },
+    {
+      "text": "talking over",
+      "startFrame": 1168,
+      "endFrame": 1192,
+      "highlight": false
+    },
+    {
+      "text": "here.",
+      "startFrame": 1192,
+      "endFrame": 1202,
+      "highlight": false
+    },
+    {
+      "text": "Oh no...",
+      "startFrame": 1214,
+      "endFrame": 1226,
+      "highlight": false
+    },
+    {
+      "text": "my phone screen",
+      "startFrame": 1226,
+      "endFrame": 1247,
+      "highlight": false
+    },
+    {
+      "text": "just lit",
+      "startFrame": 1247,
+      "endFrame": 1258,
+      "highlight": false
+    },
+    {
+      "text": "up in",
+      "startFrame": 1258,
+      "endFrame": 1265,
+      "highlight": false
+    },
+    {
+      "text": "my hand. Please",
+      "startFrame": 1265,
+      "endFrame": 1286,
+      "highlight": false
+    },
+    {
+      "text": "don't look",
+      "startFrame": 1286,
+      "endFrame": 1301,
+      "highlight": false
+    },
+    {
+      "text": "down.",
+      "startFrame": 1301,
+      "endFrame": 1309,
+      "highlight": false
+    },
+    {
+      "text": "The Watcher",
+      "startFrame": 1321,
+      "endFrame": 1339,
+      "highlight": false
+    },
+    {
+      "text": "leaned closer",
+      "startFrame": 1339,
+      "endFrame": 1360,
+      "highlight": false
+    },
+    {
+      "text": "to the blue",
+      "startFrame": 1360,
+      "endFrame": 1376,
+      "highlight": false
+    },
+    {
+      "text": "glow until",
+      "startFrame": 1376,
+      "endFrame": 1392,
+      "highlight": false
+    },
+    {
+      "text": "MrBeast quietly",
+      "startFrame": 1392,
+      "endFrame": 1417,
+      "highlight": false
+    },
+    {
+      "text": "flicked a",
+      "startFrame": 1417,
+      "endFrame": 1431,
+      "highlight": false
+    },
+    {
+      "text": "gold coin",
+      "startFrame": 1431,
+      "endFrame": 1446,
+      "highlight": false
+    },
+    {
+      "text": "across the",
+      "startFrame": 1446,
+      "endFrame": 1461,
+      "highlight": false
+    },
+    {
+      "text": "crosswalk.",
+      "startFrame": 1461,
+      "endFrame": 1479,
+      "highlight": false
+    },
+    {
+      "text": "Who's over",
+      "startFrame": 1491,
+      "endFrame": 1511,
+      "highlight": false
+    },
+    {
+      "text": "there?",
+      "startFrame": 1511,
+      "endFrame": 1524,
+      "highlight": false
+    },
+    {
+      "text": "As Ulquiorra",
+      "startFrame": 1538,
+      "endFrame": 1557,
+      "highlight": false
+    },
+    {
+      "text": "stalked away",
+      "startFrame": 1557,
+      "endFrame": 1576,
+      "highlight": false
+    },
+    {
+      "text": "down the",
+      "startFrame": 1576,
+      "endFrame": 1589,
+      "highlight": false
+    },
+    {
+      "text": "avenue, Huss",
+      "startFrame": 1589,
+      "endFrame": 1608,
+      "highlight": false
+    },
+    {
+      "text": "scrambled over",
+      "startFrame": 1608,
+      "endFrame": 1630,
+      "highlight": false
+    },
+    {
+      "text": "to MrBeast, Goku,",
+      "startFrame": 1630,
+      "endFrame": 1657,
+      "highlight": false
+    },
+    {
+      "text": "and Mimi behind",
+      "startFrame": 1657,
+      "endFrame": 1679,
+      "highlight": false
+    },
+    {
+      "text": "the pillars.",
+      "startFrame": 1679,
+      "endFrame": 1699,
+      "highlight": false
+    },
+    {
+      "text": "Listen closely.",
+      "startFrame": 1706,
+      "endFrame": 1734,
+      "highlight": false
+    },
+    {
+      "text": "The Watcher only",
+      "startFrame": 1734,
+      "endFrame": 1762,
+      "highlight": false
+    },
+    {
+      "text": "hunts from",
+      "startFrame": 1762,
+      "endFrame": 1780,
+      "highlight": false
+    },
+    {
+      "text": "twelve to",
+      "startFrame": 1780,
+      "endFrame": 1797,
+      "highlight": false
+    },
+    {
+      "text": "twelve oh",
+      "startFrame": 1797,
+      "endFrame": 1813,
+      "highlight": false
+    },
+    {
+      "text": "five. Whoever",
+      "startFrame": 1813,
+      "endFrame": 1837,
+      "highlight": false
+    },
+    {
+      "text": "gets caught",
+      "startFrame": 1837,
+      "endFrame": 1857,
+      "highlight": false
+    },
+    {
+      "text": "standing has",
+      "startFrame": 1857,
+      "endFrame": 1879,
+      "highlight": false
+    },
+    {
+      "text": "to take his",
+      "startFrame": 1879,
+      "endFrame": 1897,
+      "highlight": false
+    },
+    {
+      "text": "shift tomorrow.",
+      "startFrame": 1897,
+      "endFrame": 1925,
+      "highlight": false
+    },
+    {
+      "text": "Wait a",
+      "startFrame": 1934,
+      "endFrame": 1942,
+      "highlight": false
+    },
+    {
+      "text": "second Goku",
+      "startFrame": 1942,
+      "endFrame": 1957,
+      "highlight": false
+    },
+    {
+      "text": "is literally",
+      "startFrame": 1957,
+      "endFrame": 1974,
+      "highlight": false
+    },
+    {
+      "text": "right here!",
+      "startFrame": 1974,
+      "endFrame": 1989,
+      "highlight": false
+    },
+    {
+      "text": "Why doesn't",
+      "startFrame": 1989,
+      "endFrame": 2004,
+      "highlight": false
+    },
+    {
+      "text": "he just",
+      "startFrame": 2004,
+      "endFrame": 2013,
+      "highlight": false
+    },
+    {
+      "text": "knock him",
+      "startFrame": 2013,
+      "endFrame": 2025,
+      "highlight": false
+    },
+    {
+      "text": "out?!",
+      "startFrame": 2025,
+      "endFrame": 2033,
+      "highlight": false
+    },
+    {
+      "text": "I tried",
+      "startFrame": 2041,
+      "endFrame": 2055,
+      "highlight": false
+    },
+    {
+      "text": "last Tuesday,",
+      "startFrame": 2055,
+      "endFrame": 2081,
+      "highlight": false
+    },
+    {
+      "text": "bro. If",
+      "startFrame": 2081,
+      "endFrame": 2095,
+      "highlight": false
+    },
+    {
+      "text": "you touch",
+      "startFrame": 2095,
+      "endFrame": 2112,
+      "highlight": false
+    },
+    {
+      "text": "him before",
+      "startFrame": 2112,
+      "endFrame": 2132,
+      "highlight": false
+    },
+    {
+      "text": "twelve oh",
+      "startFrame": 2132,
+      "endFrame": 2150,
+      "highlight": false
+    },
+    {
+      "text": "five, you",
+      "startFrame": 2150,
+      "endFrame": 2168,
+      "highlight": false
+    },
+    {
+      "text": "freeze like",
+      "startFrame": 2168,
+      "endFrame": 2190,
+      "highlight": false
+    },
+    {
+      "text": "a statue until",
+      "startFrame": 2190,
+      "endFrame": 2217,
+      "highlight": false
+    },
+    {
+      "text": "sunrise.",
+      "startFrame": 2217,
+      "endFrame": 2234,
+      "highlight": false
+    },
+    {
+      "text": "Look up",
+      "startFrame": 2245,
+      "endFrame": 2256,
+      "highlight": false
+    },
+    {
+      "text": "at the clock",
+      "startFrame": 2256,
+      "endFrame": 2274,
+      "highlight": false
+    },
+    {
+      "text": "tower! It's",
+      "startFrame": 2274,
+      "endFrame": 2293,
+      "highlight": false
+    },
+    {
+      "text": "twelve oh",
+      "startFrame": 2293,
+      "endFrame": 2307,
+      "highlight": false
+    },
+    {
+      "text": "three we",
+      "startFrame": 2307,
+      "endFrame": 2320,
+      "highlight": false
+    },
+    {
+      "text": "just need",
+      "startFrame": 2320,
+      "endFrame": 2335,
+      "highlight": false
+    },
+    {
+      "text": "two more",
+      "startFrame": 2335,
+      "endFrame": 2348,
+      "highlight": false
+    },
+    {
+      "text": "quiet minutes!",
+      "startFrame": 2348,
+      "endFrame": 2371,
+      "highlight": false
+    },
+    {
+      "text": "Right on",
+      "startFrame": 2385,
+      "endFrame": 2396,
+      "highlight": false
+    },
+    {
+      "text": "cue, Huss's",
+      "startFrame": 2396,
+      "endFrame": 2413,
+      "highlight": false
+    },
+    {
+      "text": "phone started",
+      "startFrame": 2413,
+      "endFrame": 2433,
+      "highlight": false
+    },
+    {
+      "text": "ringing at",
+      "startFrame": 2433,
+      "endFrame": 2447,
+      "highlight": false
+    },
+    {
+      "text": "maximum volume",
+      "startFrame": 2447,
+      "endFrame": 2469,
+      "highlight": false
+    },
+    {
+      "text": "in the middle",
+      "startFrame": 2469,
+      "endFrame": 2487,
+      "highlight": false
+    },
+    {
+      "text": "of the silent",
+      "startFrame": 2487,
+      "endFrame": 2505,
+      "highlight": false
+    },
+    {
+      "text": "square.",
+      "startFrame": 2505,
+      "endFrame": 2516,
+      "highlight": false
+    },
+    {
+      "text": "Turn it",
+      "startFrame": 2527,
+      "endFrame": 2538,
+      "highlight": false
+    },
+    {
+      "text": "off! Turn",
+      "startFrame": 2538,
+      "endFrame": 2553,
+      "highlight": false
+    },
+    {
+      "text": "it off",
+      "startFrame": 2553,
+      "endFrame": 2562,
+      "highlight": false
+    },
+    {
+      "text": "right now!",
+      "startFrame": 2562,
+      "endFrame": 2579,
+      "highlight": false
+    },
+    {
+      "text": "Found you.",
+      "startFrame": 2587,
+      "endFrame": 2606,
+      "highlight": false
+    },
+    {
+      "text": "Enjoy the",
+      "startFrame": 2606,
+      "endFrame": 2623,
+      "highlight": false
+    },
+    {
+      "text": "night shift,",
+      "startFrame": 2623,
+      "endFrame": 2646,
+      "highlight": false
+    },
+    {
+      "text": "pink hoodie.",
+      "startFrame": 2646,
+      "endFrame": 2669,
+      "highlight": false
+    },
+    {
+      "text": "Hey! Over",
+      "startFrame": 2680,
+      "endFrame": 2691,
+      "highlight": false
+    },
+    {
+      "text": "here! Leave",
+      "startFrame": 2691,
+      "endFrame": 2705,
+      "highlight": false
+    },
+    {
+      "text": "them alone!",
+      "startFrame": 2705,
+      "endFrame": 2718,
+      "highlight": false
+    },
+    {
+      "text": "Huss sprinted",
+      "startFrame": 2727,
+      "endFrame": 2747,
+      "highlight": false
+    },
+    {
+      "text": "across the",
+      "startFrame": 2747,
+      "endFrame": 2762,
+      "highlight": false
+    },
+    {
+      "text": "crosswalk to",
+      "startFrame": 2762,
+      "endFrame": 2780,
+      "highlight": false
+    },
+    {
+      "text": "lure him",
+      "startFrame": 2780,
+      "endFrame": 2791,
+      "highlight": false
+    },
+    {
+      "text": "away but",
+      "startFrame": 2791,
+      "endFrame": 2803,
+      "highlight": false
+    },
+    {
+      "text": "tripped flat",
+      "startFrame": 2803,
+      "endFrame": 2821,
+      "highlight": false
+    },
+    {
+      "text": "on the Town",
+      "startFrame": 2821,
+      "endFrame": 2835,
+      "highlight": false
+    },
+    {
+      "text": "Hall steps!",
+      "startFrame": 2835,
+      "endFrame": 2852,
+      "highlight": false
+    },
+    {
+      "text": "Ulquiorra",
+      "startFrame": 2864,
+      "endFrame": 2879,
+      "highlight": false
+    },
+    {
+      "text": "towered over",
+      "startFrame": 2879,
+      "endFrame": 2899,
+      "highlight": false
+    },
+    {
+      "text": "Huss, raising",
+      "startFrame": 2899,
+      "endFrame": 2920,
+      "highlight": false
+    },
+    {
+      "text": "one cold",
+      "startFrame": 2920,
+      "endFrame": 2932,
+      "highlight": false
+    },
+    {
+      "text": "hand to",
+      "startFrame": 2932,
+      "endFrame": 2942,
+      "highlight": false
+    },
+    {
+      "text": "tag him",
+      "startFrame": 2942,
+      "endFrame": 2953,
+      "highlight": false
+    },
+    {
+      "text": "as the",
+      "startFrame": 2953,
+      "endFrame": 2961,
+      "highlight": false
+    },
+    {
+      "text": "new Night",
+      "startFrame": 2961,
+      "endFrame": 2975,
+      "highlight": false
+    },
+    {
+      "text": "Watcher.",
+      "startFrame": 2975,
+      "endFrame": 2989,
+      "highlight": false
+    },
+    {
+      "text": "You said",
+      "startFrame": 3003,
+      "endFrame": 3016,
+      "highlight": false
+    },
+    {
+      "text": "don't touch",
+      "startFrame": 3016,
+      "endFrame": 3034,
+      "highlight": false
+    },
+    {
+      "text": "HIM",
+      "startFrame": 3034,
+      "endFrame": 3039,
+      "highlight": true
+    },
+    {
+      "text": "you never",
+      "startFrame": 3039,
+      "endFrame": 3054,
+      "highlight": false
+    },
+    {
+      "text": "said anything",
+      "startFrame": 3054,
+      "endFrame": 3075,
+      "highlight": false
+    },
+    {
+      "text": "about the",
+      "startFrame": 3075,
+      "endFrame": 3090,
+      "highlight": false
+    },
+    {
+      "text": "clock!",
+      "startFrame": 3090,
+      "endFrame": 3101,
+      "highlight": false
+    },
+    {
+      "text": "Goku leaped",
+      "startFrame": 3111,
+      "endFrame": 3129,
+      "highlight": false
+    },
+    {
+      "text": "up and",
+      "startFrame": 3129,
+      "endFrame": 3138,
+      "highlight": false
+    },
+    {
+      "text": "blasted a",
+      "startFrame": 3138,
+      "endFrame": 3152,
+      "highlight": false
+    },
+    {
+      "text": "Ki orb",
+      "startFrame": 3152,
+      "endFrame": 3161,
+      "highlight": false
+    },
+    {
+      "text": "straight into",
+      "startFrame": 3161,
+      "endFrame": 3182,
+      "highlight": false
+    },
+    {
+      "text": "the tower bell",
+      "startFrame": 3182,
+      "endFrame": 3203,
+      "highlight": false
+    },
+    {
+      "text": "ringing twelve",
+      "startFrame": 3203,
+      "endFrame": 3226,
+      "highlight": false
+    },
+    {
+      "text": "oh five",
+      "startFrame": 3226,
+      "endFrame": 3236,
+      "highlight": false
+    },
+    {
+      "text": "across the",
+      "startFrame": 3236,
+      "endFrame": 3252,
+      "highlight": false
+    },
+    {
+      "text": "whole town!",
+      "startFrame": 3252,
+      "endFrame": 3270,
+      "highlight": false
+    },
+    {
+      "text": "Cheaters.",
+      "startFrame": 3283,
+      "endFrame": 3303,
+      "highlight": false
+    },
+    {
+      "text": "Fine... see",
+      "startFrame": 3303,
+      "endFrame": 3325,
+      "highlight": false
+    },
+    {
+      "text": "you tomorrow",
+      "startFrame": 3325,
+      "endFrame": 3349,
+      "highlight": false
+    },
+    {
+      "text": "at midnight.",
+      "startFrame": 3349,
+      "endFrame": 3373,
+      "highlight": false
+    },
+    {
+      "text": "Golden sunrise",
+      "startFrame": 3387,
+      "endFrame": 3408,
+      "highlight": false
+    },
+    {
+      "text": "cracked the",
+      "startFrame": 3408,
+      "endFrame": 3424,
+      "highlight": false
+    },
+    {
+      "text": "sky as",
+      "startFrame": 3424,
+      "endFrame": 3432,
+      "highlight": false
+    },
+    {
+      "text": "everyone jumped",
+      "startFrame": 3432,
+      "endFrame": 3455,
+      "highlight": false
+    },
+    {
+      "text": "up cheering.",
+      "startFrame": 3455,
+      "endFrame": 3473,
+      "highlight": false
+    },
+    {
+      "text": "Huss caught",
+      "startFrame": 3473,
+      "endFrame": 3489,
+      "highlight": false
+    },
+    {
+      "text": "his breath and",
+      "startFrame": 3489,
+      "endFrame": 3508,
+      "highlight": false
+    },
+    {
+      "text": "finally checked",
+      "startFrame": 3508,
+      "endFrame": 3531,
+      "highlight": false
+    },
+    {
+      "text": "his missed call.",
+      "startFrame": 3531,
+      "endFrame": 3553,
+      "highlight": false
+    },
+    {
+      "text": "Wait a",
+      "startFrame": 3564,
+      "endFrame": 3571,
+      "highlight": false
+    },
+    {
+      "text": "minute...",
+      "startFrame": 3571,
+      "endFrame": 3583,
+      "highlight": false
+    },
+    {
+      "text": "MrBeast, why",
+      "startFrame": 3583,
+      "endFrame": 3598,
+      "highlight": false
+    },
+    {
+      "text": "were",
+      "startFrame": 3598,
+      "endFrame": 3603,
+      "highlight": false
+    },
+    {
+      "text": "YOU",
+      "startFrame": 3603,
+      "endFrame": 3607,
+      "highlight": true
+    },
+    {
+      "text": "calling me?!",
+      "startFrame": 3607,
+      "endFrame": 3622,
+      "highlight": false
+    },
+    {
+      "text": "Uh... pocket",
+      "startFrame": 3631,
+      "endFrame": 3653,
+      "highlight": false
+    },
+    {
+      "text": "dial?",
+      "startFrame": 3653,
+      "endFrame": 3662,
+      "highlight": false
+    }
+  ]
+}

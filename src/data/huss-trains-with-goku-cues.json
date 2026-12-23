@@ -1,0 +1,768 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 58.435,
+  "durationInFrames": 1754,
+  "preset": "natural",
+  "voice": "am_adam",
+  "baseSpeed": 1.23,
+  "pitchSpeedFactor": 1.12,
+  "timingMode": "estimated_char_weighted",
+  "timingNote": "Caption cue timings are estimated proportionally by character weight within each beat, not speech-forced word alignment.",
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "Can a pink hoodie survive twenty-four hours of Goku's brutal training?",
+      "startFrame": 5,
+      "endFrame": 88,
+      "startSec": 0.16,
+      "endSec": 2.939
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "goku",
+      "text": "Rule number one: zero smiling until you break a boulder!",
+      "startFrame": 96,
+      "endFrame": 192,
+      "startSec": 3.189,
+      "endSec": 6.414
+    },
+    {
+      "id": "hook_huss",
+      "scene": "hook",
+      "speaker": "huss",
+      "text": "Huss! Huss! Huss!",
+      "startFrame": 198,
+      "endFrame": 267,
+      "startSec": 6.614,
+      "endSec": 8.914
+    },
+    {
+      "id": "drill_1",
+      "scene": "stakes",
+      "speaker": "goku",
+      "text": "Okay... watch closely. One-two combo, then stick the backflip!",
+      "startFrame": 281,
+      "endFrame": 379,
+      "startSec": 9.364,
+      "endSec": 12.637
+    },
+    {
+      "id": "drill_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Goku shattered the air with lightning speed. Huss just bent down and picked up a pebble.",
+      "startFrame": 387,
+      "endFrame": 492,
+      "startSec": 12.887,
+      "endSec": 16.41
+    },
+    {
+      "id": "ki_1",
+      "scene": "stakes",
+      "speaker": "goku",
+      "text": "Forget punches! Focus every ounce of Ki into your hands\u2014like this!",
+      "startFrame": 501,
+      "endFrame": 613,
+      "startSec": 16.71,
+      "endSec": 20.449
+    },
+    {
+      "id": "ki_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Huss clenched his fists, launched one tiny pink bubble... and got blown flat on his back!",
+      "startFrame": 621,
+      "endFrame": 730,
+      "startSec": 20.699,
+      "endSec": 24.328
+    },
+    {
+      "id": "chamber_1",
+      "scene": "stakes",
+      "speaker": "goku",
+      "text": "We're running out of time! Inside the Hyperbolic Time Chamber, NOW!",
+      "startFrame": 742,
+      "endFrame": 847,
+      "startSec": 24.728,
+      "endSec": 28.23
+    },
+    {
+      "id": "chamber_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Ten times gravity. Nonstop sprints, combos, and flips for twelve straight hours.",
+      "startFrame": 854,
+      "endFrame": 970,
+      "startSec": 28.48,
+      "endSec": 32.324
+    },
+    {
+      "id": "chamber_3",
+      "scene": "climax",
+      "speaker": "goku",
+      "text": "Wait... why is the whole room shaking?!",
+      "startFrame": 976,
+      "endFrame": 1026,
+      "startSec": 32.524,
+      "endSec": 34.188
+    },
+    {
+      "id": "chamber_4",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "A sudden pink spark ripped through the white void\u2014and Goku froze dead in his tracks.",
+      "startFrame": 1035,
+      "endFrame": 1144,
+      "startSec": 34.488,
+      "endSec": 38.146
+    },
+    {
+      "id": "sunset_1",
+      "scene": "climax",
+      "speaker": "goku",
+      "text": "Sunset. Final test! Show me everything you learned, Huss!",
+      "startFrame": 1155,
+      "endFrame": 1247,
+      "startSec": 38.496,
+      "endSec": 41.557
+    },
+    {
+      "id": "transform_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Huss backflipped straight into the sky\u2014and erupted into Super Saiyan Ros\u00e9!",
+      "startFrame": 1261,
+      "endFrame": 1358,
+      "startSec": 42.037,
+      "endSec": 45.281
+    },
+    {
+      "id": "transform_huss",
+      "scene": "twist",
+      "speaker": "huss",
+      "text": "Huss! Huss! Huss!",
+      "startFrame": 1369,
+      "endFrame": 1438,
+      "startSec": 45.631,
+      "endSec": 47.931
+    },
+    {
+      "id": "finale_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "One effortless punch turned every boulder to dust\u2014and sent Ultra Instinct Goku flying!",
+      "startFrame": 1447,
+      "endFrame": 1570,
+      "startSec": 48.231,
+      "endSec": 52.318
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "goku",
+      "text": "Okay... tomorrow YOU train me.",
+      "startFrame": 1579,
+      "endFrame": 1624,
+      "startSec": 52.618,
+      "endSec": 54.148
+    },
+    {
+      "id": "finale_3",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "Still smiling, still pink. Drop a comment: who should Huss train with next?",
+      "startFrame": 1630,
+      "endFrame": 1723,
+      "startSec": 54.348,
+      "endSec": 57.435
+    }
+  ],
+  "captions": [
+    {
+      "text": "Can a",
+      "startFrame": 5,
+      "endFrame": 10,
+      "highlight": false
+    },
+    {
+      "text": "pink hoodie",
+      "startFrame": 10,
+      "endFrame": 24,
+      "highlight": false
+    },
+    {
+      "text": "survive",
+      "startFrame": 24,
+      "endFrame": 34,
+      "highlight": false
+    },
+    {
+      "text": "twenty-four",
+      "startFrame": 34,
+      "endFrame": 49,
+      "highlight": false
+    },
+    {
+      "text": "hours of",
+      "startFrame": 49,
+      "endFrame": 59,
+      "highlight": false
+    },
+    {
+      "text": "Goku's brutal",
+      "startFrame": 59,
+      "endFrame": 76,
+      "highlight": false
+    },
+    {
+      "text": "training?",
+      "startFrame": 76,
+      "endFrame": 88,
+      "highlight": false
+    },
+    {
+      "text": "Rule number",
+      "startFrame": 96,
+      "endFrame": 116,
+      "highlight": false
+    },
+    {
+      "text": "one: zero",
+      "startFrame": 116,
+      "endFrame": 133,
+      "highlight": false
+    },
+    {
+      "text": "smiling until",
+      "startFrame": 133,
+      "endFrame": 157,
+      "highlight": false
+    },
+    {
+      "text": "you break",
+      "startFrame": 157,
+      "endFrame": 174,
+      "highlight": false
+    },
+    {
+      "text": "a boulder!",
+      "startFrame": 174,
+      "endFrame": 192,
+      "highlight": false
+    },
+    {
+      "text": "Huss! Huss!",
+      "startFrame": 198,
+      "endFrame": 244,
+      "highlight": false
+    },
+    {
+      "text": "Huss!",
+      "startFrame": 244,
+      "endFrame": 267,
+      "highlight": false
+    },
+    {
+      "text": "Okay... watch",
+      "startFrame": 281,
+      "endFrame": 303,
+      "highlight": false
+    },
+    {
+      "text": "closely.",
+      "startFrame": 303,
+      "endFrame": 317,
+      "highlight": false
+    },
+    {
+      "text": "One-two combo,",
+      "startFrame": 317,
+      "endFrame": 341,
+      "highlight": false
+    },
+    {
+      "text": "then stick",
+      "startFrame": 341,
+      "endFrame": 357,
+      "highlight": false
+    },
+    {
+      "text": "the backflip!",
+      "startFrame": 357,
+      "endFrame": 379,
+      "highlight": false
+    },
+    {
+      "text": "Goku shattered",
+      "startFrame": 387,
+      "endFrame": 405,
+      "highlight": false
+    },
+    {
+      "text": "the air with",
+      "startFrame": 405,
+      "endFrame": 420,
+      "highlight": false
+    },
+    {
+      "text": "lightning",
+      "startFrame": 420,
+      "endFrame": 433,
+      "highlight": false
+    },
+    {
+      "text": "speed. Huss",
+      "startFrame": 433,
+      "endFrame": 447,
+      "highlight": false
+    },
+    {
+      "text": "just bent",
+      "startFrame": 447,
+      "endFrame": 459,
+      "highlight": false
+    },
+    {
+      "text": "down and",
+      "startFrame": 459,
+      "endFrame": 469,
+      "highlight": false
+    },
+    {
+      "text": "picked up",
+      "startFrame": 469,
+      "endFrame": 481,
+      "highlight": false
+    },
+    {
+      "text": "a pebble.",
+      "startFrame": 481,
+      "endFrame": 492,
+      "highlight": false
+    },
+    {
+      "text": "Forget punches!",
+      "startFrame": 501,
+      "endFrame": 530,
+      "highlight": false
+    },
+    {
+      "text": "Focus every",
+      "startFrame": 530,
+      "endFrame": 550,
+      "highlight": false
+    },
+    {
+      "text": "ounce of",
+      "startFrame": 550,
+      "endFrame": 565,
+      "highlight": false
+    },
+    {
+      "text": "Ki into",
+      "startFrame": 565,
+      "endFrame": 577,
+      "highlight": false
+    },
+    {
+      "text": "your hands",
+      "startFrame": 577,
+      "endFrame": 595,
+      "highlight": false
+    },
+    {
+      "text": "like this!",
+      "startFrame": 595,
+      "endFrame": 613,
+      "highlight": false
+    },
+    {
+      "text": "Huss clenched",
+      "startFrame": 621,
+      "endFrame": 639,
+      "highlight": false
+    },
+    {
+      "text": "his fists,",
+      "startFrame": 639,
+      "endFrame": 652,
+      "highlight": false
+    },
+    {
+      "text": "launched one",
+      "startFrame": 652,
+      "endFrame": 668,
+      "highlight": false
+    },
+    {
+      "text": "tiny pink",
+      "startFrame": 668,
+      "endFrame": 680,
+      "highlight": false
+    },
+    {
+      "text": "bubble... and",
+      "startFrame": 680,
+      "endFrame": 697,
+      "highlight": false
+    },
+    {
+      "text": "got blown",
+      "startFrame": 697,
+      "endFrame": 709,
+      "highlight": false
+    },
+    {
+      "text": "flat on",
+      "startFrame": 709,
+      "endFrame": 718,
+      "highlight": false
+    },
+    {
+      "text": "his back!",
+      "startFrame": 718,
+      "endFrame": 730,
+      "highlight": false
+    },
+    {
+      "text": "We're running",
+      "startFrame": 742,
+      "endFrame": 764,
+      "highlight": false
+    },
+    {
+      "text": "out of",
+      "startFrame": 764,
+      "endFrame": 773,
+      "highlight": false
+    },
+    {
+      "text": "time! Inside",
+      "startFrame": 773,
+      "endFrame": 793,
+      "highlight": false
+    },
+    {
+      "text": "the Hyperbolic",
+      "startFrame": 793,
+      "endFrame": 817,
+      "highlight": false
+    },
+    {
+      "text": "Time Chamber,",
+      "startFrame": 817,
+      "endFrame": 840,
+      "highlight": false
+    },
+    {
+      "text": "NOW!",
+      "startFrame": 840,
+      "endFrame": 847,
+      "highlight": true
+    },
+    {
+      "text": "Ten times",
+      "startFrame": 854,
+      "endFrame": 868,
+      "highlight": false
+    },
+    {
+      "text": "gravity.",
+      "startFrame": 868,
+      "endFrame": 881,
+      "highlight": false
+    },
+    {
+      "text": "Nonstop",
+      "startFrame": 881,
+      "endFrame": 893,
+      "highlight": false
+    },
+    {
+      "text": "sprints,",
+      "startFrame": 893,
+      "endFrame": 906,
+      "highlight": false
+    },
+    {
+      "text": "combos, and",
+      "startFrame": 906,
+      "endFrame": 923,
+      "highlight": false
+    },
+    {
+      "text": "flips for",
+      "startFrame": 923,
+      "endFrame": 936,
+      "highlight": false
+    },
+    {
+      "text": "twelve straight",
+      "startFrame": 936,
+      "endFrame": 960,
+      "highlight": false
+    },
+    {
+      "text": "hours.",
+      "startFrame": 960,
+      "endFrame": 970,
+      "highlight": false
+    },
+    {
+      "text": "Wait... why",
+      "startFrame": 976,
+      "endFrame": 991,
+      "highlight": false
+    },
+    {
+      "text": "is the whole",
+      "startFrame": 991,
+      "endFrame": 1006,
+      "highlight": false
+    },
+    {
+      "text": "room shaking?!",
+      "startFrame": 1006,
+      "endFrame": 1026,
+      "highlight": false
+    },
+    {
+      "text": "A sudden pink",
+      "startFrame": 1035,
+      "endFrame": 1052,
+      "highlight": false
+    },
+    {
+      "text": "spark ripped",
+      "startFrame": 1052,
+      "endFrame": 1070,
+      "highlight": false
+    },
+    {
+      "text": "through the",
+      "startFrame": 1070,
+      "endFrame": 1086,
+      "highlight": false
+    },
+    {
+      "text": "white void",
+      "startFrame": 1086,
+      "endFrame": 1100,
+      "highlight": false
+    },
+    {
+      "text": "and Goku froze",
+      "startFrame": 1100,
+      "endFrame": 1119,
+      "highlight": false
+    },
+    {
+      "text": "dead in",
+      "startFrame": 1119,
+      "endFrame": 1128,
+      "highlight": false
+    },
+    {
+      "text": "his tracks.",
+      "startFrame": 1128,
+      "endFrame": 1144,
+      "highlight": false
+    },
+    {
+      "text": "Sunset. Final",
+      "startFrame": 1155,
+      "endFrame": 1177,
+      "highlight": false
+    },
+    {
+      "text": "test! Show",
+      "startFrame": 1177,
+      "endFrame": 1194,
+      "highlight": false
+    },
+    {
+      "text": "me everything",
+      "startFrame": 1194,
+      "endFrame": 1217,
+      "highlight": false
+    },
+    {
+      "text": "you learned,",
+      "startFrame": 1217,
+      "endFrame": 1237,
+      "highlight": false
+    },
+    {
+      "text": "Huss!",
+      "startFrame": 1237,
+      "endFrame": 1247,
+      "highlight": false
+    },
+    {
+      "text": "Huss",
+      "startFrame": 1261,
+      "endFrame": 1267,
+      "highlight": false
+    },
+    {
+      "text": "backflipped",
+      "startFrame": 1267,
+      "endFrame": 1284,
+      "highlight": false
+    },
+    {
+      "text": "straight into",
+      "startFrame": 1284,
+      "endFrame": 1303,
+      "highlight": false
+    },
+    {
+      "text": "the sky and",
+      "startFrame": 1303,
+      "endFrame": 1317,
+      "highlight": false
+    },
+    {
+      "text": "erupted into",
+      "startFrame": 1317,
+      "endFrame": 1334,
+      "highlight": false
+    },
+    {
+      "text": "Super Saiyan",
+      "startFrame": 1334,
+      "endFrame": 1351,
+      "highlight": false
+    },
+    {
+      "text": "Ros\u00e9!",
+      "startFrame": 1351,
+      "endFrame": 1358,
+      "highlight": false
+    },
+    {
+      "text": "Huss! Huss!",
+      "startFrame": 1369,
+      "endFrame": 1415,
+      "highlight": false
+    },
+    {
+      "text": "Huss!",
+      "startFrame": 1415,
+      "endFrame": 1438,
+      "highlight": false
+    },
+    {
+      "text": "One effortless",
+      "startFrame": 1447,
+      "endFrame": 1469,
+      "highlight": false
+    },
+    {
+      "text": "punch turned",
+      "startFrame": 1469,
+      "endFrame": 1487,
+      "highlight": false
+    },
+    {
+      "text": "every boulder",
+      "startFrame": 1487,
+      "endFrame": 1507,
+      "highlight": false
+    },
+    {
+      "text": "to dust and",
+      "startFrame": 1507,
+      "endFrame": 1523,
+      "highlight": false
+    },
+    {
+      "text": "sent Ultra",
+      "startFrame": 1523,
+      "endFrame": 1538,
+      "highlight": false
+    },
+    {
+      "text": "Instinct Goku",
+      "startFrame": 1538,
+      "endFrame": 1558,
+      "highlight": false
+    },
+    {
+      "text": "flying!",
+      "startFrame": 1558,
+      "endFrame": 1570,
+      "highlight": false
+    },
+    {
+      "text": "Okay...",
+      "startFrame": 1579,
+      "endFrame": 1591,
+      "highlight": false
+    },
+    {
+      "text": "tomorrow",
+      "startFrame": 1591,
+      "endFrame": 1605,
+      "highlight": false
+    },
+    {
+      "text": "YOU",
+      "startFrame": 1605,
+      "endFrame": 1610,
+      "highlight": true
+    },
+    {
+      "text": "train me.",
+      "startFrame": 1610,
+      "endFrame": 1624,
+      "highlight": false
+    },
+    {
+      "text": "Still smiling,",
+      "startFrame": 1630,
+      "endFrame": 1650,
+      "highlight": false
+    },
+    {
+      "text": "still pink.",
+      "startFrame": 1650,
+      "endFrame": 1664,
+      "highlight": false
+    },
+    {
+      "text": "Drop a",
+      "startFrame": 1664,
+      "endFrame": 1672,
+      "highlight": false
+    },
+    {
+      "text": "comment: who",
+      "startFrame": 1672,
+      "endFrame": 1688,
+      "highlight": false
+    },
+    {
+      "text": "should Huss",
+      "startFrame": 1688,
+      "endFrame": 1702,
+      "highlight": false
+    },
+    {
+      "text": "train with",
+      "startFrame": 1702,
+      "endFrame": 1716,
+      "highlight": false
+    },
+    {
+      "text": "next?",
+      "startFrame": 1716,
+      "endFrame": 1723,
+      "highlight": false
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "name": "roblox-remotion",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio",
+    "admin": "npm --prefix admin run dev",
+    "typecheck": "tsc --noEmit",
+    "flood:check": "tsc -p tsconfig.longform.json && node admin/node_modules/tsx/dist/cli.mjs --test admin/tests/longform.test.ts admin/tests/longformRender.test.ts",
+    "flood:draft": "node admin/node_modules/tsx/dist/cli.mjs scripts/render-flood.ts --draft",
+    "flood:render": "node admin/node_modules/tsx/dist/cli.mjs scripts/render-flood.ts",
+    "tts": ".venv\\Scripts\\python.exe scripts/generate-kokoro-tts.py",
+    "still": "remotion still SmileLawShort out/preview.png --frame=90 --gl=angle",
+    "render": "remotion render SmileLawShort out/in-this-town-smile-law.mp4 --gl=angle"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.1.2",
+    "@remotion/cli": "4.0.544",
+    "@remotion/google-fonts": "4.0.544",
+    "@remotion/media-utils": "4.0.544",
+    "@remotion/noise": "4.0.544",
+    "@remotion/paths": "4.0.544",
+    "@remotion/three": "4.0.544",
+    "@remotion/transitions": "4.0.544",
+    "gsap": "^3.15.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.544",
+    "three": "0.170.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.6",
+    "@types/three": "0.170.0",
+    "typescript": "5.8.3"
+  }
+}

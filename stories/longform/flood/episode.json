@@ -1,0 +1,90 @@
+{
+  "slug": "flood",
+  "title": "The Water Is Rising and My Best Friend Can't Swim",
+  "castAssignments": {
+    "huss": {
+      "kind": "huss"
+    },
+    "ethan": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797220234375-c21ea4",
+      "robloxId": "140056807520672",
+      "name": "Ethan",
+      "glbPath": "assets/imported-avatars/mf-craft-1797220234375-c21ea4/model.glb"
+    },
+    "mimi": {
+      "kind": "imported",
+      "jobId": "mf-1797184548297-642594",
+      "robloxId": "8175275955",
+      "name": "Mimi",
+      "glbPath": "assets/imported-avatars/mf-1797184548297-642594/model.glb"
+    },
+    "ryan": {
+      "kind": "imported",
+      "jobId": "mf-1797173633195-e6a9e9",
+      "robloxId": "1430602030",
+      "name": "Ryan",
+      "glbPath": "assets/imported-avatars/mf-1797173633195-e6a9e9/model.glb"
+    }
+  },
+  "voiceProfiles": {
+    "huss": {
+      "voice": "am_fenrir",
+      "pitchFactor": 1.14
+    },
+    "mimi": {
+      "voice": "af_heart",
+      "pitchFactor": 1.06
+    },
+    "ethan": {
+      "voice": "bm_george",
+      "pitchFactor": 1.16
+    },
+    "ryan": {
+      "voice": "am_michael",
+      "pitchFactor": 1.08
+    }
+  },
+  "chapters": [
+    {
+      "slug": "flood-1",
+      "frames": 1800,
+      "storyPath": "stories/longform/flood/1.json"
+    },
+    {
+      "slug": "flood-2",
+      "frames": 2700,
+      "storyPath": "stories/longform/flood/2.json"
+    },
+    {
+      "slug": "flood-3",
+      "frames": 2700,
+      "storyPath": "stories/longform/flood/3.json"
+    },
+    {
+      "slug": "flood-4",
+      "frames": 2700,
+      "storyPath": "stories/longform/flood/4.json"
+    },
+    {
+      "slug": "flood-5",
+      "frames": 2700,
+      "storyPath": "stories/longform/flood/5.json"
+    },
+    {
+      "slug": "flood-6",
+      "frames": 2700,
+      "storyPath": "stories/longform/flood/6.json"
+    },
+    {
+      "slug": "flood-7",
+      "frames": 2700,
+      "storyPath": "stories/longform/flood/7.json"
+    },
+    {
+      "slug": "flood-8",
+      "frames": 1800,
+      "storyPath": "stories/longform/flood/8.json"
+    }
+  ]
+}

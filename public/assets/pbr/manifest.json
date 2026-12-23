@@ -1,0 +1,38 @@
+{
+  "cobblestone": {
+    "source": "polyhaven:mossy_cobblestone",
+    "diffuse": "assets/pbr/cobblestone/diffuse.jpg",
+    "normal": "assets/pbr/cobblestone/normal.jpg",
+    "rough": "assets/pbr/cobblestone/rough.jpg"
+  },
+  "concrete": {
+    "source": "polyhaven:concrete_floor_02",
+    "diffuse": "assets/pbr/concrete/diffuse.jpg",
+    "normal": "assets/pbr/concrete/normal.jpg",
+    "rough": "assets/pbr/concrete/rough.jpg"
+  },
+  "brick": {
+    "source": "polyhaven:red_brick",
+    "diffuse": "assets/pbr/brick/diffuse.jpg",
+    "normal": "assets/pbr/brick/normal.jpg",
+    "rough": "assets/pbr/brick/rough.jpg"
+  },
+  "wood": {
+    "source": "polyhaven:wood_planks",
+    "diffuse": "assets/pbr/wood/diffuse.jpg",
+    "normal": "assets/pbr/wood/normal.jpg",
+    "rough": "assets/pbr/wood/rough.jpg"
+  },
+  "snow": {
+    "source": "polyhaven:snow_02",
+    "diffuse": "assets/pbr/snow/diffuse.jpg",
+    "normal": "assets/pbr/snow/normal.jpg",
+    "rough": "assets/pbr/snow/rough.jpg"
+  },
+  "desert": {
+    "source": "polyhaven:sand_01",
+    "diffuse": "assets/pbr/desert/diffuse.jpg",
+    "normal": "assets/pbr/desert/normal.jpg",
+    "rough": "assets/pbr/desert/rough.jpg"
+  }
+}

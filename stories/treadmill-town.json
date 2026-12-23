@@ -1,0 +1,1478 @@
+{
+  "title": "The Treadmill Town",
+  "slug": "treadmill-town",
+  "series": "In This Town",
+  "idea": "In this town, everyone lives on a giant moving treadmill—stop for three seconds and you vanish into the dark forever. Mom never looks tired as she pulls Huss every night while he sleeps. Every sunset, a town speaker asks everyone to step onto the side rail, and only Huss pays attention—until the treadmill hits maximum overdrive, Mom trusts Huss first to step onto the rail, the whole town follows, and the belt shuts off ('BELT EMPTY — POWER OFF'), letting Mom finally sit down and whisper 'I'm so tired, honey.'",
+  "genre": "emotional",
+  "targetSeconds": 64,
+  "ttsPreset": "viral_shorts",
+  "captionStyle": "tense",
+  "voice": "am_adam",
+  "baseSpeed": 1.25,
+  "pitchSpeedFactor": 1.36,
+  "voiceProfiles": {
+    "narrator": {
+      "voice": "am_adam",
+      "baseSpeed": 1.25,
+      "pitchFactor": 1.36
+    },
+    "protagonist": {
+      "voice": "am_adam",
+      "baseSpeed": 1.24,
+      "pitchFactor": 1.4
+    },
+    "mom": {
+      "voice": "af_bella",
+      "baseSpeed": 1.12,
+      "pitchFactor": 1.08
+    },
+    "pa_speaker": {
+      "voice": "am_onyx",
+      "baseSpeed": 1.04,
+      "pitchFactor": 0.94
+    },
+    "groom": {
+      "voice": "am_puck",
+      "baseSpeed": 1.22,
+      "pitchFactor": 1.24
+    },
+    "neighbor": {
+      "voice": "am_liam",
+      "baseSpeed": 1.22,
+      "pitchFactor": 1.2
+    }
+  },
+  "bgmFile": null,
+  "needsReview": false,
+  "reviewReason": null,
+  "roles": [
+    {
+      "id": "protagonist",
+      "label": "Huss (Nhân vật chính)"
+    },
+    {
+      "id": "mom",
+      "label": "Mẹ (Harper)"
+    },
+    {
+      "id": "groom",
+      "label": "Ryan (Cư dân / Chú rể)"
+    },
+    {
+      "id": "bride",
+      "label": "Mimi (Cư dân / Cô dâu)"
+    },
+    {
+      "id": "neighbor",
+      "label": "Avery (Hàng xóm)"
+    },
+    {
+      "id": "neighbor2",
+      "label": "Ethan (Cư dân thị trấn)"
+    }
+  ],
+  "castAssignments": {
+    "protagonist": {
+      "kind": "huss"
+    },
+    "mom": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797265788527-eff108",
+      "robloxId": "553722174",
+      "name": "NPC 13 - Harper",
+      "glbPath": "assets/imported-avatars/mf-craft-1797265788527-eff108/model.glb"
+    },
+    "groom": {
+      "kind": "imported",
+      "jobId": "mf-1797173633195-e6a9e9",
+      "robloxId": "1430602030",
+      "name": "Ryan",
+      "glbPath": "assets/imported-avatars/mf-1797173633195-e6a9e9/model.glb"
+    },
+    "bride": {
+      "kind": "imported",
+      "jobId": "mf-1797184548297-642594",
+      "robloxId": "8175275955",
+      "name": "Mimi",
+      "glbPath": "assets/imported-avatars/mf-1797184548297-642594/model.glb"
+    },
+    "neighbor": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797265791602-54782e",
+      "robloxId": "63690008",
+      "name": "NPC 17 - Avery",
+      "glbPath": "assets/imported-avatars/mf-craft-1797265791602-54782e/model.glb"
+    },
+    "neighbor2": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797220234375-c21ea4",
+      "robloxId": "140056807520672",
+      "name": "Ethan",
+      "glbPath": "assets/imported-avatars/mf-craft-1797220234375-c21ea4/model.glb"
+    }
+  },
+  "beats": [
+    {
+      "id": "beat_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, everyone lives on a giant moving treadmill—stop for three seconds and you vanish forever.",
+      "location": "treadmill_day",
+      "sfx": "tick",
+      "sfxDelaySec": 0.4,
+      "pauseAfterSec": 0.18
+    },
+    {
+      "id": "beat_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "You eat breakfast while jogging. Even weddings happen at four miles an hour on the belt.",
+      "location": "treadmill_day",
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "beat_3",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "And when you sleep, someone you love has to jog ahead and pull your harness rope.",
+      "location": "treadmill_day",
+      "pauseAfterSec": 0.18
+    },
+    {
+      "id": "beat_4",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "My mom was the most energetic runner in town. She always smiled and never looked tired.",
+      "location": "treadmill_day",
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "beat_5",
+      "scene": "world",
+      "speaker": "mom",
+      "text": "Sleep tight, honey—Mom's got plenty of energy left!",
+      "location": "treadmill_day",
+      "pauseAfterSec": 0.22
+    },
+    {
+      "id": "beat_6",
+      "scene": "stakes",
+      "speaker": "pa_speaker",
+      "text": "Daily reminder: please step onto the side rail.",
+      "location": "treadmill_sunset",
+      "sfx": "warn_beep",
+      "sfxDelaySec": 0.05,
+      "pauseAfterSec": 0.24
+    },
+    {
+      "id": "beat_7",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Every sunset, that cracked speaker said the same thing. Everyone ignored it out of fear—except me.",
+      "location": "treadmill_sunset",
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "beat_8",
+      "scene": "stakes",
+      "speaker": "mom",
+      "text": "Haha, you're the only kid who even looks over there.",
+      "location": "treadmill_sunset",
+      "pauseAfterSec": 0.24
+    },
+    {
+      "id": "beat_9",
+      "scene": "escalation",
+      "speaker": "narrator",
+      "text": "Until one night, red sirens blasted—and the treadmill suddenly accelerated to maximum speed!",
+      "location": "treadmill_alert",
+      "sfx": "alarm",
+      "sfxDelaySec": 0.35,
+      "pauseAfterSec": 0.18
+    },
+    {
+      "id": "beat_10",
+      "scene": "escalation",
+      "speaker": "groom",
+      "text": "Help! I can't keep up—it's pulling me into the dark!",
+      "location": "treadmill_alert",
+      "pauseAfterSec": 0.18
+    },
+    {
+      "id": "beat_11",
+      "scene": "escalation",
+      "speaker": "narrator",
+      "text": "I looked down at Mom's legs and froze. Her knees were shaking violently while she still forced a smile.",
+      "location": "treadmill_alert",
+      "sfx": "heartbeat",
+      "sfxDelaySec": 0.3,
+      "pauseAfterSec": 0.22
+    },
+    {
+      "id": "beat_12",
+      "scene": "climax",
+      "speaker": "pa_speaker",
+      "text": "EMERGENCY: STEP ONTO THE SIDE RAIL NOW!",
+      "location": "treadmill_alert",
+      "sfx": "siren_short",
+      "sfxDelaySec": 0.05,
+      "pauseAfterSec": 0.18
+    },
+    {
+      "id": "beat_13",
+      "scene": "climax",
+      "speaker": "protagonist",
+      "text": "MOM! THE SIDE RAIL! STEP OFF THE BELT!",
+      "location": "treadmill_alert",
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "beat_14",
+      "scene": "climax",
+      "speaker": "neighbor",
+      "text": "Don't listen to a kid! Leave the belt and you'll vanish!",
+      "location": "treadmill_alert",
+      "pauseAfterSec": 0.18
+    },
+    {
+      "id": "beat_15",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Nobody believed me—except Mom. She grabbed my hand and stepped straight onto the still metal rail.",
+      "location": "treadmill_alert",
+      "pauseAfterSec": 0.24
+    },
+    {
+      "id": "beat_16",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Our feet stopped—and we didn't vanish. Seeing us stand still, the whole town jumped onto the rail one by one.",
+      "location": "treadmill_sunset",
+      "pauseAfterSec": 0.28
+    },
+    {
+      "id": "beat_17",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The second the last foot left the belt, the entire treadmill clunked to a dead stop.",
+      "location": "treadmill_stopped",
+      "sfx": "thud",
+      "sfxDelaySec": 1.5,
+      "pauseAfterSec": 0.65
+    },
+    {
+      "id": "beat_18",
+      "scene": "finale",
+      "speaker": "mom",
+      "text": "I'm so tired, honey.",
+      "location": "treadmill_stopped",
+      "sfx": "finale_swell",
+      "sfxDelaySec": 0.25,
+      "pauseAfterSec": 0.85
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot_01_hook_treadmill",
+      "startSec": 0,
+      "endSec": 1.75,
+      "location": "treadmill_day",
+      "cameraType": "wide_push",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.4,
+            0.08,
+            -1.8
+          ],
+          "pose": "run",
+          "face": "focused"
+        },
+        {
+          "role": "mom",
+          "spot": [
+            1.8,
+            0.08,
+            -2.4
+          ],
+          "pose": "run",
+          "face": "happy"
+        },
+        {
+          "role": "neighbor",
+          "spot": [
+            -2,
+            0.08,
+            -5.8
+          ],
+          "pose": "walk",
+          "face": "focused"
+        }
+      ],
+      "note": "Hook: Toàn cảnh thị trấn sống trên máy chạy bộ khổng lồ"
+    },
+    {
+      "id": "shot_02_hook_void_warning",
+      "startSec": 1.75,
+      "endSec": 3.45,
+      "location": "treadmill_day",
+      "cameraType": "dramatic_low",
+      "focusRole": "neighbor",
+      "actors": [
+        {
+          "role": "neighbor",
+          "spot": [
+            0,
+            0.08,
+            2.2
+          ],
+          "moveTo": [
+            0,
+            0.08,
+            5.4
+          ],
+          "pose": "shocked",
+          "face": "scared"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.2,
+            0.08,
+            -2.6
+          ],
+          "pose": "run",
+          "face": "gasp"
+        }
+      ],
+      "note": "Người dừng chân bị băng chuyền cuốn tuột về vực tối phía sau"
+    },
+    {
+      "id": "shot_03_hook_huss_mcu",
+      "startSec": 3.45,
+      "endSec": 4.87,
+      "location": "treadmill_day",
+      "cameraType": "speaker_mcu",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.2,
+            0.08,
+            -1.8
+          ],
+          "pose": "run",
+          "face": "focused"
+        }
+      ],
+      "note": "Cận mặt Huss vừa chạy vừa nhìn chằm chằm về phía trước"
+    },
+    {
+      "id": "shot_04_eat_jog",
+      "startSec": 4.87,
+      "endSec": 6.8,
+      "location": "treadmill_day",
+      "cameraType": "medium_34",
+      "focusRole": "neighbor2",
+      "actors": [
+        {
+          "role": "neighbor2",
+          "spot": [
+            -1.5,
+            0.08,
+            -1.6
+          ],
+          "pose": "walk",
+          "face": "happy",
+          "prop": "cup"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            1.9,
+            0.08,
+            -2.4
+          ],
+          "pose": "walk",
+          "face": "focused",
+          "prop": "ice_cream"
+        }
+      ],
+      "note": "Montage #1: Vừa chạy bộ vừa ăn sáng trên băng chuyền"
+    },
+    {
+      "id": "shot_05_wedding_belt",
+      "startSec": 6.8,
+      "endSec": 8.78,
+      "location": "treadmill_day",
+      "cameraType": "two_shot",
+      "focusRole": "groom",
+      "showWeddingArch": true,
+      "actors": [
+        {
+          "role": "groom",
+          "spot": [
+            -1.8,
+            0.08,
+            -2.2
+          ],
+          "lookAt": "bride",
+          "pose": "walk",
+          "face": "happy"
+        },
+        {
+          "role": "bride",
+          "spot": [
+            1.8,
+            0.08,
+            -2.2
+          ],
+          "lookAt": "groom",
+          "pose": "walk",
+          "face": "happy"
+        }
+      ],
+      "note": "Montage #2: Đám cưới dưới cổng hoa diễn ra ngay trên băng chuyền đang chạy!"
+    },
+    {
+      "id": "shot_06_sleep_harness_wide",
+      "startSec": 8.78,
+      "endSec": 10.45,
+      "location": "treadmill_day",
+      "cameraType": "two_shot",
+      "focusRole": "mom",
+      "tetherRoles": [
+        "mom",
+        "protagonist"
+      ],
+      "actors": [
+        {
+          "role": "mom",
+          "spot": [
+            -0.8,
+            0.08,
+            -3.4
+          ],
+          "pose": "walk",
+          "face": "happy"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            -0.8,
+            0.08,
+            0.4
+          ],
+          "pose": "sit",
+          "face": "closed_eyes"
+        }
+      ],
+      "note": "Montage #3: Khi Huss ngủ gục, Mẹ buộc dây kéo an toàn và chạy phía trước giữ con"
+    },
+    {
+      "id": "shot_07_sleep_harness_cu",
+      "startSec": 10.45,
+      "endSec": 11.97,
+      "location": "treadmill_day",
+      "cameraType": "secondary_mcu",
+      "focusRole": "mom",
+      "tetherRoles": [
+        "mom",
+        "protagonist"
+      ],
+      "actors": [
+        {
+          "role": "mom",
+          "spot": [
+            -0.8,
+            0.08,
+            -3.4
+          ],
+          "lookAt": "protagonist",
+          "pose": "walk",
+          "face": "happy"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            -0.8,
+            0.08,
+            0.4
+          ],
+          "pose": "sit",
+          "face": "closed_eyes"
+        }
+      ],
+      "note": "Mẹ luôn tươi cười tràn đầy năng lượng khi kéo Huss ngủ"
+    },
+    {
+      "id": "shot_08_mom_energetic",
+      "startSec": 11.97,
+      "endSec": 14,
+      "location": "treadmill_day",
+      "cameraType": "medium_34",
+      "focusRole": "mom",
+      "actors": [
+        {
+          "role": "mom",
+          "spot": [
+            1.6,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "pose": "wave",
+          "face": "happy"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.8,
+            0.08,
+            -1.8
+          ],
+          "lookAt": "mom",
+          "pose": "walk",
+          "face": "happy"
+        }
+      ],
+      "note": "Mẹ là người năng động nhất thị trấn — chưa từng lộ vẻ mệt mỏi"
+    },
+    {
+      "id": "shot_08b_mom_smile_cu",
+      "startSec": 14,
+      "endSec": 16.03,
+      "location": "treadmill_day",
+      "cameraType": "speaker_mcu",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.8,
+            0.08,
+            -1.8
+          ],
+          "lookAt": "mom",
+          "pose": "walk",
+          "face": "happy"
+        },
+        {
+          "role": "mom",
+          "spot": [
+            1.6,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "pose": "wave",
+          "face": "happy"
+        }
+      ],
+      "note": "Huss ngắm mẹ đầy tự hào khi mẹ luôn cười tươi"
+    },
+    {
+      "id": "shot_09_mom_line",
+      "startSec": 16.03,
+      "endSec": 17.75,
+      "location": "treadmill_day",
+      "cameraType": "secondary_mcu",
+      "focusRole": "mom",
+      "actors": [
+        {
+          "role": "mom",
+          "spot": [
+            1.6,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "pose": "talk",
+          "face": "happy"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.8,
+            0.08,
+            -1.8
+          ],
+          "lookAt": "mom",
+          "pose": "walk",
+          "face": "happy"
+        }
+      ],
+      "note": "Mẹ cười ấm áp: Sleep tight, honey—Moms got plenty of energy left!"
+    },
+    {
+      "id": "shot_09b_huss_warm_nod",
+      "startSec": 17.75,
+      "endSec": 19.3,
+      "location": "treadmill_day",
+      "cameraType": "two_shot",
+      "focusRole": "mom",
+      "actors": [
+        {
+          "role": "mom",
+          "spot": [
+            1.6,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "pose": "talk",
+          "face": "happy"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.8,
+            0.08,
+            -1.8
+          ],
+          "lookAt": "mom",
+          "pose": "wave",
+          "face": "happy"
+        }
+      ],
+      "note": "Hai mẹ con vừa chạy vừa trò chuyện ấm áp"
+    },
+    {
+      "id": "shot_10_speaker_gantry",
+      "startSec": 19.3,
+      "endSec": 22.22,
+      "location": "treadmill_sunset",
+      "cameraType": "dramatic_low",
+      "focusRole": "protagonist",
+      "boardTitle": "DAILY REMINDER\nSTEP ONTO SIDE RAIL",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            1.6,
+            0.08,
+            -2.2
+          ],
+          "pose": "walk",
+          "face": "focused",
+          "headPitchOffset": -0.25
+        },
+        {
+          "role": "mom",
+          "spot": [
+            -1.8,
+            0.08,
+            -2.4
+          ],
+          "pose": "walk",
+          "face": "happy"
+        }
+      ],
+      "note": "Hoàng hôn: Loa trên cổng sắt phát thông báo nhắc đứng sang bên lề"
+    },
+    {
+      "id": "shot_11_town_ignores",
+      "startSec": 22.22,
+      "endSec": 24.35,
+      "location": "treadmill_sunset",
+      "cameraType": "wide_push",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "neighbor",
+          "spot": [
+            -2,
+            0.08,
+            -4.6
+          ],
+          "pose": "walk",
+          "face": "deadpan"
+        },
+        {
+          "role": "neighbor2",
+          "spot": [
+            1.4,
+            0.08,
+            -5.2
+          ],
+          "pose": "walk",
+          "face": "deadpan"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            2.2,
+            0.08,
+            -1.2
+          ],
+          "lookAt": [
+            4.85,
+            0.2,
+            -1.2
+          ],
+          "pose": "glance_turn",
+          "face": "focused"
+        }
+      ],
+      "note": "Cả thị trấn phớt lờ vì sợ — duy nhất Huss liếc nhìn thanh lề kim loại đứng yên bên phải"
+    },
+    {
+      "id": "shot_12_huss_curious_rail",
+      "startSec": 24.35,
+      "endSec": 26.48,
+      "location": "treadmill_sunset",
+      "cameraType": "speaker_mcu",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            2.2,
+            0.08,
+            -1.2
+          ],
+          "lookAt": [
+            4.85,
+            0.2,
+            -1.2
+          ],
+          "pose": "glance_turn",
+          "face": "focused"
+        },
+        {
+          "role": "mom",
+          "spot": [
+            -1.4,
+            0.08,
+            -1.8
+          ],
+          "lookAt": "protagonist",
+          "pose": "walk",
+          "face": "happy"
+        }
+      ],
+      "note": "Cận ánh mắt tò mò của Huss nhìn thanh lề kim loại sáng bóng"
+    },
+    {
+      "id": "shot_13_mom_laughs",
+      "startSec": 26.48,
+      "endSec": 29.15,
+      "location": "treadmill_sunset",
+      "cameraType": "two_shot",
+      "focusRole": "mom",
+      "actors": [
+        {
+          "role": "mom",
+          "spot": [
+            -1.4,
+            0.08,
+            -1.8
+          ],
+          "lookAt": "protagonist",
+          "pose": "talk",
+          "face": "happy"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            2,
+            0.08,
+            -1.6
+          ],
+          "lookAt": "mom",
+          "pose": "walk",
+          "face": "focused"
+        }
+      ],
+      "note": "Mẹ cười xoa đầu: Haha, youre the only kid who even looks over there"
+    },
+    {
+      "id": "shot_14_red_alarm_hits",
+      "startSec": 29.15,
+      "endSec": 31.4,
+      "location": "treadmill_alert",
+      "cameraType": "dramatic_low",
+      "focusRole": "protagonist",
+      "dutchTiltDeg": -8,
+      "speedLines": true,
+      "speedLinesColor": "#ef4444",
+      "boardTitle": "SPEED: MAX!!\nSTEP ONTO SIDE RAIL NOW",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            1.6,
+            0.08,
+            -2
+          ],
+          "pose": "run",
+          "face": "gasp"
+        },
+        {
+          "role": "mom",
+          "spot": [
+            -1.8,
+            0.08,
+            -2.2
+          ],
+          "pose": "run",
+          "face": "shocked"
+        }
+      ],
+      "note": "Báo động đỏ rú vang! Băng chuyền tăng tốc cực đại với speedLines đỏ rực"
+    },
+    {
+      "id": "shot_15_max_speed_panic",
+      "startSec": 31.4,
+      "endSec": 33.7,
+      "location": "treadmill_alert",
+      "cameraType": "wide_push",
+      "focusRole": "protagonist",
+      "speedLines": true,
+      "speedLinesColor": "#ef4444",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            1.6,
+            0.08,
+            -2
+          ],
+          "pose": "run",
+          "face": "scared"
+        },
+        {
+          "role": "mom",
+          "spot": [
+            -1.8,
+            0.08,
+            -2.2
+          ],
+          "pose": "run",
+          "face": "wince"
+        },
+        {
+          "role": "neighbor",
+          "spot": [
+            -2,
+            0.08,
+            -5.8
+          ],
+          "pose": "run",
+          "face": "scared"
+        }
+      ],
+      "note": "Mọi người hoảng loạn chạy bán sống bán chết khi tốc độ băng chuyền tăng vọt"
+    },
+    {
+      "id": "shot_16_ryan_slips",
+      "startSec": 33.7,
+      "endSec": 36.02,
+      "location": "treadmill_alert",
+      "cameraType": "combat_clash",
+      "focusRole": "groom",
+      "dutchTiltDeg": 10,
+      "actors": [
+        {
+          "role": "groom",
+          "spot": [
+            0,
+            0.08,
+            -0.4
+          ],
+          "moveTo": [
+            0,
+            0.08,
+            4.4
+          ],
+          "pose": "knocked_down",
+          "face": "scared"
+        },
+        {
+          "role": "bride",
+          "spot": [
+            -2.4,
+            0.08,
+            -3.2
+          ],
+          "lookAt": "groom",
+          "pose": "run",
+          "face": "gasp"
+        }
+      ],
+      "note": "Ryan trượt ngã bị cuốn giật lùi về phía bóng tối la hét cầu cứu!"
+    },
+    {
+      "id": "shot_17_huss_notices_mom",
+      "startSec": 36.02,
+      "endSec": 38.25,
+      "location": "treadmill_alert",
+      "cameraType": "speaker_mcu",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            1.6,
+            0.08,
+            -1.8
+          ],
+          "lookAt": "mom",
+          "pose": "run",
+          "face": "focused",
+          "faceTimeline": [
+            {
+              "atSec": 0.7,
+              "face": "gasp"
+            }
+          ],
+          "headPitchOffset": 0.28
+        },
+        {
+          "role": "mom",
+          "spot": [
+            -1.8,
+            0.08,
+            -2
+          ],
+          "pose": "run",
+          "face": "wince"
+        }
+      ],
+      "note": "Huss cúi nhìn xuống chân mẹ và chết lặng (focused -> gasp)"
+    },
+    {
+      "id": "shot_18_mom_shaking_knees",
+      "startSec": 38.25,
+      "endSec": 40.6,
+      "location": "treadmill_alert",
+      "cameraType": "secondary_mcu",
+      "focusRole": "mom",
+      "dutchTiltDeg": -6,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            1.6,
+            0.08,
+            -1.8
+          ],
+          "lookAt": "mom",
+          "pose": "run",
+          "face": "sad"
+        },
+        {
+          "role": "mom",
+          "spot": [
+            -1.8,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "pose": "run",
+          "face": "wince",
+          "faceTimeline": [
+            {
+              "atSec": 1,
+              "face": "happy"
+            }
+          ]
+        }
+      ],
+      "note": "Mẹ nhăn mặt kiệt sức (wince) nhưng hễ nhìn con lại gồng mình nở nụ cười (happy)!"
+    },
+    {
+      "id": "shot_19_pa_emergency",
+      "startSec": 40.6,
+      "endSec": 43.28,
+      "location": "treadmill_alert",
+      "cameraType": "dramatic_low",
+      "focusRole": "protagonist",
+      "boardTitle": "EMERGENCY!\nSTEP ONTO SIDE RAIL NOW!",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            1.6,
+            0.08,
+            -1.8
+          ],
+          "pose": "run",
+          "face": "focused"
+        },
+        {
+          "role": "mom",
+          "spot": [
+            -1.8,
+            0.08,
+            -2
+          ],
+          "pose": "run",
+          "face": "wince"
+        }
+      ],
+      "note": "Loa gào lên khẩn cấp: STEP ONTO THE SIDE RAIL NOW!"
+    },
+    {
+      "id": "shot_20_huss_screams_rail",
+      "startSec": 43.28,
+      "endSec": 45.1,
+      "location": "treadmill_alert",
+      "cameraType": "two_shot",
+      "focusRole": "protagonist",
+      "dutchTiltDeg": 7,
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            1.8,
+            0.08,
+            -1.6
+          ],
+          "lookAt": "mom",
+          "pose": "point",
+          "face": "angry"
+        },
+        {
+          "role": "mom",
+          "spot": [
+            -1.8,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "pose": "run",
+          "face": "gasp"
+        }
+      ],
+      "note": "Huss hét lớn chỉ thẳng sang thanh lề kim loại: MOM! STEP OFF THE BELT!"
+    },
+    {
+      "id": "shot_21_neighbor_panics",
+      "startSec": 45.1,
+      "endSec": 47.52,
+      "location": "treadmill_alert",
+      "cameraType": "secondary_mcu",
+      "focusRole": "neighbor",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            1.8,
+            0.08,
+            -1.6
+          ],
+          "pose": "point",
+          "face": "focused"
+        },
+        {
+          "role": "neighbor",
+          "spot": [
+            -1.8,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "pose": "shocked",
+          "face": "scared"
+        }
+      ],
+      "note": "Avery gào lên ngăn cản vì sợ bước ra khỏi băng chuyền là biến mất"
+    },
+    {
+      "id": "shot_22_mom_steps_on_rail",
+      "startSec": 47.52,
+      "endSec": 49.95,
+      "location": "treadmill_alert",
+      "cameraType": "two_shot",
+      "focusRole": "mom",
+      "actors": [
+        {
+          "role": "mom",
+          "spot": [
+            1,
+            0.08,
+            -2.2
+          ],
+          "moveTo": [
+            4.85,
+            0.22,
+            -2.2
+          ],
+          "pose": "run",
+          "poseTimeline": [
+            {
+              "atSec": 1.5,
+              "pose": "idle"
+            }
+          ],
+          "face": "focused",
+          "faceTimeline": [
+            {
+              "atSec": 1.5,
+              "face": "gasp"
+            }
+          ]
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            2.2,
+            0.08,
+            1
+          ],
+          "moveTo": [
+            4.85,
+            0.22,
+            1
+          ],
+          "pose": "run",
+          "poseTimeline": [
+            {
+              "atSec": 1.4,
+              "pose": "idle"
+            }
+          ],
+          "face": "focused",
+          "faceTimeline": [
+            {
+              "atSec": 1.4,
+              "face": "happy"
+            }
+          ]
+        }
+      ],
+      "note": "Mẹ tin tưởng con bước thẳng lên thanh lề kim loại bên phải (x=+4.85) và ĐỨNG YÊN!"
+    },
+    {
+      "id": "shot_23_standing_still_safe",
+      "startSec": 49.95,
+      "endSec": 52.25,
+      "location": "treadmill_sunset",
+      "cameraType": "medium_34",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            4.85,
+            0.22,
+            0.8
+          ],
+          "lookAt": "mom",
+          "pose": "idle",
+          "face": "happy"
+        },
+        {
+          "role": "mom",
+          "spot": [
+            4.85,
+            0.22,
+            -2.4
+          ],
+          "lookAt": "protagonist",
+          "pose": "idle",
+          "face": "gasp"
+        }
+      ],
+      "note": "Bàn chân hai mẹ con dừng hẳn trên thanh lề — hoàn toàn bình yên, không hề biến mất!"
+    },
+    {
+      "id": "shot_24_town_jumps_left_rail",
+      "startSec": 52.25,
+      "endSec": 54.7,
+      "location": "treadmill_sunset",
+      "cameraType": "wide_push",
+      "focusRole": "groom",
+      "actors": [
+        {
+          "role": "groom",
+          "spot": [
+            -1.4,
+            0.08,
+            -2.6
+          ],
+          "moveTo": [
+            -4.85,
+            0.22,
+            -2.6
+          ],
+          "pose": "run",
+          "poseTimeline": [
+            {
+              "atSec": 1.2,
+              "pose": "idle"
+            }
+          ],
+          "face": "gasp"
+        },
+        {
+          "role": "bride",
+          "spot": [
+            -1.6,
+            0.08,
+            0.8
+          ],
+          "moveTo": [
+            -4.85,
+            0.22,
+            0.8
+          ],
+          "pose": "run",
+          "poseTimeline": [
+            {
+              "atSec": 1.2,
+              "pose": "idle"
+            }
+          ],
+          "face": "happy"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            4.85,
+            0.22,
+            0.8
+          ],
+          "pose": "wave",
+          "face": "happy"
+        },
+        {
+          "role": "mom",
+          "spot": [
+            4.85,
+            0.22,
+            -2.4
+          ],
+          "pose": "idle",
+          "face": "happy"
+        }
+      ],
+      "note": "Thấy hai mẹ con đứng an toàn, Ryan & Mimi nhảy sang thanh lề bên trái!"
+    },
+    {
+      "id": "shot_25_last_runner_steps_off",
+      "startSec": 54.7,
+      "endSec": 57.17,
+      "location": "treadmill_sunset",
+      "cameraType": "wide_push",
+      "focusRole": "neighbor",
+      "actors": [
+        {
+          "role": "neighbor",
+          "spot": [
+            -0.4,
+            0.08,
+            -1.6
+          ],
+          "moveTo": [
+            -4.85,
+            0.22,
+            -1.6
+          ],
+          "pose": "run",
+          "poseTimeline": [
+            {
+              "atSec": 1.4,
+              "pose": "idle"
+            }
+          ],
+          "face": "gasp"
+        },
+        {
+          "role": "neighbor2",
+          "spot": [
+            -4.85,
+            0.22,
+            -5.2
+          ],
+          "pose": "idle",
+          "face": "happy"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            4.85,
+            0.22,
+            0.8
+          ],
+          "pose": "idle",
+          "face": "focused"
+        },
+        {
+          "role": "mom",
+          "spot": [
+            4.85,
+            0.22,
+            -2.4
+          ],
+          "pose": "idle",
+          "face": "focused"
+        }
+      ],
+      "note": "Người cuối cùng rời khỏi mặt băng chuyền sang thanh lề an toàn"
+    },
+    {
+      "id": "shot_26_belt_clunks_stop",
+      "startSec": 57.17,
+      "endSec": 59.15,
+      "location": "treadmill_stopped",
+      "cameraType": "wide_push",
+      "focusRole": "protagonist",
+      "boardTitle": "BELT EMPTY\nPOWER OFF",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            4.85,
+            0.22,
+            0.4
+          ],
+          "lookAt": [
+            0,
+            7.8,
+            -10.5
+          ],
+          "pose": "idle",
+          "face": "gasp"
+        },
+        {
+          "role": "mom",
+          "spot": [
+            4.85,
+            0.22,
+            -2.6
+          ],
+          "lookAt": [
+            0,
+            7.8,
+            -10.5
+          ],
+          "pose": "idle",
+          "face": "gasp"
+        },
+        {
+          "role": "neighbor",
+          "spot": [
+            -4.85,
+            0.22,
+            -1.8
+          ],
+          "lookAt": [
+            0,
+            7.8,
+            -10.5
+          ],
+          "pose": "idle",
+          "face": "gasp"
+        }
+      ],
+      "note": "CẠCH! Băng chuyền khổng lồ dừng hẳn — bảng đèn bật xanh: BELT EMPTY — POWER OFF!"
+    },
+    {
+      "id": "shot_27_led_sign_reveal",
+      "startSec": 59.15,
+      "endSec": 61,
+      "location": "treadmill_stopped",
+      "cameraType": "dramatic_low",
+      "focusRole": "protagonist",
+      "boardTitle": "BELT EMPTY\nPOWER OFF",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            4.85,
+            0.22,
+            0.4
+          ],
+          "pose": "idle",
+          "face": "gasp",
+          "headPitchOffset": -0.25
+        },
+        {
+          "role": "mom",
+          "spot": [
+            4.85,
+            0.22,
+            -2.6
+          ],
+          "pose": "idle",
+          "face": "sad",
+          "headPitchOffset": -0.2
+        }
+      ],
+      "note": "Show, dont tell: Cả thị trấn lặng đi nhìn dòng chữ BELT EMPTY — POWER OFF"
+    },
+    {
+      "id": "shot_28_mom_sits_on_belt",
+      "startSec": 61,
+      "endSec": 62.35,
+      "location": "treadmill_stopped",
+      "cameraType": "two_shot",
+      "focusRole": "mom",
+      "boardTitle": "BELT EMPTY\nPOWER OFF",
+      "actors": [
+        {
+          "role": "mom",
+          "spot": [
+            -1.4,
+            0.08,
+            -1.2
+          ],
+          "lookAt": "protagonist",
+          "pose": "sit",
+          "face": "sad"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            1.8,
+            0.08,
+            -1
+          ],
+          "lookAt": "mom",
+          "pose": "idle",
+          "face": "sad"
+        }
+      ],
+      "note": "Lần đầu tiên trong đời, Mẹ ngồi bệt xuống mặt băng chuyền đã đứng im, giọt nước mắt lấp lánh"
+    },
+    {
+      "id": "shot_29_mom_whisper_finale",
+      "startSec": 62.35,
+      "endSec": 63.66,
+      "location": "treadmill_stopped",
+      "cameraType": "finale_pullback",
+      "focusRole": "mom",
+      "boardTitle": "BELT EMPTY\nPOWER OFF",
+      "actors": [
+        {
+          "role": "mom",
+          "spot": [
+            -1.4,
+            0.08,
+            -1.2
+          ],
+          "lookAt": "protagonist",
+          "pose": "sit",
+          "face": "sad"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            1.8,
+            0.08,
+            -1
+          ],
+          "lookAt": "mom",
+          "pose": "hesitate",
+          "face": "sad"
+        }
+      ],
+      "note": "Kết chạm tim: Mẹ khẽ thì thầm Im so tired, honey dưới ánh đèn xanh BELT EMPTY — POWER OFF"
+    }
+  ]
+}

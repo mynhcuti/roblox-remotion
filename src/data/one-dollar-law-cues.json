@@ -1,0 +1,699 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 40.048,
+  "durationInFrames": 1202,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, the Mayor banned everyone from owning more than one single dollar.",
+      "startFrame": 5,
+      "endFrame": 93,
+      "startSec": 0.16,
+      "endSec": 3.111
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "mayor",
+      "text": "Anyone caught holding TWO dollars goes straight to jail!",
+      "startFrame": 96,
+      "endFrame": 157,
+      "startSec": 3.186,
+      "endSec": 5.247
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "So every morning, the baker sells an entire giant wedding cake for just one coin.",
+      "startFrame": 160,
+      "endFrame": 259,
+      "startSec": 5.322,
+      "endSec": 8.621
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Even at the hospital, full surgery costs one dollar, and nobody dares keep change.",
+      "startFrame": 261,
+      "endFrame": 369,
+      "startSec": 8.696,
+      "endSec": 12.306
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "My friend Max worked hard all week and never kept a single extra penny.",
+      "startFrame": 371,
+      "endFrame": 462,
+      "startSec": 12.381,
+      "endSec": 15.401
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Until Tuesday night, when he spotted a shiny gold coin glowing outside City Hall.",
+      "startFrame": 464,
+      "endFrame": 569,
+      "startSec": 15.476,
+      "endSec": 18.965
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "max",
+      "text": "Wait... why is there a trail of gold coins going under the Mayor's stairs?",
+      "startFrame": 571,
+      "endFrame": 649,
+      "startSec": 19.04,
+      "endSec": 21.648
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "police",
+      "text": "FREEZE! Drop that second coin right now, kid!",
+      "startFrame": 652,
+      "endFrame": 703,
+      "startSec": 21.723,
+      "endSec": 23.417
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "max",
+      "text": "Officer, it is NOT mine! Look under those stairs!",
+      "startFrame": 705,
+      "endFrame": 762,
+      "startSec": 23.492,
+      "endSec": 25.386
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "They kicked open the secret vault door and froze in total shock.",
+      "startFrame": 764,
+      "endFrame": 840,
+      "startSec": 25.461,
+      "endSec": 27.999
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The Mayor was hoarding TEN MILLION DOLLARS collected from everyone's fines!",
+      "startFrame": 842,
+      "endFrame": 923,
+      "startSec": 28.074,
+      "endSec": 30.758
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "mayor",
+      "text": "WAIT! I can explain! That pile is just my emergency dollar!",
+      "startFrame": 925,
+      "endFrame": 999,
+      "startSec": 30.833,
+      "endSec": 33.313
+    },
+    {
+      "id": "twist_4",
+      "scene": "twist",
+      "speaker": "police",
+      "text": "Nice try, Mayor! You are under arrest for ten million counts!",
+      "startFrame": 1002,
+      "endFrame": 1073,
+      "startSec": 33.388,
+      "endSec": 35.775
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "The next day, the town abolished the law and elected Max as the brand new Mayor!",
+      "startFrame": 1076,
+      "endFrame": 1175,
+      "startSec": 35.85,
+      "endSec": 39.173
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 19,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor banned",
+      "startFrame": 19,
+      "endFrame": 38,
+      "highlight": false
+    },
+    {
+      "text": "everyone from",
+      "startFrame": 38,
+      "endFrame": 54,
+      "highlight": false
+    },
+    {
+      "text": "owning more",
+      "startFrame": 54,
+      "endFrame": 67,
+      "highlight": false
+    },
+    {
+      "text": "than one",
+      "startFrame": 67,
+      "endFrame": 76,
+      "highlight": false
+    },
+    {
+      "text": "single dollar.",
+      "startFrame": 76,
+      "endFrame": 93,
+      "highlight": false
+    },
+    {
+      "text": "Anyone caught",
+      "startFrame": 96,
+      "endFrame": 111,
+      "highlight": false
+    },
+    {
+      "text": "holding",
+      "startFrame": 111,
+      "endFrame": 120,
+      "highlight": false
+    },
+    {
+      "text": "TWO",
+      "startFrame": 120,
+      "endFrame": 124,
+      "highlight": true
+    },
+    {
+      "text": "dollars goes",
+      "startFrame": 124,
+      "endFrame": 138,
+      "highlight": false
+    },
+    {
+      "text": "straight to",
+      "startFrame": 138,
+      "endFrame": 151,
+      "highlight": false
+    },
+    {
+      "text": "jail!",
+      "startFrame": 151,
+      "endFrame": 157,
+      "highlight": false
+    },
+    {
+      "text": "So every",
+      "startFrame": 160,
+      "endFrame": 170,
+      "highlight": false
+    },
+    {
+      "text": "morning, the",
+      "startFrame": 170,
+      "endFrame": 186,
+      "highlight": false
+    },
+    {
+      "text": "baker sells",
+      "startFrame": 186,
+      "endFrame": 201,
+      "highlight": false
+    },
+    {
+      "text": "an entire giant",
+      "startFrame": 201,
+      "endFrame": 220,
+      "highlight": false
+    },
+    {
+      "text": "wedding cake",
+      "startFrame": 220,
+      "endFrame": 236,
+      "highlight": false
+    },
+    {
+      "text": "for just one",
+      "startFrame": 236,
+      "endFrame": 251,
+      "highlight": false
+    },
+    {
+      "text": "coin.",
+      "startFrame": 251,
+      "endFrame": 259,
+      "highlight": false
+    },
+    {
+      "text": "Even at",
+      "startFrame": 261,
+      "endFrame": 270,
+      "highlight": false
+    },
+    {
+      "text": "the hospital,",
+      "startFrame": 270,
+      "endFrame": 289,
+      "highlight": false
+    },
+    {
+      "text": "full surgery",
+      "startFrame": 289,
+      "endFrame": 306,
+      "highlight": false
+    },
+    {
+      "text": "costs one",
+      "startFrame": 306,
+      "endFrame": 319,
+      "highlight": false
+    },
+    {
+      "text": "dollar, and",
+      "startFrame": 319,
+      "endFrame": 335,
+      "highlight": false
+    },
+    {
+      "text": "nobody dares",
+      "startFrame": 335,
+      "endFrame": 352,
+      "highlight": false
+    },
+    {
+      "text": "keep change.",
+      "startFrame": 352,
+      "endFrame": 369,
+      "highlight": false
+    },
+    {
+      "text": "My friend Max",
+      "startFrame": 371,
+      "endFrame": 389,
+      "highlight": false
+    },
+    {
+      "text": "worked hard",
+      "startFrame": 389,
+      "endFrame": 404,
+      "highlight": false
+    },
+    {
+      "text": "all week",
+      "startFrame": 404,
+      "endFrame": 415,
+      "highlight": false
+    },
+    {
+      "text": "and never kept",
+      "startFrame": 415,
+      "endFrame": 434,
+      "highlight": false
+    },
+    {
+      "text": "a single extra",
+      "startFrame": 434,
+      "endFrame": 453,
+      "highlight": false
+    },
+    {
+      "text": "penny.",
+      "startFrame": 453,
+      "endFrame": 462,
+      "highlight": false
+    },
+    {
+      "text": "Until Tuesday",
+      "startFrame": 464,
+      "endFrame": 483,
+      "highlight": false
+    },
+    {
+      "text": "night, when",
+      "startFrame": 483,
+      "endFrame": 498,
+      "highlight": false
+    },
+    {
+      "text": "he spotted",
+      "startFrame": 498,
+      "endFrame": 512,
+      "highlight": false
+    },
+    {
+      "text": "a shiny gold",
+      "startFrame": 512,
+      "endFrame": 527,
+      "highlight": false
+    },
+    {
+      "text": "coin glowing",
+      "startFrame": 527,
+      "endFrame": 544,
+      "highlight": false
+    },
+    {
+      "text": "outside City",
+      "startFrame": 544,
+      "endFrame": 561,
+      "highlight": false
+    },
+    {
+      "text": "Hall.",
+      "startFrame": 561,
+      "endFrame": 569,
+      "highlight": false
+    },
+    {
+      "text": "Wait... why",
+      "startFrame": 571,
+      "endFrame": 584,
+      "highlight": false
+    },
+    {
+      "text": "is there a",
+      "startFrame": 584,
+      "endFrame": 594,
+      "highlight": false
+    },
+    {
+      "text": "trail of",
+      "startFrame": 594,
+      "endFrame": 603,
+      "highlight": false
+    },
+    {
+      "text": "gold coins",
+      "startFrame": 603,
+      "endFrame": 615,
+      "highlight": false
+    },
+    {
+      "text": "going under",
+      "startFrame": 615,
+      "endFrame": 628,
+      "highlight": false
+    },
+    {
+      "text": "the Mayor's",
+      "startFrame": 628,
+      "endFrame": 640,
+      "highlight": false
+    },
+    {
+      "text": "stairs?",
+      "startFrame": 640,
+      "endFrame": 649,
+      "highlight": false
+    },
+    {
+      "text": "FREEZE!",
+      "startFrame": 652,
+      "endFrame": 661,
+      "highlight": true
+    },
+    {
+      "text": "Drop that",
+      "startFrame": 661,
+      "endFrame": 672,
+      "highlight": false
+    },
+    {
+      "text": "second coin",
+      "startFrame": 672,
+      "endFrame": 685,
+      "highlight": false
+    },
+    {
+      "text": "right now,",
+      "startFrame": 685,
+      "endFrame": 697,
+      "highlight": false
+    },
+    {
+      "text": "kid!",
+      "startFrame": 697,
+      "endFrame": 703,
+      "highlight": false
+    },
+    {
+      "text": "Officer, it",
+      "startFrame": 705,
+      "endFrame": 719,
+      "highlight": false
+    },
+    {
+      "text": "is",
+      "startFrame": 719,
+      "endFrame": 721,
+      "highlight": false
+    },
+    {
+      "text": "NOT",
+      "startFrame": 721,
+      "endFrame": 726,
+      "highlight": true
+    },
+    {
+      "text": "mine! Look",
+      "startFrame": 726,
+      "endFrame": 738,
+      "highlight": false
+    },
+    {
+      "text": "under those",
+      "startFrame": 738,
+      "endFrame": 752,
+      "highlight": false
+    },
+    {
+      "text": "stairs!",
+      "startFrame": 752,
+      "endFrame": 762,
+      "highlight": false
+    },
+    {
+      "text": "They kicked",
+      "startFrame": 764,
+      "endFrame": 778,
+      "highlight": false
+    },
+    {
+      "text": "open the",
+      "startFrame": 778,
+      "endFrame": 788,
+      "highlight": false
+    },
+    {
+      "text": "secret vault",
+      "startFrame": 788,
+      "endFrame": 804,
+      "highlight": false
+    },
+    {
+      "text": "door and",
+      "startFrame": 804,
+      "endFrame": 814,
+      "highlight": false
+    },
+    {
+      "text": "froze in",
+      "startFrame": 814,
+      "endFrame": 824,
+      "highlight": false
+    },
+    {
+      "text": "total shock.",
+      "startFrame": 824,
+      "endFrame": 840,
+      "highlight": false
+    },
+    {
+      "text": "The Mayor was",
+      "startFrame": 842,
+      "endFrame": 856,
+      "highlight": false
+    },
+    {
+      "text": "hoarding",
+      "startFrame": 856,
+      "endFrame": 866,
+      "highlight": false
+    },
+    {
+      "text": "TEN",
+      "startFrame": 866,
+      "endFrame": 869,
+      "highlight": true
+    },
+    {
+      "text": "MILLION",
+      "startFrame": 869,
+      "endFrame": 878,
+      "highlight": true
+    },
+    {
+      "text": "DOLLARS",
+      "startFrame": 878,
+      "endFrame": 887,
+      "highlight": true
+    },
+    {
+      "text": "collected from",
+      "startFrame": 887,
+      "endFrame": 903,
+      "highlight": false
+    },
+    {
+      "text": "everyone's",
+      "startFrame": 903,
+      "endFrame": 915,
+      "highlight": false
+    },
+    {
+      "text": "fines!",
+      "startFrame": 915,
+      "endFrame": 923,
+      "highlight": false
+    },
+    {
+      "text": "WAIT!",
+      "startFrame": 925,
+      "endFrame": 933,
+      "highlight": true
+    },
+    {
+      "text": "I can",
+      "startFrame": 933,
+      "endFrame": 939,
+      "highlight": false
+    },
+    {
+      "text": "explain! That",
+      "startFrame": 939,
+      "endFrame": 957,
+      "highlight": false
+    },
+    {
+      "text": "pile is",
+      "startFrame": 957,
+      "endFrame": 966,
+      "highlight": false
+    },
+    {
+      "text": "just my",
+      "startFrame": 966,
+      "endFrame": 975,
+      "highlight": false
+    },
+    {
+      "text": "emergency",
+      "startFrame": 975,
+      "endFrame": 989,
+      "highlight": false
+    },
+    {
+      "text": "dollar!",
+      "startFrame": 989,
+      "endFrame": 999,
+      "highlight": false
+    },
+    {
+      "text": "Nice try,",
+      "startFrame": 1002,
+      "endFrame": 1013,
+      "highlight": false
+    },
+    {
+      "text": "Mayor! You",
+      "startFrame": 1013,
+      "endFrame": 1026,
+      "highlight": false
+    },
+    {
+      "text": "are under arrest",
+      "startFrame": 1026,
+      "endFrame": 1045,
+      "highlight": false
+    },
+    {
+      "text": "for ten million",
+      "startFrame": 1045,
+      "endFrame": 1063,
+      "highlight": false
+    },
+    {
+      "text": "counts!",
+      "startFrame": 1063,
+      "endFrame": 1073,
+      "highlight": false
+    },
+    {
+      "text": "The next day,",
+      "startFrame": 1076,
+      "endFrame": 1092,
+      "highlight": false
+    },
+    {
+      "text": "the town",
+      "startFrame": 1092,
+      "endFrame": 1103,
+      "highlight": false
+    },
+    {
+      "text": "abolished the",
+      "startFrame": 1103,
+      "endFrame": 1122,
+      "highlight": false
+    },
+    {
+      "text": "law and",
+      "startFrame": 1122,
+      "endFrame": 1131,
+      "highlight": false
+    },
+    {
+      "text": "elected Max",
+      "startFrame": 1131,
+      "endFrame": 1146,
+      "highlight": false
+    },
+    {
+      "text": "as the",
+      "startFrame": 1146,
+      "endFrame": 1154,
+      "highlight": false
+    },
+    {
+      "text": "brand new",
+      "startFrame": 1154,
+      "endFrame": 1166,
+      "highlight": false
+    },
+    {
+      "text": "Mayor!",
+      "startFrame": 1166,
+      "endFrame": 1175,
+      "highlight": false
+    }
+  ]
+}

@@ -1,0 +1,709 @@
+{
+  "fps": 30,
+  "sampleRate": 24000,
+  "durationInSeconds": 42.731,
+  "durationInFrames": 1282,
+  "voice": "am_adam",
+  "baseSpeed": 1.02,
+  "pitchSpeedFactor": 1.35,
+  "beatTimings": [
+    {
+      "id": "hook_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, the old brass elevator takes you to ANY year you can remember.",
+      "startFrame": 5,
+      "endFrame": 93,
+      "startSec": 0.16,
+      "endSec": 3.09
+    },
+    {
+      "id": "hook_2",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "You press a year on the glowing panel, and the doors open straight into that memory.",
+      "startFrame": 95,
+      "endFrame": 189,
+      "startSec": 3.165,
+      "endSec": 6.314
+    },
+    {
+      "id": "world_1",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Tonight, Maya only wanted ONE thing: to see her childhood dog, Max, one last time.",
+      "startFrame": 192,
+      "endFrame": 298,
+      "startSec": 6.389,
+      "endSec": 9.934
+    },
+    {
+      "id": "world_2",
+      "scene": "world",
+      "speaker": "maya",
+      "text": "Twenty-eighteen. Please, let me see him again.",
+      "startFrame": 300,
+      "endFrame": 351,
+      "startSec": 10.009,
+      "endSec": 11.71
+    },
+    {
+      "id": "stakes_1",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "The brass dial spun backward. Twenty-twenty-six, twenty-twenty, TWENTY-EIGHTEEN.",
+      "startFrame": 354,
+      "endFrame": 448,
+      "startSec": 11.785,
+      "endSec": 14.943
+    },
+    {
+      "id": "stakes_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Ding. The heavy brass doors slid open.",
+      "startFrame": 451,
+      "endFrame": 500,
+      "startSec": 15.018,
+      "endSec": 16.657
+    },
+    {
+      "id": "stakes_3",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Nothing. Just an empty, dusty apartment. No dog bowl. No bark.",
+      "startFrame": 502,
+      "endFrame": 589,
+      "startSec": 16.732,
+      "endSec": 19.624
+    },
+    {
+      "id": "stakes_4",
+      "scene": "stakes",
+      "speaker": "maya",
+      "text": "Wait, where is he? Did I get the year WRONG?!",
+      "startFrame": 591,
+      "endFrame": 638,
+      "startSec": 19.699,
+      "endSec": 21.267
+    },
+    {
+      "id": "climax_1",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "Her heart sank. She rushed back inside and slammed TWENTY-SEVENTEEN.",
+      "startFrame": 640,
+      "endFrame": 727,
+      "startSec": 21.342,
+      "endSec": 24.221
+    },
+    {
+      "id": "climax_2",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "The heavy doors started grinding shut. Three inches left, two inches.",
+      "startFrame": 729,
+      "endFrame": 814,
+      "startSec": 24.296,
+      "endSec": 27.135
+    },
+    {
+      "id": "twist_1",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "THUD! Right before they locked, a muddy golden paw wedged straight through the gap!",
+      "startFrame": 816,
+      "endFrame": 903,
+      "startSec": 27.21,
+      "endSec": 30.088
+    },
+    {
+      "id": "twist_2",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "The doors popped open, and there stood Max, wagging his tail, covered in mud!",
+      "startFrame": 905,
+      "endFrame": 994,
+      "startSec": 30.163,
+      "endSec": 33.124
+    },
+    {
+      "id": "twist_3",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Every time she left twenty-eighteen, he heard the elevator and chased her down the stairs.",
+      "startFrame": 996,
+      "endFrame": 1096,
+      "startSec": 33.199,
+      "endSec": 36.529
+    },
+    {
+      "id": "finale_1",
+      "scene": "finale",
+      "speaker": "maya",
+      "text": "Max! You followed me from floor to floor!",
+      "startFrame": 1098,
+      "endFrame": 1144,
+      "startSec": 36.604,
+      "endSec": 38.143
+    },
+    {
+      "id": "finale_2",
+      "scene": "finale",
+      "speaker": "narrator",
+      "text": "In this town, the elevator takes you to the past, but true loyalty finds you on EVERY floor.",
+      "startFrame": 1147,
+      "endFrame": 1256,
+      "startSec": 38.218,
+      "endSec": 41.856
+    }
+  ],
+  "captions": [
+    {
+      "text": "In this town,",
+      "startFrame": 5,
+      "endFrame": 20,
+      "highlight": false
+    },
+    {
+      "text": "the old brass",
+      "startFrame": 20,
+      "endFrame": 36,
+      "highlight": false
+    },
+    {
+      "text": "elevator takes",
+      "startFrame": 36,
+      "endFrame": 54,
+      "highlight": false
+    },
+    {
+      "text": "you to",
+      "startFrame": 54,
+      "endFrame": 62,
+      "highlight": false
+    },
+    {
+      "text": "ANY",
+      "startFrame": 62,
+      "endFrame": 66,
+      "highlight": true
+    },
+    {
+      "text": "year you",
+      "startFrame": 66,
+      "endFrame": 76,
+      "highlight": false
+    },
+    {
+      "text": "can remember.",
+      "startFrame": 76,
+      "endFrame": 93,
+      "highlight": false
+    },
+    {
+      "text": "You press",
+      "startFrame": 95,
+      "endFrame": 106,
+      "highlight": false
+    },
+    {
+      "text": "a year on",
+      "startFrame": 106,
+      "endFrame": 115,
+      "highlight": false
+    },
+    {
+      "text": "the glowing",
+      "startFrame": 115,
+      "endFrame": 129,
+      "highlight": false
+    },
+    {
+      "text": "panel, and",
+      "startFrame": 129,
+      "endFrame": 142,
+      "highlight": false
+    },
+    {
+      "text": "the doors open",
+      "startFrame": 142,
+      "endFrame": 158,
+      "highlight": false
+    },
+    {
+      "text": "straight into",
+      "startFrame": 158,
+      "endFrame": 174,
+      "highlight": false
+    },
+    {
+      "text": "that memory.",
+      "startFrame": 174,
+      "endFrame": 189,
+      "highlight": false
+    },
+    {
+      "text": "Tonight, Maya",
+      "startFrame": 192,
+      "endFrame": 210,
+      "highlight": false
+    },
+    {
+      "text": "only wanted",
+      "startFrame": 210,
+      "endFrame": 226,
+      "highlight": false
+    },
+    {
+      "text": "ONE",
+      "startFrame": 226,
+      "endFrame": 231,
+      "highlight": true
+    },
+    {
+      "text": "thing: to",
+      "startFrame": 231,
+      "endFrame": 243,
+      "highlight": false
+    },
+    {
+      "text": "see her",
+      "startFrame": 243,
+      "endFrame": 253,
+      "highlight": false
+    },
+    {
+      "text": "childhood dog,",
+      "startFrame": 253,
+      "endFrame": 273,
+      "highlight": false
+    },
+    {
+      "text": "Max, one",
+      "startFrame": 273,
+      "endFrame": 284,
+      "highlight": false
+    },
+    {
+      "text": "last time.",
+      "startFrame": 284,
+      "endFrame": 298,
+      "highlight": false
+    },
+    {
+      "text": "Twenty-eighteen.",
+      "startFrame": 300,
+      "endFrame": 321,
+      "highlight": false
+    },
+    {
+      "text": "Please, let",
+      "startFrame": 321,
+      "endFrame": 333,
+      "highlight": false
+    },
+    {
+      "text": "me see",
+      "startFrame": 333,
+      "endFrame": 340,
+      "highlight": false
+    },
+    {
+      "text": "him again.",
+      "startFrame": 340,
+      "endFrame": 351,
+      "highlight": false
+    },
+    {
+      "text": "The brass dial",
+      "startFrame": 354,
+      "endFrame": 369,
+      "highlight": false
+    },
+    {
+      "text": "spun backward.",
+      "startFrame": 369,
+      "endFrame": 386,
+      "highlight": false
+    },
+    {
+      "text": "Twenty-twenty-six,",
+      "startFrame": 386,
+      "endFrame": 409,
+      "highlight": false
+    },
+    {
+      "text": "twenty-twenty,",
+      "startFrame": 409,
+      "endFrame": 428,
+      "highlight": false
+    },
+    {
+      "text": "TWENTY-EIGHTEEN.",
+      "startFrame": 428,
+      "endFrame": 448,
+      "highlight": true
+    },
+    {
+      "text": "Ding. The",
+      "startFrame": 451,
+      "endFrame": 463,
+      "highlight": false
+    },
+    {
+      "text": "heavy brass",
+      "startFrame": 463,
+      "endFrame": 478,
+      "highlight": false
+    },
+    {
+      "text": "doors slid",
+      "startFrame": 478,
+      "endFrame": 492,
+      "highlight": false
+    },
+    {
+      "text": "open.",
+      "startFrame": 492,
+      "endFrame": 500,
+      "highlight": false
+    },
+    {
+      "text": "Nothing. Just",
+      "startFrame": 502,
+      "endFrame": 522,
+      "highlight": false
+    },
+    {
+      "text": "an empty, dusty",
+      "startFrame": 522,
+      "endFrame": 544,
+      "highlight": false
+    },
+    {
+      "text": "apartment. No",
+      "startFrame": 544,
+      "endFrame": 564,
+      "highlight": false
+    },
+    {
+      "text": "dog bowl.",
+      "startFrame": 564,
+      "endFrame": 577,
+      "highlight": false
+    },
+    {
+      "text": "No bark.",
+      "startFrame": 577,
+      "endFrame": 589,
+      "highlight": false
+    },
+    {
+      "text": "Wait, where",
+      "startFrame": 591,
+      "endFrame": 604,
+      "highlight": false
+    },
+    {
+      "text": "is he? Did",
+      "startFrame": 604,
+      "endFrame": 614,
+      "highlight": false
+    },
+    {
+      "text": "I get",
+      "startFrame": 614,
+      "endFrame": 620,
+      "highlight": false
+    },
+    {
+      "text": "the year",
+      "startFrame": 620,
+      "endFrame": 629,
+      "highlight": false
+    },
+    {
+      "text": "WRONG?!",
+      "startFrame": 629,
+      "endFrame": 638,
+      "highlight": true
+    },
+    {
+      "text": "Her heart sank.",
+      "startFrame": 640,
+      "endFrame": 659,
+      "highlight": false
+    },
+    {
+      "text": "She rushed",
+      "startFrame": 659,
+      "endFrame": 672,
+      "highlight": false
+    },
+    {
+      "text": "back inside",
+      "startFrame": 672,
+      "endFrame": 687,
+      "highlight": false
+    },
+    {
+      "text": "and slammed",
+      "startFrame": 687,
+      "endFrame": 702,
+      "highlight": false
+    },
+    {
+      "text": "TWENTY-SEVENTEEN.",
+      "startFrame": 702,
+      "endFrame": 727,
+      "highlight": true
+    },
+    {
+      "text": "The heavy doors",
+      "startFrame": 729,
+      "endFrame": 748,
+      "highlight": false
+    },
+    {
+      "text": "started",
+      "startFrame": 748,
+      "endFrame": 758,
+      "highlight": false
+    },
+    {
+      "text": "grinding shut.",
+      "startFrame": 758,
+      "endFrame": 777,
+      "highlight": false
+    },
+    {
+      "text": "Three inches",
+      "startFrame": 777,
+      "endFrame": 792,
+      "highlight": false
+    },
+    {
+      "text": "left, two",
+      "startFrame": 792,
+      "endFrame": 804,
+      "highlight": false
+    },
+    {
+      "text": "inches.",
+      "startFrame": 804,
+      "endFrame": 814,
+      "highlight": false
+    },
+    {
+      "text": "THUD!",
+      "startFrame": 816,
+      "endFrame": 822,
+      "highlight": true
+    },
+    {
+      "text": "Right before",
+      "startFrame": 822,
+      "endFrame": 836,
+      "highlight": false
+    },
+    {
+      "text": "they locked,",
+      "startFrame": 836,
+      "endFrame": 850,
+      "highlight": false
+    },
+    {
+      "text": "a muddy golden",
+      "startFrame": 850,
+      "endFrame": 864,
+      "highlight": false
+    },
+    {
+      "text": "paw wedged",
+      "startFrame": 864,
+      "endFrame": 875,
+      "highlight": false
+    },
+    {
+      "text": "straight",
+      "startFrame": 875,
+      "endFrame": 885,
+      "highlight": false
+    },
+    {
+      "text": "through the",
+      "startFrame": 885,
+      "endFrame": 898,
+      "highlight": false
+    },
+    {
+      "text": "gap!",
+      "startFrame": 898,
+      "endFrame": 903,
+      "highlight": false
+    },
+    {
+      "text": "The doors popped",
+      "startFrame": 905,
+      "endFrame": 924,
+      "highlight": false
+    },
+    {
+      "text": "open, and",
+      "startFrame": 924,
+      "endFrame": 935,
+      "highlight": false
+    },
+    {
+      "text": "there stood",
+      "startFrame": 935,
+      "endFrame": 949,
+      "highlight": false
+    },
+    {
+      "text": "Max, wagging",
+      "startFrame": 949,
+      "endFrame": 965,
+      "highlight": false
+    },
+    {
+      "text": "his tail, covered",
+      "startFrame": 965,
+      "endFrame": 985,
+      "highlight": false
+    },
+    {
+      "text": "in mud!",
+      "startFrame": 985,
+      "endFrame": 994,
+      "highlight": false
+    },
+    {
+      "text": "Every time",
+      "startFrame": 996,
+      "endFrame": 1008,
+      "highlight": false
+    },
+    {
+      "text": "she left",
+      "startFrame": 1008,
+      "endFrame": 1017,
+      "highlight": false
+    },
+    {
+      "text": "twenty-eighteen,",
+      "startFrame": 1017,
+      "endFrame": 1038,
+      "highlight": false
+    },
+    {
+      "text": "he heard",
+      "startFrame": 1038,
+      "endFrame": 1047,
+      "highlight": false
+    },
+    {
+      "text": "the elevator and",
+      "startFrame": 1047,
+      "endFrame": 1066,
+      "highlight": false
+    },
+    {
+      "text": "chased her",
+      "startFrame": 1066,
+      "endFrame": 1077,
+      "highlight": false
+    },
+    {
+      "text": "down the",
+      "startFrame": 1077,
+      "endFrame": 1087,
+      "highlight": false
+    },
+    {
+      "text": "stairs.",
+      "startFrame": 1087,
+      "endFrame": 1096,
+      "highlight": false
+    },
+    {
+      "text": "Max! You",
+      "startFrame": 1098,
+      "endFrame": 1108,
+      "highlight": false
+    },
+    {
+      "text": "followed me",
+      "startFrame": 1108,
+      "endFrame": 1121,
+      "highlight": false
+    },
+    {
+      "text": "from floor",
+      "startFrame": 1121,
+      "endFrame": 1133,
+      "highlight": false
+    },
+    {
+      "text": "to floor!",
+      "startFrame": 1133,
+      "endFrame": 1144,
+      "highlight": false
+    },
+    {
+      "text": "In this town,",
+      "startFrame": 1147,
+      "endFrame": 1163,
+      "highlight": false
+    },
+    {
+      "text": "the elevator",
+      "startFrame": 1163,
+      "endFrame": 1179,
+      "highlight": false
+    },
+    {
+      "text": "takes you",
+      "startFrame": 1179,
+      "endFrame": 1190,
+      "highlight": false
+    },
+    {
+      "text": "to the past,",
+      "startFrame": 1190,
+      "endFrame": 1205,
+      "highlight": false
+    },
+    {
+      "text": "but true loyalty",
+      "startFrame": 1205,
+      "endFrame": 1225,
+      "highlight": false
+    },
+    {
+      "text": "finds you",
+      "startFrame": 1225,
+      "endFrame": 1237,
+      "highlight": false
+    },
+    {
+      "text": "on",
+      "startFrame": 1237,
+      "endFrame": 1240,
+      "highlight": false
+    },
+    {
+      "text": "EVERY",
+      "startFrame": 1240,
+      "endFrame": 1247,
+      "highlight": true
+    },
+    {
+      "text": "floor.",
+      "startFrame": 1247,
+      "endFrame": 1256,
+      "highlight": false
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "flood-3",
+  "targetSeconds": 90,
+  "voiceProfiles": {
+    "huss": {
+      "voice": "am_fenrir",
+      "pitchFactor": 1.14
+    },
+    "mimi": {
+      "voice": "af_heart",
+      "pitchFactor": 1.06
+    },
+    "ethan": {
+      "voice": "bm_george",
+      "pitchFactor": 1.16
+    },
+    "ryan": {
+      "voice": "am_michael",
+      "pitchFactor": 1.08
+    }
+  },
+  "beats": [
+    {
+      "id": "3-0",
+      "targetSec": 0.5,
+      "speaker": "narrator",
+      "text": "Huss sat down in the middle and tucked both feet under him."
+    },
+    {
+      "id": "3-1",
+      "targetSec": 6,
+      "speaker": "mimi",
+      "text": "You're going to have to let go of the window."
+    },
+    {
+      "id": "3-2",
+      "targetSec": 11,
+      "speaker": "huss",
+      "text": "Right. On three. One..."
+    },
+    {
+      "id": "3-3",
+      "targetSec": 16,
+      "speaker": "mimi",
+      "text": "Three!"
+    },
+    {
+      "id": "3-4",
+      "targetSec": 20,
+      "speaker": "narrator",
+      "text": "The current took them straight down the middle of the hall."
+    },
+    {
+      "id": "3-5",
+      "targetSec": 26,
+      "speaker": "huss",
+      "text": "Left! Use the ruler on your left!"
+    },
+    {
+      "id": "3-6",
+      "targetSec": 31,
+      "speaker": "mimi",
+      "text": "Your left or my left?"
+    },
+    {
+      "id": "3-7",
+      "targetSec": 35,
+      "speaker": "huss",
+      "text": "The side without the lockers!"
+    },
+    {
+      "id": "3-8",
+      "targetSec": 40,
+      "speaker": "narrator",
+      "text": "They missed the corner by an inch. Then they heard it."
+    },
+    {
+      "id": "3-9",
+      "targetSec": 46,
+      "speaker": "mimi",
+      "text": "Wait. Stop paddling."
+    },
+    {
+      "id": "3-10",
+      "targetSec": 51,
+      "speaker": "ethan",
+      "text": "Is somebody out there?"
+    },
+    {
+      "id": "3-11",
+      "targetSec": 55,
+      "speaker": "huss",
+      "text": "Ethan? Where are you?"
+    },
+    {
+      "id": "3-12",
+      "targetSec": 59,
+      "speaker": "ethan",
+      "text": "Music room! The door won't move!"
+    },
+    {
+      "id": "3-13",
+      "targetSec": 64,
+      "speaker": "mimi",
+      "text": "The stairs are right there. If we turn around, we have to paddle against all that."
+    },
+    {
+      "id": "3-14",
+      "targetSec": 72,
+      "speaker": "huss",
+      "text": "He came back for a list of names. We're not leaving his off it."
+    },
+    {
+      "id": "3-15",
+      "targetSec": 79,
+      "speaker": "narrator",
+      "text": "Mimi hooked the ruler through a locker handle. Together they pulled the raft back, one locker at a time."
+    }
+  ]
+}

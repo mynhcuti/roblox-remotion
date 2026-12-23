@@ -1,0 +1,114 @@
+{
+  "slug": "flood-5",
+  "targetSeconds": 90,
+  "voiceProfiles": {
+    "huss": {
+      "voice": "am_fenrir",
+      "pitchFactor": 1.14
+    },
+    "mimi": {
+      "voice": "af_heart",
+      "pitchFactor": 1.06
+    },
+    "ethan": {
+      "voice": "bm_george",
+      "pitchFactor": 1.16
+    },
+    "ryan": {
+      "voice": "am_michael",
+      "pitchFactor": 1.08
+    }
+  },
+  "beats": [
+    {
+      "id": "5-0",
+      "targetSec": 0.5,
+      "speaker": "narrator",
+      "text": "From the ledge, Huss could see the yellow line on the wall where the water had been."
+    },
+    {
+      "id": "5-1",
+      "targetSec": 8,
+      "speaker": "narrator",
+      "text": "It was already a foot below the surface."
+    },
+    {
+      "id": "5-2",
+      "targetSec": 14,
+      "speaker": "huss",
+      "text": "Okay. Just like the video. Kick, breathe. Kick..."
+    },
+    {
+      "id": "5-3",
+      "targetSec": 22,
+      "speaker": "ryan",
+      "text": "Mimi! Over here! Where's Huss?"
+    },
+    {
+      "id": "5-4",
+      "targetSec": 26,
+      "speaker": "mimi",
+      "text": "Coming around the side. Can you see him?"
+    },
+    {
+      "id": "5-5",
+      "targetSec": 31,
+      "speaker": "ryan",
+      "text": "He's still on that ledge."
+    },
+    {
+      "id": "5-6",
+      "targetSec": 36,
+      "speaker": "mimi",
+      "text": "Huss! Catch!"
+    },
+    {
+      "id": "5-7",
+      "targetSec": 41,
+      "speaker": "narrator",
+      "text": "The ring hit the water just short of his fingers. A second later it was halfway down the building."
+    },
+    {
+      "id": "5-8",
+      "targetSec": 50,
+      "speaker": "ryan",
+      "text": "Why didn't he jump for it?"
+    },
+    {
+      "id": "5-9",
+      "targetSec": 55,
+      "speaker": "ethan",
+      "text": "Yesterday we had our swim test. He made me promise I wouldn't tell."
+    },
+    {
+      "id": "5-10",
+      "targetSec": 63,
+      "speaker": "mimi",
+      "text": "Tell me what?"
+    },
+    {
+      "id": "5-11",
+      "targetSec": 68,
+      "speaker": "huss",
+      "text": "Mimi!"
+    },
+    {
+      "id": "5-12",
+      "targetSec": 72,
+      "speaker": "mimi",
+      "text": "I'm here! What's wrong?"
+    },
+    {
+      "id": "5-13",
+      "targetSec": 78,
+      "speaker": "huss",
+      "text": "I lied! I can't swim!"
+    },
+    {
+      "id": "5-14",
+      "targetSec": 84,
+      "speaker": "narrator",
+      "text": "For once, nobody tried to make a joke."
+    }
+  ]
+}

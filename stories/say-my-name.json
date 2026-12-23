@@ -1,0 +1,1580 @@
+{
+  "title": "One Dollar Every Time You Call My Name",
+  "slug": "say-my-name",
+  "series": "In This Town",
+  "idea": "In this town, every time someone calls Huss's name, one gold dollar drops into his hand—unless he asks them to say it, which wipes out everything. Everyone refuses to say his name until Huss causes chaos to make 4,000 people scream 'HUSS!'—only for the Mayor to walk into his vault with a $4,001 trophy fine and purposely call him 'pink hat' so he stays $1 short.",
+  "genre": "absurd_law",
+  "targetSeconds": 44,
+  "ttsPreset": "viral_shorts",
+  "captionStyle": "energetic",
+  "voice": "am_adam",
+  "baseSpeed": 1.25,
+  "pitchSpeedFactor": 1.36,
+  "voiceProfiles": {
+    "narrator": {
+      "voice": "am_adam",
+      "baseSpeed": 1.25,
+      "pitchFactor": 1.36
+    },
+    "protagonist": {
+      "voice": "am_adam",
+      "baseSpeed": 1.24,
+      "pitchFactor": 1.4
+    },
+    "classmate": {
+      "voice": "am_puck",
+      "baseSpeed": 1.22,
+      "pitchFactor": 1.28
+    },
+    "teacher": {
+      "voice": "af_bella",
+      "baseSpeed": 1.16,
+      "pitchFactor": 1.12
+    },
+    "friend": {
+      "voice": "af_heart",
+      "baseSpeed": 1.2,
+      "pitchFactor": 1.18
+    },
+    "mayor": {
+      "voice": "am_michael",
+      "baseSpeed": 1.15,
+      "pitchFactor": 1.02
+    },
+    "bystander": {
+      "voice": "am_liam",
+      "baseSpeed": 1.22,
+      "pitchFactor": 1.24
+    }
+  },
+  "bgmFile": null,
+  "needsReview": false,
+  "reviewReason": null,
+  "roles": [
+    {
+      "id": "protagonist",
+      "label": "Huss (Nhân vật chính)"
+    },
+    {
+      "id": "classmate",
+      "label": "Ryan (Bạn cùng lớp)"
+    },
+    {
+      "id": "teacher",
+      "label": "Harper (Cô giáo)"
+    },
+    {
+      "id": "friend",
+      "label": "Mimi (Cư dân thị trấn)"
+    },
+    {
+      "id": "mayor",
+      "label": "Builderman (Thị trưởng)"
+    },
+    {
+      "id": "bystander",
+      "label": "Avery (Người qua đường)"
+    }
+  ],
+  "castAssignments": {
+    "protagonist": {
+      "kind": "huss"
+    },
+    "classmate": {
+      "kind": "imported",
+      "jobId": "mf-1797173633195-e6a9e9",
+      "robloxId": "1430602030",
+      "name": "Ryan",
+      "glbPath": "assets/imported-avatars/mf-1797173633195-e6a9e9/model.glb"
+    },
+    "teacher": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797265788527-eff108",
+      "robloxId": "553722174",
+      "name": "NPC 13 - Harper",
+      "glbPath": "assets/imported-avatars/mf-craft-1797265788527-eff108/model.glb"
+    },
+    "friend": {
+      "kind": "imported",
+      "jobId": "mf-1797184548297-642594",
+      "robloxId": "8175275955",
+      "name": "Mimi",
+      "glbPath": "assets/imported-avatars/mf-1797184548297-642594/model.glb"
+    },
+    "mayor": {
+      "kind": "imported",
+      "jobId": "mf-1797169488473-894c75",
+      "robloxId": "156",
+      "name": "builderman",
+      "glbPath": "assets/imported-avatars/mf-1797169488473-894c75/model.glb"
+    },
+    "bystander": {
+      "kind": "imported",
+      "jobId": "mf-craft-1797265791602-54782e",
+      "robloxId": "63690008",
+      "name": "NPC 17 - Avery",
+      "glbPath": "assets/imported-avatars/mf-craft-1797265791602-54782e/model.glb"
+    }
+  },
+  "beats": [
+    {
+      "id": "beat_1",
+      "scene": "hook",
+      "speaker": "narrator",
+      "text": "In this town, every time someone calls my name, one dollar drops into my hand.",
+      "location": "town_day",
+      "sfx": "chime",
+      "sfxDelaySec": 1.8,
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "beat_2",
+      "scene": "stakes",
+      "speaker": "narrator",
+      "text": "Easy money—except one rule: if I EVER ask them to say it, I lose everything.",
+      "location": "town_day",
+      "sfx": "record_scratch",
+      "sfxDelaySec": 0.75,
+      "pauseAfterSec": 0.18
+    },
+    {
+      "id": "beat_3",
+      "scene": "world",
+      "speaker": "classmate",
+      "text": "Hey, pink hat! Pass the pencil! Haha—no free dollars from me!",
+      "location": "classroom",
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "beat_4",
+      "scene": "world",
+      "speaker": "narrator",
+      "text": "Once everyone found out, nobody said my name. Just 'hey you' all day long.",
+      "location": "town_day",
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "beat_5",
+      "scene": "world",
+      "speaker": "bystander",
+      "text": "Yo, pink beanie! Still stuck at zero dollars, huh?",
+      "location": "town_day",
+      "pauseAfterSec": 0.22
+    },
+    {
+      "id": "beat_6",
+      "scene": "escalation",
+      "speaker": "narrator",
+      "text": "Then I realized: nobody yells your name when you're polite—only when you mess up.",
+      "location": "classroom",
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "beat_7",
+      "scene": "escalation",
+      "speaker": "teacher",
+      "text": "HUSS! Did you just drop a Rubik's cube into my coffee?!",
+      "location": "classroom",
+      "sfx": "chime",
+      "sfxDelaySec": 0.25,
+      "pauseAfterSec": 0.18
+    },
+    {
+      "id": "beat_8",
+      "scene": "escalation",
+      "speaker": "protagonist",
+      "text": "Boom—one dollar. Now wait till you see what I do outside.",
+      "location": "town_golden",
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "beat_9",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "I borrowed the Mayor's golden trophy and sprinted straight down Main Street.",
+      "location": "town_golden",
+      "sfx": "siren_short",
+      "sfxDelaySec": 0.65,
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "beat_10",
+      "scene": "climax",
+      "speaker": "mayor",
+      "text": "HEY! HUSS! Bring back my trophy right now!",
+      "location": "town_golden",
+      "sfx": "chime",
+      "sfxDelaySec": 0.45,
+      "pauseAfterSec": 0.14
+    },
+    {
+      "id": "beat_11",
+      "scene": "climax",
+      "speaker": "friend",
+      "text": "HUSS! Literally the entire town is chasing you!",
+      "location": "town_golden",
+      "sfx": "chime",
+      "sfxDelaySec": 0.2,
+      "pauseAfterSec": 0.16
+    },
+    {
+      "id": "beat_12",
+      "scene": "climax",
+      "speaker": "narrator",
+      "text": "By sunset, four thousand voices had screamed my name. I was finally rich.",
+      "location": "vault",
+      "sfx": "chime",
+      "sfxDelaySec": 1.3,
+      "pauseAfterSec": 0.24
+    },
+    {
+      "id": "beat_13",
+      "scene": "twist",
+      "speaker": "narrator",
+      "text": "Then the Mayor unlocked my vault door and held up a receipt.",
+      "location": "vault",
+      "sfx": "record_scratch",
+      "sfxDelaySec": 0.6,
+      "pauseAfterSec": 0.26
+    },
+    {
+      "id": "beat_14",
+      "scene": "finale",
+      "speaker": "mayor",
+      "text": "Trophy fine: four thousand and ONE dollars. Pay up, pink hat.",
+      "location": "vault",
+      "sfx": "vine_boom",
+      "sfxDelaySec": 2.1,
+      "pauseAfterSec": 0.5
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot_01_hook_call",
+      "startSec": 0,
+      "endSec": 1.55,
+      "location": "town_day",
+      "cameraType": "two_shot",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0.6,
+            0.08,
+            -2
+          ],
+          "lookAt": "friend",
+          "pose": "idle",
+          "poseTimeline": [
+            {
+              "atSec": 0.65,
+              "pose": "catch_coin"
+            }
+          ],
+          "face": "focused",
+          "faceTimeline": [
+            {
+              "atSec": 0.72,
+              "face": "gasp"
+            },
+            {
+              "atSec": 1.15,
+              "face": "happy"
+            }
+          ],
+          "headPitchOffset": 0.2,
+          "prop": "coin"
+        },
+        {
+          "role": "friend",
+          "spot": [
+            -3.2,
+            0.08,
+            -2.4
+          ],
+          "lookAt": "protagonist",
+          "pose": "wave",
+          "face": "happy"
+        }
+      ],
+      "coinDrops": [
+        {
+          "from": [
+            0.45,
+            5.2,
+            -1.15
+          ],
+          "to": [
+            0.45,
+            2.35,
+            -1.15
+          ],
+          "atSec": 0.62,
+          "fallSec": 0.38,
+          "scale": 1.05
+        }
+      ],
+      "props": [
+        {
+          "kind": "gold_pile",
+          "position": [
+            2.8,
+            0,
+            -3.6
+          ],
+          "scale": 0.7
+        }
+      ],
+      "note": "Hook: Mimi vẫy tay gọi tên Huss -> đồng xu 3D rơi xuống tay kèm Huss đổi biểu cảm gasp -> happy"
+    },
+    {
+      "id": "shot_02_coin_impact_low",
+      "startSec": 1.55,
+      "endSec": 2.75,
+      "location": "town_day",
+      "cameraType": "coin_impact_low",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0.6,
+            0.08,
+            -2
+          ],
+          "lookAt": [
+            0.35,
+            0.1,
+            -0.65
+          ],
+          "pose": "catch_coin",
+          "face": "gasp",
+          "headPitchOffset": 0.35
+        }
+      ],
+      "coinDrops": [
+        {
+          "from": [
+            0.35,
+            4.3,
+            -0.65
+          ],
+          "to": [
+            0.35,
+            0.12,
+            -0.65
+          ],
+          "atSec": 0.05,
+          "fallSec": 0.34,
+          "scale": 1.35
+        }
+      ],
+      "note": "Cận cảnh tầm thấp kiểu @rotoichoi: đồng xu vàng 3D rơi xoay kèm vệt mờ, nảy đất & lóe sao 4 cánh đúng tiếng Ting!"
+    },
+    {
+      "id": "shot_02b_hook_grin",
+      "startSec": 2.75,
+      "endSec": 3.72,
+      "location": "town_day",
+      "cameraType": "speaker_mcu",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0.4,
+            0.08,
+            -2
+          ],
+          "pose": "count_up",
+          "face": "happy",
+          "prop": "coin"
+        }
+      ],
+      "coinDrops": [
+        {
+          "from": [
+            0.35,
+            0.12,
+            -0.65
+          ],
+          "to": [
+            0.35,
+            0.12,
+            -0.65
+          ],
+          "atSec": 0,
+          "settledOnly": true,
+          "scale": 1.1
+        }
+      ],
+      "note": "Huss giơ đồng xu 1 đô sáng rực cười khoái chí"
+    },
+    {
+      "id": "shot_03_stakes_rule",
+      "startSec": 3.72,
+      "endSec": 5.55,
+      "location": "town_day",
+      "cameraType": "dramatic_low",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -0.4,
+            0.08,
+            -2
+          ],
+          "pose": "hesitate",
+          "face": "happy",
+          "faceTimeline": [
+            {
+              "atSec": 0.65,
+              "face": "gasp"
+            }
+          ],
+          "prop": "coin"
+        }
+      ],
+      "props": [
+        {
+          "kind": "chalkboard_sign",
+          "position": [
+            2.2,
+            0.2,
+            -2.8
+          ],
+          "label": "DON'T ASK = KEEP $",
+          "color": "#ef4444"
+        }
+      ],
+      "note": "Đúng tiếng record_scratch, Huss đột ngột đổi mặt gasp trước luật mất sạch tiền"
+    },
+    {
+      "id": "shot_04_stakes_drop",
+      "startSec": 5.55,
+      "endSec": 7.33,
+      "location": "town_day",
+      "cameraType": "two_shot",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.4,
+            0.08,
+            -2
+          ],
+          "lookAt": "bystander",
+          "pose": "shocked",
+          "face": "wince",
+          "faceTimeline": [
+            {
+              "atSec": 0.8,
+              "face": "scared"
+            }
+          ]
+        },
+        {
+          "role": "bystander",
+          "spot": [
+            2.2,
+            0.08,
+            -2.2
+          ],
+          "lookAt": "protagonist",
+          "pose": "idle",
+          "face": "deadpan"
+        }
+      ],
+      "note": "Huss giật lùi nhăn mặt > < rồi sợ hãi khi hiểu cái giá phải trả"
+    },
+    {
+      "id": "shot_05_class_ryan",
+      "startSec": 7.33,
+      "endSec": 8.95,
+      "location": "classroom",
+      "cameraType": "two_shot",
+      "focusRole": "classmate",
+      "actors": [
+        {
+          "role": "classmate",
+          "spot": [
+            -1.9,
+            0.08,
+            0.5
+          ],
+          "lookAt": "protagonist",
+          "pose": "mock_laugh",
+          "face": "mock_laugh"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            1.7,
+            0.08,
+            0.5
+          ],
+          "lookAt": "classmate",
+          "pose": "idle",
+          "face": "deadpan"
+        }
+      ],
+      "props": [
+        {
+          "kind": "wooden_desk",
+          "position": [
+            1.7,
+            0,
+            -0.9
+          ]
+        }
+      ],
+      "note": "Ryan ngửa người cười nhạo chỉ tay (mock_laugh) gọi pink hat; Huss mắt lờ đờ deadpan nhìn sang"
+    },
+    {
+      "id": "shot_06_class_huss_deadpan",
+      "startSec": 8.95,
+      "endSec": 10.18,
+      "location": "classroom",
+      "cameraType": "over_shoulder",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "classmate",
+          "spot": [
+            -1.9,
+            0.08,
+            0.5
+          ],
+          "lookAt": "protagonist",
+          "pose": "mock_laugh",
+          "face": "mock_laugh"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            1.7,
+            0.08,
+            0.5
+          ],
+          "lookAt": "classmate",
+          "pose": "facepalm",
+          "face": "deadpan",
+          "faceTimeline": [
+            {
+              "atSec": 0.4,
+              "face": "wince"
+            }
+          ]
+        }
+      ],
+      "note": "Huss vỗ trán đổi mặt nhăn > < bất lực"
+    },
+    {
+      "id": "shot_07_street_ignored",
+      "startSec": 10.18,
+      "endSec": 11.95,
+      "location": "town_day",
+      "cameraType": "wide_push",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.08,
+            -1.8
+          ],
+          "lookAt": "friend",
+          "pose": "idle",
+          "face": "deadpan"
+        },
+        {
+          "role": "friend",
+          "spot": [
+            -3.8,
+            0.08,
+            -3.2
+          ],
+          "moveTo": [
+            -3.4,
+            0.08,
+            -0.2
+          ],
+          "pose": "walk",
+          "face": "deadpan"
+        },
+        {
+          "role": "bystander",
+          "spot": [
+            3.6,
+            0.08,
+            -3
+          ],
+          "moveTo": [
+            3.6,
+            0.08,
+            -0.4
+          ],
+          "pose": "walk",
+          "face": "smug"
+        }
+      ],
+      "note": "Mimi & Avery sải bước đi ngang qua bơ đẹp Huss"
+    },
+    {
+      "id": "shot_07b_street_shrug",
+      "startSec": 11.95,
+      "endSec": 13.5,
+      "location": "town_day",
+      "cameraType": "medium_34",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            0,
+            0.08,
+            -1.8
+          ],
+          "pose": "shrug",
+          "face": "sad"
+        }
+      ],
+      "note": "Huss nhún vai mặt buồn rười rượi có giọt nước mắt xanh nơi khóe mắt"
+    },
+    {
+      "id": "shot_08_avery_tease",
+      "startSec": 13.5,
+      "endSec": 15.82,
+      "location": "town_day",
+      "cameraType": "secondary_mcu",
+      "focusRole": "bystander",
+      "actors": [
+        {
+          "role": "bystander",
+          "spot": [
+            2,
+            0.08,
+            -1.8
+          ],
+          "lookAt": "protagonist",
+          "pose": "mock_laugh",
+          "face": "mock_laugh"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.6,
+            0.08,
+            -1.8
+          ],
+          "lookAt": "bystander",
+          "pose": "idle",
+          "face": "focused",
+          "faceTimeline": [
+            {
+              "atSec": 1,
+              "face": "angry"
+            }
+          ]
+        }
+      ],
+      "note": "Avery cười lớn chỉ mặt cà khịa Huss; Huss đổi sắc mặt sang bực tức"
+    },
+    {
+      "id": "shot_09_huss_idea",
+      "startSec": 15.82,
+      "endSec": 17.55,
+      "location": "town_day",
+      "cameraType": "dramatic_low",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.4,
+            0.08,
+            -1.8
+          ],
+          "lookAt": "bystander",
+          "pose": "glance_turn",
+          "face": "focused",
+          "faceTimeline": [
+            {
+              "atSec": 0.5,
+              "face": "smug"
+            }
+          ]
+        },
+        {
+          "role": "bystander",
+          "spot": [
+            2.4,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "pose": "idle",
+          "face": "happy"
+        }
+      ],
+      "note": "Huss nhếch mép cười gian (smug) nảy ra kế hoạch bá đạo"
+    },
+    {
+      "id": "shot_10_prank_setup",
+      "startSec": 17.55,
+      "endSec": 19.32,
+      "location": "classroom",
+      "cameraType": "two_shot",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.8,
+            0.08,
+            0.2
+          ],
+          "lookAt": "teacher",
+          "pose": "count_up",
+          "face": "smug",
+          "prop": "rubik_cube"
+        },
+        {
+          "role": "teacher",
+          "spot": [
+            1.8,
+            0.08,
+            0.2
+          ],
+          "lookAt": "protagonist",
+          "pose": "idle",
+          "face": "focused",
+          "prop": "cup"
+        }
+      ],
+      "props": [
+        {
+          "kind": "wooden_desk",
+          "position": [
+            1.8,
+            0,
+            1.4
+          ]
+        }
+      ],
+      "note": "Huss cầm khối Rubik trên tay cười nham hiểm nhìn ly cà phê cô giáo Harper"
+    },
+    {
+      "id": "shot_11_teacher_yells",
+      "startSec": 19.32,
+      "endSec": 20.95,
+      "location": "classroom",
+      "cameraType": "two_shot",
+      "focusRole": "teacher",
+      "dutchTiltDeg": 8,
+      "actors": [
+        {
+          "role": "teacher",
+          "spot": [
+            1.8,
+            0.08,
+            0.2
+          ],
+          "lookAt": "protagonist",
+          "pose": "point",
+          "face": "angry",
+          "prop": "cup"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.8,
+            0.08,
+            0.2
+          ],
+          "lookAt": "teacher",
+          "pose": "catch_coin",
+          "face": "happy",
+          "headPitchOffset": 0.22,
+          "prop": "coin"
+        }
+      ],
+      "coinDrops": [
+        {
+          "from": [
+            -1.5,
+            4.9,
+            1
+          ],
+          "to": [
+            -1.5,
+            2.25,
+            1
+          ],
+          "atSec": 0.14,
+          "fallSec": 0.34,
+          "scale": 1.1
+        }
+      ],
+      "props": [
+        {
+          "kind": "rubik_cube",
+          "position": [
+            1.4,
+            1.3,
+            1.3
+          ],
+          "scale": 0.8
+        }
+      ],
+      "note": "Góc nghiêng kịch tính: Cô Harper hét lớn HUSS! -> đồng xu 3D rơi cái Keng ngay trước tay Huss!"
+    },
+    {
+      "id": "shot_11b_desk_coin_flash",
+      "startSec": 20.95,
+      "endSec": 22.05,
+      "location": "classroom",
+      "cameraType": "coin_impact_low",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.8,
+            0.08,
+            0.2
+          ],
+          "lookAt": [
+            -1.3,
+            0.12,
+            1.4
+          ],
+          "pose": "catch_coin",
+          "face": "happy",
+          "headPitchOffset": 0.32
+        }
+      ],
+      "coinDrops": [
+        {
+          "from": [
+            -1.3,
+            3.8,
+            1.4
+          ],
+          "to": [
+            -1.3,
+            0.12,
+            1.4
+          ],
+          "atSec": 0.04,
+          "fallSec": 0.3,
+          "scale": 1.3
+        }
+      ],
+      "note": "Cận cảnh đồng xu thứ 2 nảy trên sàn lớp học kèm ngôi sao vàng lóe sáng"
+    },
+    {
+      "id": "shot_12_huss_smirk",
+      "startSec": 22.05,
+      "endSec": 23.6,
+      "location": "classroom",
+      "cameraType": "speaker_mcu",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.8,
+            0.08,
+            0.2
+          ],
+          "lookAt": "teacher",
+          "pose": "talk",
+          "face": "smug",
+          "prop": "coin"
+        },
+        {
+          "role": "teacher",
+          "spot": [
+            1.8,
+            0.08,
+            0.2
+          ],
+          "lookAt": "protagonist",
+          "pose": "lean_forward",
+          "face": "angry",
+          "prop": "cup"
+        }
+      ],
+      "note": "Huss cầm đồng 1 đô cười đểu: Boom—one dollar!"
+    },
+    {
+      "id": "shot_12b_trophy_grab",
+      "startSec": 23.6,
+      "endSec": 24.72,
+      "location": "town_golden",
+      "cameraType": "medium_34",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.6,
+            0.08,
+            -2
+          ],
+          "pose": "count_up",
+          "face": "smug",
+          "prop": "trophy"
+        }
+      ],
+      "note": "Cắt nhanh ra phố hoàng hôn: Huss ôm trọn cúp vàng của Thị trưởng!"
+    },
+    {
+      "id": "shot_13_trophy_heist",
+      "startSec": 24.72,
+      "endSec": 26.35,
+      "location": "town_golden",
+      "cameraType": "medium_34",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -2.4,
+            0.08,
+            -2
+          ],
+          "moveTo": [
+            1,
+            0.08,
+            -2
+          ],
+          "pose": "run",
+          "face": "happy",
+          "prop": "trophy"
+        },
+        {
+          "role": "mayor",
+          "spot": [
+            -6.4,
+            0.08,
+            -2.4
+          ],
+          "moveTo": [
+            -3,
+            0.08,
+            -2.4
+          ],
+          "pose": "run",
+          "face": "angry"
+        }
+      ],
+      "combatFx": [
+        {
+          "kind": "dust_puff",
+          "position": [
+            -1.8,
+            0.1,
+            -2
+          ],
+          "color": "#fde047",
+          "scale": 1.15,
+          "atSec": 0.1
+        }
+      ],
+      "coinDrops": [
+        {
+          "from": [
+            -0.8,
+            5.2,
+            -1.6
+          ],
+          "to": [
+            -0.8,
+            0.12,
+            -1.6
+          ],
+          "atSec": 0.45,
+          "fallSec": 0.36,
+          "count": 3,
+          "spread": 1.3,
+          "scale": 1
+        }
+      ],
+      "note": "Huss chạy bạt mạng ôm cúp vàng, Thị trưởng đuổi sát phía sau, xu bắt đầu rơi!"
+    },
+    {
+      "id": "shot_14_street_chase_wide",
+      "startSec": 26.35,
+      "endSec": 27.94,
+      "location": "town_golden",
+      "cameraType": "combat_clash",
+      "focusRole": "protagonist",
+      "speedLines": true,
+      "speedLinesColor": "#facc15",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            1.2,
+            0.08,
+            -2
+          ],
+          "moveTo": [
+            4.2,
+            0.08,
+            -2
+          ],
+          "pose": "run",
+          "face": "mock_laugh",
+          "prop": "trophy"
+        },
+        {
+          "role": "mayor",
+          "spot": [
+            -3.2,
+            0.08,
+            -2.6
+          ],
+          "moveTo": [
+            -0.4,
+            0.08,
+            -2.6
+          ],
+          "pose": "run",
+          "face": "angry"
+        }
+      ],
+      "coinDrops": [
+        {
+          "from": [
+            1.8,
+            6.2,
+            -1.5
+          ],
+          "to": [
+            1.8,
+            0.12,
+            -1.5
+          ],
+          "atSec": 0.1,
+          "fallSec": 0.34,
+          "count": 6,
+          "spread": 2,
+          "scale": 1.05
+        }
+      ],
+      "note": "Rượt đuổi kịch tính kèm speedLines & mưa 6 đồng xu 3D rơi lấp lánh dọc phố!"
+    },
+    {
+      "id": "shot_15_mayor_screams",
+      "startSec": 27.94,
+      "endSec": 30.54,
+      "location": "town_golden",
+      "cameraType": "secondary_mcu",
+      "focusRole": "mayor",
+      "dutchTiltDeg": -9,
+      "actors": [
+        {
+          "role": "mayor",
+          "spot": [
+            -1.6,
+            0.08,
+            -2
+          ],
+          "lookAt": "protagonist",
+          "pose": "point",
+          "face": "angry"
+        },
+        {
+          "role": "protagonist",
+          "spot": [
+            2.6,
+            0.08,
+            -2
+          ],
+          "lookAt": "mayor",
+          "pose": "run",
+          "face": "mock_laugh",
+          "prop": "trophy"
+        }
+      ],
+      "coinDrops": [
+        {
+          "from": [
+            1.8,
+            5.8,
+            -1.4
+          ],
+          "to": [
+            1.8,
+            0.12,
+            -1.4
+          ],
+          "atSec": 0.3,
+          "fallSec": 0.36,
+          "count": 5,
+          "spread": 1.6,
+          "scale": 1.05
+        }
+      ],
+      "note": "Thị trưởng Builderman gào lên với góc nghiêng giận dữ -> mưa xu nổ sao vàng!"
+    },
+    {
+      "id": "shot_16_mimi_shouts",
+      "startSec": 30.54,
+      "endSec": 32.82,
+      "location": "town_golden",
+      "cameraType": "two_shot",
+      "focusRole": "friend",
+      "actors": [
+        {
+          "role": "friend",
+          "spot": [
+            -2,
+            0.08,
+            -1.6
+          ],
+          "lookAt": "classmate",
+          "pose": "point",
+          "face": "gasp"
+        },
+        {
+          "role": "classmate",
+          "spot": [
+            1.6,
+            0.08,
+            -2
+          ],
+          "lookAt": "friend",
+          "pose": "shocked",
+          "face": "gasp"
+        }
+      ],
+      "coinDrops": [
+        {
+          "from": [
+            -0.2,
+            6,
+            -1
+          ],
+          "to": [
+            -0.2,
+            0.12,
+            -1
+          ],
+          "atSec": 0.18,
+          "fallSec": 0.35,
+          "count": 6,
+          "spread": 2.1,
+          "scale": 1.05
+        }
+      ],
+      "note": "Mimi & Ryan há hốc mồm (gasp O_O) hét tên Huss khi xu vàng rơi đầy đường!"
+    },
+    {
+      "id": "shot_17_vault_rich_wide",
+      "startSec": 32.82,
+      "endSec": 34.7,
+      "location": "vault",
+      "cameraType": "wide_push",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.4,
+            0.08,
+            0.4
+          ],
+          "pose": "jump_cheer",
+          "face": "mock_laugh",
+          "prop": "coin"
+        }
+      ],
+      "coinDrops": [
+        {
+          "from": [
+            -0.4,
+            7.2,
+            -0.2
+          ],
+          "to": [
+            -0.4,
+            0.12,
+            -0.2
+          ],
+          "atSec": 0.05,
+          "fallSec": 0.42,
+          "count": 12,
+          "spread": 2.8,
+          "scale": 1.05
+        }
+      ],
+      "props": [
+        {
+          "kind": "gold_pile",
+          "position": [
+            -2.8,
+            0,
+            -1.8
+          ],
+          "scale": 1.35
+        },
+        {
+          "kind": "gold_pile",
+          "position": [
+            2.6,
+            0,
+            -2.2
+          ],
+          "scale": 1.35
+        },
+        {
+          "kind": "gold_pile",
+          "position": [
+            0,
+            0,
+            -3
+          ],
+          "scale": 1.6
+        }
+      ],
+      "note": "Hầm kho báu: mưa 12 đồng xu vàng từ trần rơi nảy khắp thảm đỏ, Huss nhảy lên cười lớn!"
+    },
+    {
+      "id": "shot_18_vault_gold_cu",
+      "startSec": 34.7,
+      "endSec": 36.48,
+      "location": "vault",
+      "cameraType": "dramatic_low",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.4,
+            0.08,
+            0.4
+          ],
+          "pose": "count_up",
+          "face": "happy",
+          "prop": "coin"
+        }
+      ],
+      "coinDrops": [
+        {
+          "from": [
+            -0.4,
+            0.12,
+            0.6
+          ],
+          "to": [
+            -0.4,
+            0.12,
+            0.6
+          ],
+          "atSec": 0,
+          "count": 8,
+          "spread": 2.4,
+          "settledOnly": true,
+          "scale": 1
+        }
+      ],
+      "props": [
+        {
+          "kind": "gold_pile",
+          "position": [
+            -2.8,
+            0,
+            -1.8
+          ],
+          "scale": 1.35
+        },
+        {
+          "kind": "gold_pile",
+          "position": [
+            0,
+            0,
+            -3
+          ],
+          "scale": 1.6
+        }
+      ],
+      "note": "Huss hả hê đếm xu giữa sàn vàng lấp lánh"
+    },
+    {
+      "id": "shot_19_mayor_enters_vault",
+      "startSec": 36.48,
+      "endSec": 39.2,
+      "location": "vault",
+      "cameraType": "two_shot",
+      "focusRole": "mayor",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.9,
+            0.08,
+            0.5
+          ],
+          "lookAt": "mayor",
+          "pose": "count_up",
+          "poseTimeline": [
+            {
+              "atSec": 0.55,
+              "pose": "shocked"
+            }
+          ],
+          "face": "happy",
+          "faceTimeline": [
+            {
+              "atSec": 0.55,
+              "face": "gasp"
+            }
+          ],
+          "prop": "coin"
+        },
+        {
+          "role": "mayor",
+          "spot": [
+            2,
+            0.08,
+            0.3
+          ],
+          "lookAt": "protagonist",
+          "pose": "talk",
+          "face": "smug",
+          "prop": "letter"
+        }
+      ],
+      "coinDrops": [
+        {
+          "from": [
+            -0.2,
+            0.12,
+            0.9
+          ],
+          "to": [
+            -0.2,
+            0.12,
+            0.9
+          ],
+          "atSec": 0,
+          "count": 6,
+          "spread": 2.2,
+          "settledOnly": true,
+          "scale": 0.95
+        }
+      ],
+      "props": [
+        {
+          "kind": "gold_pile",
+          "position": [
+            -2.6,
+            0,
+            -2.6
+          ],
+          "scale": 1.5
+        },
+        {
+          "kind": "chalkboard_sign",
+          "position": [
+            0.05,
+            3.1,
+            -2.2
+          ],
+          "label": "FINE: $4,001",
+          "color": "#ef4444",
+          "scale": 1.25
+        }
+      ],
+      "note": "Đúng tiếng record_scratch, Huss giật mình (happy -> gasp, count_up -> shocked) khi Thị trưởng cầm tờ phạt bước vào!"
+    },
+    {
+      "id": "shot_20_receipt_prop",
+      "startSec": 39.2,
+      "endSec": 41.05,
+      "location": "vault",
+      "cameraType": "secondary_mcu",
+      "focusRole": "mayor",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.9,
+            0.08,
+            0.5
+          ],
+          "lookAt": "mayor",
+          "pose": "hesitate",
+          "face": "gasp",
+          "prop": "coin"
+        },
+        {
+          "role": "mayor",
+          "spot": [
+            2,
+            0.08,
+            0.3
+          ],
+          "lookAt": "protagonist",
+          "pose": "point",
+          "face": "smug",
+          "prop": "letter"
+        }
+      ],
+      "props": [
+        {
+          "kind": "chalkboard_sign",
+          "position": [
+            0.05,
+            3.1,
+            -2.2
+          ],
+          "label": "FINE: $4,001",
+          "color": "#ef4444",
+          "scale": 1.25
+        }
+      ],
+      "note": "Cận Thị trưởng Builderman cười nhếch mép giơ tờ hóa đơn phạt $4,001!"
+    },
+    {
+      "id": "shot_21_pink_hat_punchline",
+      "startSec": 41.05,
+      "endSec": 42.55,
+      "location": "vault",
+      "cameraType": "over_shoulder",
+      "focusRole": "protagonist",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.9,
+            0.08,
+            0.5
+          ],
+          "lookAt": "mayor",
+          "pose": "facepalm",
+          "face": "gasp",
+          "faceTimeline": [
+            {
+              "atSec": 0.4,
+              "face": "wince"
+            }
+          ],
+          "prop": "coin"
+        },
+        {
+          "role": "mayor",
+          "spot": [
+            2,
+            0.08,
+            0.3
+          ],
+          "lookAt": "protagonist",
+          "pose": "mock_laugh",
+          "face": "mock_laugh",
+          "prop": "letter"
+        }
+      ],
+      "props": [
+        {
+          "kind": "chalkboard_sign",
+          "position": [
+            0.05,
+            3.1,
+            -2.2
+          ],
+          "label": "FINE: $4,001",
+          "color": "#ef4444",
+          "scale": 1.25
+        }
+      ],
+      "note": "Thị trưởng cười lớn gọi pink hat -> Huss nhăn mặt > < vỗ trán vì thiếu đúng 1 đô!"
+    },
+    {
+      "id": "shot_22_comedy_finale",
+      "startSec": 42.55,
+      "endSec": 43.97,
+      "location": "vault",
+      "cameraType": "finale_pullback",
+      "focusRole": "protagonist",
+      "speedLines": true,
+      "speedLinesColor": "#ef4444",
+      "actors": [
+        {
+          "role": "protagonist",
+          "spot": [
+            -1.9,
+            0.08,
+            0.5
+          ],
+          "lookAt": "mayor",
+          "pose": "facepalm",
+          "face": "sad",
+          "prop": "coin"
+        },
+        {
+          "role": "mayor",
+          "spot": [
+            2,
+            0.08,
+            0.3
+          ],
+          "lookAt": "protagonist",
+          "pose": "mock_laugh",
+          "face": "mock_laugh",
+          "prop": "letter"
+        }
+      ],
+      "coinDrops": [
+        {
+          "from": [
+            0,
+            0.12,
+            0.9
+          ],
+          "to": [
+            0,
+            0.12,
+            0.9
+          ],
+          "atSec": 0,
+          "count": 7,
+          "spread": 2.2,
+          "settledOnly": true,
+          "scale": 0.95
+        }
+      ],
+      "props": [
+        {
+          "kind": "gold_pile",
+          "position": [
+            -2.6,
+            0,
+            -2.6
+          ],
+          "scale": 1.5
+        },
+        {
+          "kind": "chalkboard_sign",
+          "position": [
+            0.05,
+            3.1,
+            -2.2
+          ],
+          "label": "FINE: $4,001",
+          "color": "#ef4444",
+          "scale": 1.25
+        }
+      ],
+      "note": "Kết hài: Bảng FINE: $4,001 nổi bật phía sau, Huss buồn chảy nước mắt vỗ trán còn Thị trưởng cười ngặt nghẽo!"
+    }
+  ]
+}

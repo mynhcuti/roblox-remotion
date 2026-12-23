@@ -1,0 +1,9 @@
+import {Config} from '@remotion/cli/config';
+
+Config.setVideoImageFormat('jpeg');
+Config.setCodec('h264');
+Config.setCrf(19);
+Config.setPixelFormat('yuv420p');
+Config.setOverwriteOutput(true);
+Config.setChromiumOpenGlRenderer('angle');
+Config.setDelayRenderTimeoutInMilliseconds(120000);
